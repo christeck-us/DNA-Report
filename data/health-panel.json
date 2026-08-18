@@ -1,0 +1,2251 @@
+{
+  "categories": [
+    {
+      "id": "diabetes",
+      "name_es": "Diabetes y Metabolismo de Glucosa",
+      "name_en": "Diabetes and Glucose Metabolism",
+      "icon": "🩸",
+      "markers": [
+        {
+          "rsid": "rs7903146",
+          "gene": "TCF7L2",
+          "name_es": "Diabetes Tipo 2 (marcador principal)",
+          "name_en": "Type 2 Diabetes (primary marker)",
+          "chromosome": "10",
+          "position": 114758349,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "high",
+              "description_es": "Riesgo alto de Diabetes T2. Producción de insulina reducida.",
+              "description_en": "High risk for Type 2 Diabetes. Reduced insulin production."
+            },
+            {
+              "genotype": "TT",
+              "risk": "high",
+              "description_es": "Riesgo alto de Diabetes T2.",
+              "description_en": "High risk for Type 2 Diabetes."
+            },
+            {
+              "genotype": "CT",
+              "risk": "moderate",
+              "description_es": "Riesgo moderado. Heterocigoto.",
+              "description_en": "Moderate risk. Heterozygous."
+            }
+          ],
+          "protective_genotypes": [
+            "GG",
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1801282",
+          "gene": "PPARG",
+          "name_es": "Sensibilidad a la insulina (Pro12Ala)",
+          "name_en": "Insulin sensitivity (Pro12Ala)",
+          "chromosome": "3",
+          "position": 12393125,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "moderate",
+              "description_es": "Riesgo adicional para Diabetes T2. Menor sensibilidad a insulina.",
+              "description_en": "Additional risk for Type 2 Diabetes. Lower insulin sensitivity."
+            },
+            {
+              "genotype": "CG",
+              "risk": "low",
+              "description_es": "Moderado/Tolerante",
+              "description_en": "Moderate/Tolerant"
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs13266634",
+          "gene": "SLC30A8",
+          "name_es": "Transportador de Zinc en Células Beta Pancreáticas",
+          "name_en": "Zinc Transporter in Pancreatic Beta Cells",
+          "chromosome": "8",
+          "position": 118184783,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "high",
+              "description_es": "Riesgo aumentado de Diabetes Tipo 2. Afecta almacenamiento de insulina.",
+              "description_en": "Increased risk of Type 2 Diabetes. Affects insulin storage."
+            },
+            {
+              "genotype": "CT",
+              "risk": "moderate",
+              "description_es": "Riesgo ligeramente aumentado.",
+              "description_en": "Slightly increased risk."
+            }
+          ],
+          "protective_genotypes": [
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs10830963",
+          "gene": "MTNR1B",
+          "name_es": "Regulación de Melatonina y Glucemia",
+          "name_en": "Melatonin and Glucose Regulation",
+          "chromosome": "11",
+          "position": 92708710,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "high",
+              "description_es": "Niveles más altos de glucosa en ayunas. Menor secreción de insulina.",
+              "description_en": "Higher fasting glucose levels. Lower insulin secretion."
+            },
+            {
+              "genotype": "CG",
+              "risk": "moderate",
+              "description_es": "Riesgo moderado de glucosa elevada.",
+              "description_en": "Moderate risk of elevated glucose."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs5219",
+          "gene": "KCNJ11",
+          "name_es": "Canal de Potasio de Células Beta (E23K)",
+          "name_en": "Beta Cell Potassium Channel (E23K)",
+          "chromosome": "11",
+          "position": 17409572,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "high",
+              "description_es": "Afecta la liberación de insulina estimulada por glucosa. Mayor riesgo de T2D.",
+              "description_en": "Affects glucose-stimulated insulin release. Increased T2D risk."
+            },
+            {
+              "genotype": "AT",
+              "risk": "moderate",
+              "description_es": "Riesgo moderado.",
+              "description_en": "Moderate risk."
+            }
+          ],
+          "protective_genotypes": [
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs2237892",
+          "gene": "KCNQ1",
+          "name_es": "Regulación de Secreción de Insulina",
+          "name_en": "Insulin Secretion Regulation",
+          "chromosome": "11",
+          "position": 2839751,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "high",
+              "description_es": "Disminución en la secreción de insulina. Riesgo aumentado de T2D.",
+              "description_en": "Decrease in insulin secretion. Increased risk of T2D."
+            },
+            {
+              "genotype": "CT",
+              "risk": "moderate",
+              "description_es": "Riesgo moderado.",
+              "description_en": "Moderate risk."
+            }
+          ],
+          "protective_genotypes": [
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs340874",
+          "gene": "PROX1",
+          "name_es": "Desarrollo del Páncreas Endocrino",
+          "name_en": "Endocrine Pancreas Development",
+          "chromosome": "1",
+          "position": 214159256,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "high",
+              "description_es": "Asociado con alteración en la función de las células beta y glucosa en ayuno.",
+              "description_en": "Associated with altered beta-cell function and fasting glucose."
+            },
+            {
+              "genotype": "CG",
+              "risk": "moderate",
+              "description_es": "Riesgo moderado.",
+              "description_en": "Moderate risk."
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs4402960",
+          "gene": "IGF2BP2",
+          "name_es": "Procesamiento del ARN de Factores de Crecimiento",
+          "name_en": "Growth Factor RNA Processing",
+          "chromosome": "3",
+          "position": 185511687,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "high",
+              "description_es": "Asociado a susceptibilidad a Diabetes Tipo 2 mediante alteración de secreción insulínica.",
+              "description_en": "Associated with Type 2 Diabetes susceptibility via altered insulin secretion."
+            },
+            {
+              "genotype": "GT",
+              "risk": "moderate",
+              "description_es": "Riesgo moderado.",
+              "description_en": "Moderate risk."
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        }
+      ]
+    },
+    {
+      "id": "cardiovascular",
+      "name_es": "Riesgo Cardiovascular",
+      "name_en": "Cardiovascular Risk",
+      "icon": "🫀",
+      "markers": [
+        {
+          "rsid": "rs4977574",
+          "gene": "CDKN2B-AS1",
+          "name_es": "Enfermedad Coronaria (Locus 9p21)",
+          "name_en": "Coronary Artery Disease (9p21 Locus)",
+          "chromosome": "9",
+          "position": 22098574,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "high",
+              "description_es": "Riesgo significativamente mayor de enfermedad coronaria temprana.",
+              "description_en": "Significantly higher risk of early coronary artery disease."
+            },
+            {
+              "genotype": "AG",
+              "risk": "moderate",
+              "description_es": "Riesgo moderado elevado.",
+              "description_en": "Moderate elevated risk."
+            }
+          ],
+          "protective_genotypes": [
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs10757278",
+          "gene": "CDKN2B-AS1",
+          "name_es": "Enfermedad Coronaria",
+          "name_en": "Coronary Artery Disease",
+          "chromosome": "9",
+          "position": 22124477,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "high",
+              "description_es": "Riesgo alto de infarto.",
+              "description_en": "High risk of heart attack."
+            },
+            {
+              "genotype": "AG",
+              "risk": "moderate",
+              "description_es": "Riesgo moderado.",
+              "description_en": "Moderate risk."
+            }
+          ],
+          "protective_genotypes": [
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs7412",
+          "gene": "APOE",
+          "name_es": "Apolipoproteína E - Isoforma",
+          "name_en": "Apolipoprotein E - Isoform",
+          "chromosome": "19",
+          "position": 45412079,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "moderate",
+              "description_es": "Asociado con variante APOE2 (menor riesgo Alzheimer, mayor riesgo cardiovascular en ciertos casos).",
+              "description_en": "Associated with APOE2."
+            },
+            {
+              "genotype": "CT",
+              "risk": "moderate",
+              "description_es": "Heterocigoto.",
+              "description_en": "Heterozygous."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs429358",
+          "gene": "APOE",
+          "name_es": "Apolipoproteína E (rs429358)",
+          "name_en": "Apolipoprotein E (rs429358)",
+          "chromosome": "19",
+          "position": 45411941,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "high",
+              "description_es": "Asociado a la isoforma APOE-ε4 (alto riesgo de Alzheimer y niveles elevados de LDL-C).",
+              "description_en": "Associated with APOE-e4 isoform (high Alzheimer's risk and high LDL-C)."
+            },
+            {
+              "genotype": "CT",
+              "risk": "high",
+              "description_es": "Portador de un alelo APOE-ε4. Riesgo de Alzheimer y enfermedad cardiovascular aumentado.",
+              "description_en": "Carrier of one APOE-e4 allele. Increased risk of Alzheimer's and cardiovascular disease."
+            }
+          ],
+          "protective_genotypes": [
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1333049",
+          "gene": "CDKN2B-AS1",
+          "name_es": "Enfermedad Arterial Coronaria (9p21)",
+          "name_en": "Coronary Artery Disease (9p21)",
+          "chromosome": "9",
+          "position": 22125503,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "high",
+              "description_es": "Riesgo aumentado de calcificación coronaria e infarto.",
+              "description_en": "Increased risk of coronary calcification and heart attack."
+            },
+            {
+              "genotype": "CG",
+              "risk": "moderate",
+              "description_es": "Riesgo moderado.",
+              "description_en": "Moderate risk."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs3798220",
+          "gene": "LPA",
+          "name_es": "Niveles de Lipoproteína (a) Elevados",
+          "name_en": "Elevated Lipoprotein (a) Levels",
+          "chromosome": "6",
+          "position": 160961137,
+          "risk_genotypes": [
+            {
+              "genotype": "TC",
+              "risk": "high",
+              "description_es": "Niveles marcadamente elevados de Lp(a). Riesgo alto de ateroesclerosis temprana.",
+              "description_en": "Markedly elevated Lp(a) levels. High risk of early atherosclerosis."
+            },
+            {
+              "genotype": "CC",
+              "risk": "high",
+              "description_es": "Homocigoto para la variante de Lp(a) elevada. Riesgo muy alto de enfermedad vascular.",
+              "description_en": "Homozygous for elevated Lp(a) variant. Very high risk of vascular disease."
+            }
+          ],
+          "protective_genotypes": [
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs10455872",
+          "gene": "LPA",
+          "name_es": "Asociación con Estenosis Aórtica y Lp(a)",
+          "name_en": "Aortic Stenosis & Lp(a) Association",
+          "chromosome": "6",
+          "position": 161010118,
+          "risk_genotypes": [
+            {
+              "genotype": "AG",
+              "risk": "high",
+              "description_es": "Asociado a mayor riesgo de estenosis de la válvula aórtica y niveles altos de Lp(a).",
+              "description_en": "Associated with increased risk of aortic valve stenosis and high Lp(a)."
+            },
+            {
+              "genotype": "GG",
+              "risk": "high",
+              "description_es": "Alto riesgo de enfermedad cardiovascular y estenosis aórtica.",
+              "description_en": "High risk of cardiovascular disease and aortic stenosis."
+            }
+          ],
+          "protective_genotypes": [
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs20455",
+          "gene": "KIF6",
+          "name_es": "Variante KIF6 (Trp719Arg)",
+          "name_en": "KIF6 Variant (Trp719Arg)",
+          "chromosome": "6",
+          "position": 39325078,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "moderate",
+              "description_es": "Mayor respuesta beneficiosa a estatinas pero mayor susceptibilidad inicial a eventos coronarios.",
+              "description_en": "Better response to statins but higher baseline coronary event risk."
+            },
+            {
+              "genotype": "AG",
+              "risk": "moderate",
+              "description_es": "Riesgo moderadamente aumentado.",
+              "description_en": "Moderately increased risk."
+            }
+          ],
+          "protective_genotypes": [
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs599839",
+          "gene": "PSRC1",
+          "name_es": "Niveles de Colesterol LDL",
+          "name_en": "LDL Cholesterol Levels",
+          "chromosome": "1",
+          "position": 109822166,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "high",
+              "description_es": "Asociado con niveles basales más altos de LDL-C ('colesterol malo').",
+              "description_en": "Associated with higher baseline LDL-C ('bad cholesterol') levels."
+            },
+            {
+              "genotype": "AG",
+              "risk": "moderate",
+              "description_es": "Niveles de LDL moderadamente aumentados.",
+              "description_en": "Moderately increased LDL levels."
+            }
+          ],
+          "protective_genotypes": [
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs11206510",
+          "gene": "PCSK9",
+          "name_es": "Regulación de Receptores LDL",
+          "name_en": "LDL Receptor Regulation",
+          "chromosome": "1",
+          "position": 55496039,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "high",
+              "description_es": "Variante común. Niveles normales/altos de LDL.",
+              "description_en": "Common variant. Normal/high LDL levels."
+            }
+          ],
+          "protective_genotypes": [
+            "AA",
+            "AG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs174547",
+          "gene": "FADS1",
+          "name_es": "Niveles de Triglicéridos y Perfil Lipídico",
+          "name_en": "Triglyceride Levels and Lipid Profile",
+          "chromosome": "11",
+          "position": 61570783,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "moderate",
+              "description_es": "Mayor propensión a triglicéridos elevados y menor conversión de Omega-3 vegetal.",
+              "description_en": "Higher propensity for elevated triglycerides and lower plant Omega-3 conversion."
+            },
+            {
+              "genotype": "CT",
+              "risk": "low",
+              "description_es": "Perfil lipídico normal.",
+              "description_en": "Normal lipid profile."
+            }
+          ],
+          "protective_genotypes": [
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs5186",
+          "gene": "AGTR1",
+          "name_es": "Receptor de Angiotensina II Tipo 1 (Hipertensión)",
+          "name_en": "Angiotensin II Receptor Type 1 (Hypertension)",
+          "chromosome": "3",
+          "position": 148459988,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "moderate",
+              "description_es": "Mayor susceptibilidad a hipertensión arterial y vasoconstricción. Sensibilidad al sodio.",
+              "description_en": "Increased susceptibility to hypertension and vasoconstriction. Sodium sensitivity."
+            },
+            {
+              "genotype": "AC",
+              "risk": "low",
+              "description_es": "Riesgo intermedio.",
+              "description_en": "Intermediate risk."
+            }
+          ],
+          "protective_genotypes": [
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1042034",
+          "gene": "ADRB2",
+          "name_es": "Receptor Adrenérgico Beta-2 (Regulación Presión Arterial)",
+          "name_en": "Beta-2 Adrenergic Receptor (Blood Pressure Regulation)",
+          "chromosome": "5",
+          "position": 21225281,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "moderate",
+              "description_es": "Respuesta alterada a beta-bloqueantes y propensión a hipertensión bajo estrés.",
+              "description_en": "Altered response to beta-blockers and propensity to hypertension under stress."
+            },
+            {
+              "genotype": "AG",
+              "risk": "low",
+              "description_es": "Respuesta adrenérgica normal.",
+              "description_en": "Normal adrenergic response."
+            }
+          ],
+          "protective_genotypes": [
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        }
+      ]
+    },
+    {
+      "id": "metabolismo_folato",
+      "name_es": "Metabolismo de Folato (MTHFR)",
+      "name_en": "Folate Metabolism (MTHFR)",
+      "icon": "🧬",
+      "markers": [
+        {
+          "rsid": "rs1801133",
+          "gene": "MTHFR",
+          "name_es": "Variante C677T",
+          "name_en": "C677T Variant",
+          "chromosome": "1",
+          "position": 11856378,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "high",
+              "description_es": "Reducción severa de la enzima MTHFR (~70%). Requiere metilfolato.",
+              "description_en": "Severe reduction of MTHFR enzyme. Requires methylfolate."
+            },
+            {
+              "genotype": "GG",
+              "risk": "high",
+              "description_es": "Reducción severa (alelo depende del chip).",
+              "description_en": "Severe reduction."
+            },
+            {
+              "genotype": "AG",
+              "risk": "moderate",
+              "description_es": "Heterocigoto. Reducción ~30% de eficiencia enzimática.",
+              "description_en": "Heterozygous. ~30% reduction in enzyme efficiency."
+            }
+          ],
+          "protective_genotypes": [
+            "CC",
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1801131",
+          "gene": "MTHFR",
+          "name_es": "Variante A1298C",
+          "name_en": "A1298C Variant",
+          "chromosome": "1",
+          "position": 11854476,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "high",
+              "description_es": "Reducción moderada-severa.",
+              "description_en": "Moderate-severe reduction."
+            },
+            {
+              "genotype": "GT",
+              "risk": "moderate",
+              "description_es": "Heterocigoto.",
+              "description_en": "Heterozygous."
+            },
+            {
+              "genotype": "AC",
+              "risk": "moderate",
+              "description_es": "Heterocigoto.",
+              "description_en": "Heterozygous."
+            }
+          ],
+          "protective_genotypes": [
+            "AA",
+            "GG",
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1801394",
+          "gene": "MTR",
+          "name_es": "Metionina Sintasa (A2756G)",
+          "name_en": "Methionine Synthase (A2756G)",
+          "chromosome": "1",
+          "position": 7870973,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "moderate",
+              "description_es": "Metabolismo de folato y B12 alterado. Mayor riesgo de homocisteína elevada.",
+              "description_en": "Altered folate and B12 metabolism. Increased risk of high homocysteine."
+            },
+            {
+              "genotype": "AG",
+              "risk": "low",
+              "description_es": "Heterocigoto.",
+              "description_en": "Heterozygous."
+            }
+          ],
+          "protective_genotypes": [
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs2236225",
+          "gene": "MTHFD1",
+          "name_es": "Sintasa de Folato Citoplasmática (G1958A)",
+          "name_en": "Cytoplasmic Folate Synthase (G1958A)",
+          "chromosome": "14",
+          "position": 64908845,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "moderate",
+              "description_es": "Mayor susceptibilidad a deficiencia de folato y defectos del tubo neural.",
+              "description_en": "Higher susceptibility to folate deficiency and neural tube defects."
+            },
+            {
+              "genotype": "AG",
+              "risk": "low",
+              "description_es": "Riesgo normal/bajo.",
+              "description_en": "Normal/low risk."
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1051266",
+          "gene": "SLC19A1",
+          "name_es": "Transportador de Folato 1 (G80A)",
+          "name_en": "Folate Transporter 1 (G80A)",
+          "chromosome": "21",
+          "position": 46957794,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "moderate",
+              "description_es": "Menor absorción celular de folato activo.",
+              "description_en": "Reduced cellular uptake of active folate."
+            },
+            {
+              "genotype": "AG",
+              "risk": "low",
+              "description_es": "Heterocigoto.",
+              "description_en": "Heterozygous."
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        }
+      ]
+    },
+    {
+      "id": "farmacogenomica",
+      "name_es": "Farmacogenómica / Dieta",
+      "name_en": "Pharmacogenomics / Diet",
+      "icon": "☕",
+      "markers": [
+        {
+          "rsid": "rs762551",
+          "gene": "CYP1A2",
+          "name_es": "Metabolismo de Cafeína",
+          "name_en": "Caffeine Metabolism",
+          "chromosome": "15",
+          "position": 75041917,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "high",
+              "description_es": "Metabolizador muy lento de cafeína. Mayor riesgo de hipertensión con consumo excesivo.",
+              "description_en": "Very slow caffeine metabolizer. Higher risk of hypertension."
+            },
+            {
+              "genotype": "AC",
+              "risk": "moderate",
+              "description_es": "Metabolizador lento. Limitar a 1-2 tazas al día.",
+              "description_en": "Slow metabolizer. Limit to 1-2 cups a day."
+            }
+          ],
+          "protective_genotypes": [
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs4988235",
+          "gene": "LCT",
+          "name_es": "Tolerancia a la Lactosa",
+          "name_en": "Lactose Tolerance",
+          "chromosome": "2",
+          "position": 136608646,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "high",
+              "description_es": "Intolerante a la lactosa en la adultez.",
+              "description_en": "Lactose intolerant in adulthood."
+            }
+          ],
+          "protective_genotypes": [
+            "TT",
+            "CT",
+            "GG",
+            "AG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs5082",
+          "gene": "APOA2",
+          "name_es": "Sensibilidad a Grasas Saturadas",
+          "name_en": "Saturated Fat Sensitivity",
+          "chromosome": "1",
+          "position": 161193683,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "moderate",
+              "description_es": "Alta sensibilidad a grasas saturadas. Mayor riesgo de obesidad si la dieta es alta en grasas.",
+              "description_en": "High sensitivity to saturated fats."
+            },
+            {
+              "genotype": "AG",
+              "risk": "low",
+              "description_es": "Sensibilidad moderada.",
+              "description_en": "Moderate sensitivity."
+            }
+          ],
+          "protective_genotypes": [
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs671",
+          "gene": "ALDH2",
+          "name_es": "Metabolismo del Alcohol (Flush)",
+          "name_en": "Alcohol Metabolism (Flush)",
+          "chromosome": "12",
+          "position": 112241766,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "high",
+              "description_es": "Incapacidad de metabolizar alcohol. Enrojecimiento severo.",
+              "description_en": "Unable to metabolize alcohol. Severe flushing."
+            },
+            {
+              "genotype": "AG",
+              "risk": "moderate",
+              "description_es": "Metabolismo muy lento.",
+              "description_en": "Very slow metabolism."
+            }
+          ],
+          "protective_genotypes": [
+            "GG",
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1057910",
+          "gene": "CYP2C9",
+          "name_es": "Variante CYP2C9*3 (Metabolismo de Fármacos)",
+          "name_en": "CYP2C9*3 Variant (Drug Metabolism)",
+          "chromosome": "10",
+          "position": 96739660,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "high",
+              "description_es": "Metabolizador pobre de CYP2C9. Eliminación muy lenta de AINEs, warfarina y antidiabéticos.",
+              "description_en": "CYP2C9 poor metabolizer. Extremely slow clearance of NSAIDs, warfarin, and antidiabetics."
+            },
+            {
+              "genotype": "AC",
+              "risk": "moderate",
+              "description_es": "Metabolizador intermedio. Se recomienda precaución con dosificación.",
+              "description_en": "Intermediate metabolizer. Caution with dosing recommended."
+            }
+          ],
+          "protective_genotypes": [
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1799853",
+          "gene": "CYP2C9",
+          "name_es": "Variante CYP2C9*2",
+          "name_en": "CYP2C9*2 Variant",
+          "chromosome": "10",
+          "position": 96702047,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "high",
+              "description_es": "Metabolizador pobre. Eliminación reducida de medicamentos.",
+              "description_en": "Poor metabolizer. Reduced drug clearance."
+            },
+            {
+              "genotype": "CT",
+              "risk": "moderate",
+              "description_es": "Metabolizador intermedio.",
+              "description_en": "Intermediate metabolizer."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs9923231",
+          "gene": "VKORC1",
+          "name_es": "Sensibilidad a la Warfarina / Anticoagulantes",
+          "name_en": "Warfarin / Anticoagulant Sensitivity",
+          "chromosome": "16",
+          "position": 31107689,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "high",
+              "description_es": "Alta sensibilidad a la warfarina. Requiere dosis significativamente más bajas de anticoagulantes para evitar sangrados.",
+              "description_en": "High sensitivity to warfarin. Requires significantly lower doses to prevent bleeding."
+            },
+            {
+              "genotype": "CT",
+              "risk": "moderate",
+              "description_es": "Sensibilidad intermedia.",
+              "description_en": "Intermediate sensitivity."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs4149056",
+          "gene": "SLCO1B1",
+          "name_es": "Efectos Secundarios de Estatinas (Miopatía)",
+          "name_en": "Statin Side Effects (Myopathy)",
+          "chromosome": "12",
+          "position": 21331549,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "high",
+              "description_es": "Alto riesgo de miopatía o dolor muscular inducido por estatinas (especialmente simvastatina).",
+              "description_en": "High risk of statin-induced myopathy or muscle pain (especially simvastatin)."
+            },
+            {
+              "genotype": "TC",
+              "risk": "moderate",
+              "description_es": "Riesgo moderado de miopatía con estatinas.",
+              "description_en": "Moderate risk of statin myopathy."
+            }
+          ],
+          "protective_genotypes": [
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs12248560",
+          "gene": "CYP2C19",
+          "name_es": "Variante CYP2C19*17 (Metabolizador Ultra-Rápido)",
+          "name_en": "CYP2C19*17 Variant (Ultra-Rapid Metabolizer)",
+          "chromosome": "10",
+          "position": 96521657,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "info",
+              "description_es": "Metabolizador ultra-rápido. Menor eficacia de omeprazol/clopidogrel.",
+              "description_en": "Ultra-rapid metabolizer. Lower efficacy of omeprazole/clopidogrel."
+            },
+            {
+              "genotype": "CT",
+              "risk": "info",
+              "description_es": "Metabolizador rápido intermedio.",
+              "description_en": "Intermediate rapid metabolizer."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs4244285",
+          "gene": "CYP2C19",
+          "name_es": "Variante CYP2C19*2 (Metabolizador Pobre)",
+          "name_en": "CYP2C19*2 Variant (Poor Metabolizer)",
+          "chromosome": "10",
+          "position": 96541616,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "high",
+              "description_es": "Metabolizador pobre. Resistencia/menor respuesta a clopidogrel.",
+              "description_en": "Poor metabolizer. Resistance/lower response to clopidogrel."
+            },
+            {
+              "genotype": "AG",
+              "risk": "moderate",
+              "description_es": "Metabolizador intermedio.",
+              "description_en": "Intermediate metabolizer."
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1045642",
+          "gene": "ABCB1",
+          "name_es": "Resistencia de Transporte Multidroga (MDR1)",
+          "name_en": "Multidrug Transport Resistance (MDR1)",
+          "chromosome": "7",
+          "position": 87138645,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "moderate",
+              "description_es": "Cambio en la absorción y distribución de digoxina y otros compuestos celulares.",
+              "description_en": "Change in absorption and distribution of digoxin and other cellular compounds."
+            },
+            {
+              "genotype": "CT",
+              "risk": "low",
+              "description_es": "Transporte de sustratos normal-bajo.",
+              "description_en": "Normal-low substrate transport."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs2032582",
+          "gene": "ABCB1",
+          "name_es": "Aclaramiento y Absorción Farmacológica",
+          "name_en": "Pharmacological Clearance & Absorption",
+          "chromosome": "7",
+          "position": 87160618,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "moderate",
+              "description_es": "Afecta la eficacia y efectos adversos de diversos fármacos (antidepresivos, inmunosupresores).",
+              "description_en": "Affects the efficacy and adverse effects of various drugs (antidepressants, immunosuppressants)."
+            }
+          ],
+          "protective_genotypes": [
+            "GG",
+            "GT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        }
+      ]
+    },
+    {
+      "id": "trombofilia",
+      "name_es": "Trombofilia",
+      "name_en": "Thrombophilia",
+      "icon": "🩸",
+      "markers": [
+        {
+          "rsid": "rs6025",
+          "gene": "F5",
+          "name_es": "Factor V Leiden",
+          "name_en": "Factor V Leiden",
+          "chromosome": "1",
+          "position": 169519049,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "high",
+              "description_es": "Alto riesgo de coágulos sanguíneos (Trombosis venosa profunda).",
+              "description_en": "High risk of blood clots."
+            },
+            {
+              "genotype": "AG",
+              "risk": "moderate",
+              "description_es": "Riesgo moderado elevado.",
+              "description_en": "Moderate risk."
+            }
+          ],
+          "protective_genotypes": [
+            "GG",
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1799963",
+          "gene": "F2",
+          "name_es": "Protrombina G20210A (Mutación de Protrombina)",
+          "name_en": "Prothrombin G20210A (Prothrombin Mutation)",
+          "chromosome": "11",
+          "position": 46761055,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "high",
+              "description_es": "Alto riesgo de eventos tromboembólicos venosos por exceso de producción de protrombina.",
+              "description_en": "High risk of venous thromboembolic events due to overproduction of prothrombin."
+            },
+            {
+              "genotype": "AG",
+              "risk": "high",
+              "description_es": "Heterocigoto. Riesgo de trombosis venosa aumentado ~3 a 5 veces.",
+              "description_en": "Heterozygous. 3 to 5-fold increased risk of venous thrombosis."
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs8176719",
+          "gene": "ABO",
+          "name_es": "Grupo Sanguíneo y Riesgo Tromboembólico",
+          "name_en": "Blood Type and Thromboembolic Risk",
+          "chromosome": "9",
+          "position": 136149176,
+          "risk_genotypes": [
+            {
+              "genotype": "DD",
+              "risk": "moderate",
+              "description_es": "Grupo sanguíneo No-O. Ligeramente mayor riesgo de trombosis que el grupo O.",
+              "description_en": "Non-O blood group. Slightly higher thrombosis risk than O group."
+            },
+            {
+              "genotype": "DI",
+              "risk": "moderate",
+              "description_es": "Portador de alelo No-O.",
+              "description_en": "Non-O allele carrier."
+            }
+          ],
+          "protective_genotypes": [
+            "II"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs5918",
+          "gene": "ITGB3",
+          "name_es": "Glicoproteína Plaquetaria IIIa (HPA-1)",
+          "name_en": "Platelet Glycoprotein IIIa (HPA-1)",
+          "chromosome": "17",
+          "position": 45360730,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "moderate",
+              "description_es": "Aumento en la agregación plaquetaria y resistencia a aspirina.",
+              "description_en": "Increased platelet aggregation and aspirin resistance."
+            },
+            {
+              "genotype": "TC",
+              "risk": "moderate",
+              "description_es": "Riesgo levemente aumentado de eventos cardiovasculares agudos.",
+              "description_en": "Slightly increased risk of acute cardiovascular events."
+            }
+          ],
+          "protective_genotypes": [
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs2070733",
+          "gene": "NOS3",
+          "name_es": "Sintasa de Óxido Nítrico Endotelial (Circulación)",
+          "name_en": "Endothelial Nitric Oxide Synthase (Circulation)",
+          "chromosome": "7",
+          "position": 150690000,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "moderate",
+              "description_es": "Menor producción de óxido nítrico. Tendencia a vasoconstricción y mayor viscosidad plaquetaria.",
+              "description_en": "Lower nitric oxide production. Tendency to vasoconstriction and higher platelet viscosity."
+            },
+            {
+              "genotype": "GT",
+              "risk": "low",
+              "description_es": "Nivel intermedio.",
+              "description_en": "Intermediate level."
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        }
+      ]
+    },
+    {
+      "id": "hemocromatosis",
+      "name_es": "Hemocromatosis (Sobrecarga de Hierro)",
+      "name_en": "Hemochromatosis (Iron Overload)",
+      "icon": "⚙️",
+      "markers": [
+        {
+          "rsid": "rs1799945",
+          "gene": "HFE",
+          "name_es": "Mutación H63D",
+          "name_en": "H63D Mutation",
+          "chromosome": "6",
+          "position": 26091179,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "moderate",
+              "description_es": "Riesgo leve-moderado de sobrecarga de hierro.",
+              "description_en": "Mild-moderate risk of iron overload."
+            },
+            {
+              "genotype": "CG",
+              "risk": "low",
+              "description_es": "Portador de variante H63D.",
+              "description_en": "Carrier of H63D variant."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1800730",
+          "gene": "HFE",
+          "name_es": "Mutación S65C",
+          "name_en": "S65C Mutation",
+          "chromosome": "6",
+          "position": 26091185,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "moderate",
+              "description_es": "Riesgo leve. Variante rara.",
+              "description_en": "Mild risk. Rare variant."
+            },
+            {
+              "genotype": "AT",
+              "risk": "low",
+              "description_es": "Portador.",
+              "description_en": "Carrier."
+            }
+          ],
+          "protective_genotypes": [
+            "AA",
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1800562",
+          "gene": "HFE",
+          "name_es": "Mutación C282Y (Principal variante de Hemocromatosis)",
+          "name_en": "C282Y Mutation (Major Hemochromatosis Variant)",
+          "chromosome": "6",
+          "position": 26092913,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "high",
+              "description_es": "Homocigoto C282Y. Riesgo muy alto de Hemocromatosis Hereditaria (acumulación tóxica de hierro).",
+              "description_en": "Homozygous C282Y. Very high risk of Hereditary Hemochromatosis (toxic iron overload)."
+            },
+            {
+              "genotype": "AG",
+              "risk": "low",
+              "description_es": "Portador sano (heterocigoto). Riesgo de sobrecarga solo si se combina con otra mutación (ej. H63D).",
+              "description_en": "Healthy carrier. Overload risk only if combined with another mutation (e.g. H63D)."
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs707830",
+          "gene": "HFE",
+          "name_es": "Variante de Regulación Promotora HFE",
+          "name_en": "HFE Promoter Regulation Variant",
+          "chromosome": "6",
+          "position": 26090000,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "low",
+              "description_es": "Modulación menor en la tasa de absorción de hierro.",
+              "description_en": "Minor modulation in iron absorption rate."
+            }
+          ],
+          "protective_genotypes": [
+            "GG",
+            "AG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        }
+      ]
+    },
+    {
+      "id": "celiaquia",
+      "name_es": "Enfermedad Celíaca",
+      "name_en": "Celiac Disease",
+      "icon": "🌾",
+      "markers": [
+        {
+          "rsid": "rs2187668",
+          "gene": "HLA-DQA1",
+          "name_es": "Variante HLA-DQ2.5",
+          "name_en": "HLA-DQ2.5 Variant",
+          "chromosome": "6",
+          "position": 32605884,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "high",
+              "description_es": "Alto riesgo genético para enfermedad celíaca (si consume gluten).",
+              "description_en": "High genetic risk for celiac disease."
+            },
+            {
+              "genotype": "CT",
+              "risk": "moderate",
+              "description_es": "Riesgo moderado. Portador parcial.",
+              "description_en": "Moderate risk. Partial carrier."
+            }
+          ],
+          "protective_genotypes": [
+            "TT",
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs3184504",
+          "gene": "SH2B3",
+          "name_es": "Susceptibilidad a Enfermedad Celíaca y Autoinmunidad",
+          "name_en": "Celiac Disease and Autoimmunity Susceptibility",
+          "chromosome": "12",
+          "position": 111884608,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "moderate",
+              "description_es": "Riesgo aumentado de celiaquía y otras condiciones autoinmunes (T1D, hipotiroidismo).",
+              "description_en": "Increased risk of celiac disease and other autoimmune conditions."
+            },
+            {
+              "genotype": "CT",
+              "risk": "low",
+              "description_es": "Riesgo intermedio.",
+              "description_en": "Intermediate risk."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs9273363",
+          "gene": "HLA-DQB1",
+          "name_es": "Variante HLA-DQ2.2 / Riesgo Celíaco",
+          "name_en": "HLA-DQ2.2 Variant / Celiac Risk",
+          "chromosome": "6",
+          "position": 32626272,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "high",
+              "description_es": "Presencia de alelo de riesgo secundario HLA-DQB1. Modula la afinidad al gluten.",
+              "description_en": "Presence of secondary risk allele HLA-DQB1. Modulates gluten affinity."
+            }
+          ],
+          "protective_genotypes": [
+            "AA",
+            "AG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs3021544",
+          "gene": "HLA-DRB1",
+          "name_es": "Marcador de Autoinmunidad Celíaca y Artritis",
+          "name_en": "Celiac and Arthritis Autoimmunity Marker",
+          "chromosome": "6",
+          "position": 32550000,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "moderate",
+              "description_es": "Asociado a respuestas inmunes cruzadas a nivel intestinal y articular.",
+              "description_en": "Associated with cross-immune responses in gut and joints."
+            }
+          ],
+          "protective_genotypes": [
+            "TT",
+            "CT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        }
+      ]
+    },
+    {
+      "id": "rasgos",
+      "name_es": "Neurotransmisores y Rasgos",
+      "name_en": "Neurotransmisores & Traits",
+      "icon": "🧠",
+      "markers": [
+        {
+          "rsid": "rs4680",
+          "gene": "COMT",
+          "name_es": "Enzima COMT (Guerrero vs Explorador)",
+          "name_en": "COMT Enzyme (Warrior vs Worrier)",
+          "chromosome": "22",
+          "position": 19951271,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "info",
+              "description_es": "'Worrier' (Explorador). Dopamina alta, buena memoria, propenso a estrés.",
+              "description_en": "'Worrier'. High dopamine, good memory, prone to stress."
+            },
+            {
+              "genotype": "GG",
+              "risk": "info",
+              "description_es": "'Warrior' (Guerrero). Dopamina baja, resiste estrés, menor memoria a corto plazo.",
+              "description_en": "'Warrior'. Low dopamine, stress resilient."
+            },
+            {
+              "genotype": "AG",
+              "risk": "low",
+              "description_es": "Balanceado. Lo mejor de ambos mundos.",
+              "description_en": "Balanced. Best of both worlds."
+            }
+          ],
+          "protective_genotypes": [],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1800497",
+          "gene": "DRD2",
+          "name_es": "Receptor de Dopamina D2 (Taq1A)",
+          "name_en": "Dopamine D2 Receptor",
+          "chromosome": "11",
+          "position": 113270828,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "moderate",
+              "description_es": "Menos receptores D2. Tendencia a adicciones/atracones.",
+              "description_en": "Fewer D2 receptors. Addiction/binge eating tendency."
+            },
+            {
+              "genotype": "AG",
+              "risk": "low",
+              "description_es": "Heterocigoto.",
+              "description_en": "Heterozygous."
+            }
+          ],
+          "protective_genotypes": [
+            "GG",
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1815739",
+          "gene": "ACTN3",
+          "name_es": "Tipo de Fibra Muscular",
+          "name_en": "Muscle Fiber Type",
+          "chromosome": "11",
+          "position": 66328095,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "info",
+              "description_es": "Sin ACTN3. Mejor para resistencia (maratón).",
+              "description_en": "No ACTN3. Better for endurance."
+            },
+            {
+              "genotype": "CC",
+              "risk": "info",
+              "description_es": "Doble ACTN3. Mejor para sprints/fuerza explosiva.",
+              "description_en": "Double ACTN3. Better for sprints/power."
+            },
+            {
+              "genotype": "TC",
+              "risk": "low",
+              "description_es": "Versátil. Tipo de fibras musculares mixto.",
+              "description_en": "Versatile. Mixed muscle fibers."
+            }
+          ],
+          "protective_genotypes": [],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1805007",
+          "gene": "MC1R",
+          "name_es": "Variante de Cabello Rojo / Piel Clara (Arg151Cys)",
+          "name_en": "Red Hair / Fair Skin Variant (Arg151Cys)",
+          "chromosome": "16",
+          "position": 89986164,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "info",
+              "description_es": "Cabello rojo, piel muy clara, alta propensión a pecas y quemaduras solares.",
+              "description_en": "Red hair, fair skin, high freckle and sunburn propensity."
+            },
+            {
+              "genotype": "CT",
+              "risk": "info",
+              "description_es": "Portador de variante de cabello rojo. Sensibilidad solar intermedia.",
+              "description_en": "Carrier of red hair variant. Intermediate sun sensitivity."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1805008",
+          "gene": "MC1R",
+          "name_es": "Variante de Cabello Rojo (Arg160Trp)",
+          "name_en": "Red Hair Variant (Arg160Trp)",
+          "chromosome": "16",
+          "position": 89986144,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "info",
+              "description_es": "Cabello rojo y piel clara.",
+              "description_en": "Red hair and fair skin."
+            },
+            {
+              "genotype": "CT",
+              "risk": "info",
+              "description_es": "Portador.",
+              "description_en": "Carrier."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs6265",
+          "gene": "BDNF",
+          "name_es": "Factor Neurotrófico Derivado del Cerebro (Val66Met)",
+          "name_en": "Brain-Derived Neurotrophic Factor (Val66Met)",
+          "chromosome": "11",
+          "position": 27679916,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "info",
+              "description_es": "Asociado a menor secreción de BDNF. Afecta memoria y plasticidad neuronal.",
+              "description_en": "Associated with lower BDNF secretion. Affects memory and neuroplasticity."
+            },
+            {
+              "genotype": "AG",
+              "risk": "info",
+              "description_es": "Plasticidad neuronal normal-baja.",
+              "description_en": "Normal-low neuroplasticity."
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs53576",
+          "gene": "OXTR",
+          "name_es": "Receptor de Oxitocina (Sociabilidad)",
+          "name_en": "Oxytocin Receptor (Sociability)",
+          "chromosome": "3",
+          "position": 8808256,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "info",
+              "description_es": "Menor sensibilidad a la oxitocina. Tendencia a menor empatía bajo estrés.",
+              "description_en": "Lower oxytocin sensitivity. Tendency to lower empathy under stress."
+            },
+            {
+              "genotype": "AG",
+              "risk": "info",
+              "description_es": "Sociabilidad balanceada.",
+              "description_en": "Balanced sociability."
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1800955",
+          "gene": "DRD4",
+          "name_es": "Gen del Receptor de Dopamina D4 (Búsqueda de Novedad)",
+          "name_en": "Dopamine D4 Receptor Gene (Novelty Seeking)",
+          "chromosome": "11",
+          "position": 637000,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "info",
+              "description_es": "Asociado con puntuaciones más altas en rasgos de búsqueda de novedades y toma de riesgos.",
+              "description_en": "Associated with higher scores in novelty seeking and risk-taking traits."
+            },
+            {
+              "genotype": "CT",
+              "risk": "info",
+              "description_es": "Búsqueda de novedad moderada.",
+              "description_en": "Moderate novelty seeking."
+            }
+          ],
+          "protective_genotypes": [
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs6193",
+          "gene": "NR3C1",
+          "name_es": "Receptor de Glucocorticoides (Resiliencia al Estrés)",
+          "name_en": "Glucocorticoid Receptor (Stress Resilience)",
+          "chromosome": "5",
+          "position": 142600000,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "info",
+              "description_es": "Sensibilidad aumentada al cortisol. Mayor vulnerabilidad al estrés crónico.",
+              "description_en": "Increased sensitivity to cortisol. Higher vulnerability to chronic stress."
+            }
+          ],
+          "protective_genotypes": [
+            "AA",
+            "AG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        }
+      ]
+    },
+    {
+      "id": "obesidad",
+      "name_es": "Predisposición a Obesidad",
+      "name_en": "Obesity Predisposition",
+      "icon": "⚖️",
+      "markers": [
+        {
+          "rsid": "rs9939609",
+          "gene": "FTO",
+          "name_es": "Gen de la Obesidad (FTO)",
+          "name_en": "Obesity Gene (FTO)",
+          "chromosome": "16",
+          "position": 53820527,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "high",
+              "description_es": "Alto riesgo de obesidad. Fuerte preferencia por alimentos calóricos.",
+              "description_en": "High risk of obesity. Strong preference for caloric foods."
+            },
+            {
+              "genotype": "AT",
+              "risk": "moderate",
+              "description_es": "Riesgo moderado de IMC alto.",
+              "description_en": "Moderate risk for high BMI."
+            }
+          ],
+          "protective_genotypes": [
+            "TT",
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs17782344",
+          "gene": "MC4R",
+          "name_es": "Receptor de Melanocortina 4 (Sobreingesta)",
+          "name_en": "Melanocortin 4 Receptor (Overeating)",
+          "chromosome": "18",
+          "position": 58025272,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "high",
+              "description_es": "Asociado con sobreingesta calórica y preferencia por bocadillos. Mayor riesgo de obesidad infantil y adulta.",
+              "description_en": "Associated with caloric overeating and snacking preference. Higher risk of childhood and adult obesity."
+            },
+            {
+              "genotype": "TC",
+              "risk": "moderate",
+              "description_es": "Riesgo moderado de obesidad.",
+              "description_en": "Moderate risk of obesity."
+            }
+          ],
+          "protective_genotypes": [
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1801214",
+          "gene": "ADRB3",
+          "name_es": "Receptor Adrenérgico Beta-3 (Termogénesis)",
+          "name_en": "Beta-3 Adrenergic Receptor (Thermogenesis)",
+          "chromosome": "8",
+          "position": 6303022,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "moderate",
+              "description_es": "Metabolismo basal ligeramente lento y dificultad para quemar grasa visceral.",
+              "description_en": "Slightly slow basal metabolism and difficulty burning visceral fat."
+            },
+            {
+              "genotype": "CT",
+              "risk": "low",
+              "description_es": "Metabolismo normal.",
+              "description_en": "Normal metabolism."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs7566605",
+          "gene": "INSIG2",
+          "name_es": "Regulación de Síntesis de Colesterol y Obesidad",
+          "name_en": "Cholesterol Synthesis and Obesity Regulation",
+          "chromosome": "2",
+          "position": 118836025,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "moderate",
+              "description_es": "Asociado con una predisposición general a un índice de masa corporal (IMC) más elevado.",
+              "description_en": "Associated with a general predisposition to a higher body mass index (BMI)."
+            }
+          ],
+          "protective_genotypes": [
+            "GG",
+            "CG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        }
+      ]
+    },
+    {
+      "id": "longevidad",
+      "name_es": "Longevidad y Envejecimiento Celular",
+      "name_en": "Longevidad & Cellular Aging",
+      "icon": "⏳",
+      "markers": [
+        {
+          "rsid": "rs2802292",
+          "gene": "FOXO3",
+          "name_es": "Gen de la Longevidad FOXO3",
+          "name_en": "Longevity Gene FOXO3",
+          "chromosome": "6",
+          "position": 108982823,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "info",
+              "description_es": "Portador de la variante de longevidad de FOXO3. Asociado con mayor esperanza de vida y envejecimiento saludable.",
+              "description_en": "Carrier of the FOXO3 longevity variant. Associated with increased lifespan."
+            },
+            {
+              "genotype": "TG",
+              "risk": "info",
+              "description_es": "Heterocigoto para la variante de longevidad.",
+              "description_en": "Heterozygous for the longevity variant."
+            }
+          ],
+          "protective_genotypes": [
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1800795",
+          "gene": "IL6",
+          "name_es": "Gen de la Interleuquina 6 (Inflamación sistémica)",
+          "name_en": "Interleukin 6 Gene (Systemic Inflammation)",
+          "chromosome": "7",
+          "position": 22766645,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "moderate",
+              "description_es": "Mayor susceptibilidad a inflamación crónica y menor índice de longevidad saludable.",
+              "description_en": "Higher susceptibility to chronic inflammation and lower healthy lifespan index."
+            },
+            {
+              "genotype": "GC",
+              "risk": "low",
+              "description_es": "Niveles normales/intermedios de IL-6.",
+              "description_en": "Normal/intermediate IL-6 levels."
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1800629",
+          "gene": "TNF",
+          "name_es": "Factor de Necrosis Tumoral (TNF-alfa)",
+          "name_en": "Tumor Necrosis Factor (TNF-alpha)",
+          "chromosome": "6",
+          "position": 31543031,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "moderate",
+              "description_es": "Asociado a mayor producción de TNF-alfa. Nivel elevado de inflamación celular (inflammaging).",
+              "description_en": "Associated with higher TNF-alpha production. Elevated cellular inflammation (inflammaging)."
+            },
+            {
+              "genotype": "GA",
+              "risk": "low",
+              "description_es": "Producción inflamatoria normal.",
+              "description_en": "Normal inflammatory production."
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        }
+      ]
+    },
+    {
+      "id": "sueno_circadiano",
+      "name_es": "Sueño y Ritmos Circadianos",
+      "name_en": "Sleep & Circadian Rhythms",
+      "icon": "🌙",
+      "markers": [
+        {
+          "rsid": "rs1801260",
+          "gene": "CLOCK",
+          "name_es": "Gen del Reloj Circadiano CLOCK (Cronotipo)",
+          "name_en": "CLOCK Circadian Gene (Chronotype)",
+          "chromosome": "4",
+          "position": 56301369,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "info",
+              "description_es": "Cronotipo vespertino. Mayor dificultad para levantarse temprano e irregularidad en horarios.",
+              "description_en": "Evening chronotype. Greater difficulty waking early and irregular schedule tendency."
+            },
+            {
+              "genotype": "AG",
+              "risk": "info",
+              "description_es": "Cronotipo intermedio.",
+              "description_en": "Intermediate chronotype."
+            }
+          ],
+          "protective_genotypes": [
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1805124",
+          "gene": "PER3",
+          "name_es": "Duración del Sueño y Alerta Matutina",
+          "name_en": "Sleep Duration & Morning Alertness",
+          "chromosome": "1",
+          "position": 38645420,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "info",
+              "description_es": "Mayor requerimiento de sueño profundo. Sensible a la privación de sueño.",
+              "description_en": "Higher deep sleep requirement. Sensitive to sleep deprivation."
+            },
+            {
+              "genotype": "TT",
+              "risk": "info",
+              "description_es": "Menor necesidad de sueño. Resiliencia moderada a trasnochar.",
+              "description_en": "Lower sleep need. Moderate resilience to staying up late."
+            }
+          ],
+          "protective_genotypes": [
+            "GT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs11824009",
+          "gene": "DEC2",
+          "name_es": "Variante del Durmiente Corto (Short Sleeper)",
+          "name_en": "Short Sleeper Variant (DEC2)",
+          "chromosome": "12",
+          "position": 26230000,
+          "risk_genotypes": [
+            {
+              "genotype": "CG",
+              "risk": "info",
+              "description_es": "Variante rara asociada a la necesidad de dormir significativamente menos horas (~6h o menos) sin efectos adversos.",
+              "description_en": "Rare variant associated with needing significantly fewer sleep hours (~6h or less) without adverse effects."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        }
+      ]
+    },
+    {
+      "id": "vitaminas_minerales",
+      "name_es": "Vitaminas y Minerales",
+      "name_en": "Vitamins & Minerals",
+      "icon": "🍊",
+      "markers": [
+        {
+          "rsid": "rs1544410",
+          "gene": "VDR",
+          "name_es": "Receptor de Vitamina D (BsmI)",
+          "name_en": "Vitamin D Receptor (BsmI)",
+          "chromosome": "12",
+          "position": 48239835,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "moderate",
+              "description_es": "Menor eficiencia en el receptor de Vitamina D. Mayor propensión a deficiencia circulante y menor densidad ósea.",
+              "description_en": "Lower efficiency in Vitamin D Receptor. Higher propensity for circulating deficiency."
+            },
+            {
+              "genotype": "AG",
+              "risk": "low",
+              "description_es": "Eficacia del receptor normal-baja.",
+              "description_en": "Normal-low receptor efficiency."
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs2282679",
+          "gene": "GC",
+          "name_es": "Proteína de Unión a Vitamina D (Transporte)",
+          "name_en": "Vitamin D Binding Protein (Transport)",
+          "chromosome": "4",
+          "position": 72608383,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "high",
+              "description_es": "Niveles séricos basales significativamente reducidos de Vitamina D. Requiere mayor exposición solar o suplementación.",
+              "description_en": "Significantly reduced basal serum Vitamin D levels. Requires higher sun exposure or supplementation."
+            },
+            {
+              "genotype": "TG",
+              "risk": "moderate",
+              "description_es": "Niveles de transporte de Vitamina D reducidos.",
+              "description_en": "Reduced Vitamin D transport levels."
+            }
+          ],
+          "protective_genotypes": [
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs601338",
+          "gene": "FUT2",
+          "name_es": "Absorción de Vitamina B12",
+          "name_en": "Vitamin B12 Absorption",
+          "chromosome": "19",
+          "position": 49200000,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "high",
+              "description_es": "Estado no secretor. Absorción intestinal de Vitamina B12 muy reducida. Mayor riesgo de deficiencia de B12.",
+              "description_en": "Non-secretor status. Extremely reduced intestinal absorption of Vitamin B12. Higher B12 deficiency risk."
+            },
+            {
+              "genotype": "AG",
+              "risk": "low",
+              "description_es": "Estado secretor parcial.",
+              "description_en": "Partial secretor status."
+            }
+          ],
+          "protective_genotypes": [
+            "GG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1801264",
+          "gene": "SLC23A1",
+          "name_es": "Transportador de Vitamina C",
+          "name_en": "Vitamin C Transporter",
+          "chromosome": "5",
+          "position": 138612000,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "moderate",
+              "description_es": "Menor absorción y reciclaje celular de Vitamina C circulante. Se sugiere mayor consumo diario.",
+              "description_en": "Lower cellular uptake and recycling of circulating Vitamin C. Higher daily intake suggested."
+            },
+            {
+              "genotype": "AG",
+              "risk": "low",
+              "description_es": "Transporte de Vitamina C normal.",
+              "description_en": "Normal Vitamin C transport."
+            }
+          ],
+          "protective_genotypes": [
+            "AA"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs17289394",
+          "gene": "BCO1",
+          "name_es": "Conversión de Beta-caroteno a Vitamina A",
+          "name_en": "Beta-carotene to Vitamin A Conversion",
+          "chromosome": "16",
+          "position": 47473220,
+          "risk_genotypes": [
+            {
+              "genotype": "GG",
+              "risk": "moderate",
+              "description_es": "Conversión reducida de beta-caroteno vegetal a la forma activa de Vitamina A (retinol) en un ~30%.",
+              "description_en": "Reduced conversion of plant beta-carotene to active Vitamin A (retinol) by ~30%."
+            },
+            {
+              "genotype": "TG",
+              "risk": "low",
+              "description_es": "Conversión normal-baja.",
+              "description_en": "Normal-low conversion."
+            }
+          ],
+          "protective_genotypes": [
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs4654748",
+          "gene": "NBPF3",
+          "name_es": "Niveles y Degradación de Vitamina B6",
+          "name_en": "Vitamin B6 Levels and Degradation",
+          "chromosome": "1",
+          "position": 21786068,
+          "risk_genotypes": [
+            {
+              "genotype": "CC",
+              "risk": "moderate",
+              "description_es": "Asociado a mayor aclaramiento y degradación de Vitamina B6 en plasma. Mayor necesidad diaria.",
+              "description_en": "Associated with faster clearance and degradation of plasma Vitamin B6. Higher daily requirement."
+            },
+            {
+              "genotype": "CT",
+              "risk": "low",
+              "description_es": "Niveles de Vitamina B6 estables.",
+              "description_en": "Stable Vitamin B6 levels."
+            }
+          ],
+          "protective_genotypes": [
+            "TT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        }
+      ]
+    },
+    {
+      "id": "detox_antioxidantes",
+      "name_es": "Capacidad Antioxidante y Detox",
+      "name_en": "Antioxidant & Detox Capacity",
+      "icon": "🛡️",
+      "markers": [
+        {
+          "rsid": "rs1799807",
+          "gene": "GPX1",
+          "name_es": "Glutatión Peroxidasa (Protección Celular)",
+          "name_en": "Glutathione Peroxidase (Cellular Protection)",
+          "chromosome": "3",
+          "position": 165548529,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "moderate",
+              "description_es": "Menor actividad de la enzima antioxidante GPX1. Mayor susceptibilidad al estrés oxidativo de metales pesados.",
+              "description_en": "Lower activity of the GPX1 antioxidant enzyme. Higher susceptibility to heavy metal oxidative stress."
+            },
+            {
+              "genotype": "CT",
+              "risk": "low",
+              "description_es": "Actividad antioxidante intermedia.",
+              "description_en": "Intermediate antioxidant activity."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1001179",
+          "gene": "CAT",
+          "name_es": "Enzima Catalasa (Desintoxicación de Peróxido)",
+          "name_en": "Catalase Enzyme (Peroxide Detoxification)",
+          "chromosome": "11",
+          "position": 34460231,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "moderate",
+              "description_es": "Actividad reducida de la enzima Catalasa. Menor capacidad para neutralizar peróxido de hidrógeno en células.",
+              "description_en": "Reduced Catalase enzyme activity. Lower capacity to neutralize hydrogen peroxide in cells."
+            },
+            {
+              "genotype": "CT",
+              "risk": "low",
+              "description_es": "Actividad catalasa normal-baja.",
+              "description_en": "Normal-low catalase activity."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs4880",
+          "gene": "SOD2",
+          "name_es": "Superóxido Dismutasa Mitocondrial (SOD2)",
+          "name_en": "Mitochondrial Superoxide Dismutase (SOD2)",
+          "chromosome": "6",
+          "position": 160113872,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "moderate",
+              "description_es": "Transporte ineficaz de SOD2 a la mitocondria. Mayor acumulación de radicales libres en el tejido celular.",
+              "description_en": "Inefficient transport of SOD2 to mitochondria. Higher accumulation of free radicals in cellular tissue."
+            },
+            {
+              "genotype": "CT",
+              "risk": "low",
+              "description_es": "Transporte mitocondrial normal.",
+              "description_en": "Normal mitochondrial transport."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1800566",
+          "gene": "NQO1",
+          "name_es": "NAD(P)H Quinona Deshidrogenasa 1 (Detox de Quinonas)",
+          "name_en": "NAD(P)H Quinone Dehydrogenase 1 (Quinone Detox)",
+          "chromosome": "16",
+          "position": 69745145,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "moderate",
+              "description_es": "Reducción significativa en la detoxificación celular de xenobióticos y quinonas reactivas.",
+              "description_en": "Significant reduction in cellular detoxification of xenobiotics and reactive quinones."
+            }
+          ],
+          "protective_genotypes": [
+            "CC",
+            "CT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        }
+      ]
+    },
+    {
+      "id": "rendimiento_fisico",
+      "name_es": "Rendimiento Físico y Recuperación",
+      "name_en": "Physical Performance & Recovery",
+      "icon": "💪",
+      "markers": [
+        {
+          "rsid": "rs17608059",
+          "gene": "AMPD1",
+          "name_es": "Deficiencia de Adenosina Monofosfato Desaminasa (Fatiga Muscular)",
+          "name_en": "AMP Deaminase 1 Deficiency (Muscle Fatigue)",
+          "chromosome": "1",
+          "position": 13910549,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "moderate",
+              "description_es": "Mayor propensión a calambres, fatiga muscular rápida y dolor tras ejercicio intenso.",
+              "description_en": "Higher propensity for cramps, rapid muscle fatigue, and soreness after intense exercise."
+            },
+            {
+              "genotype": "CT",
+              "risk": "low",
+              "description_es": "Propensión intermedia a fatiga.",
+              "description_en": "Intermediate fatigue propensity."
+            }
+          ],
+          "protective_genotypes": [
+            "CC"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1804000",
+          "gene": "NOS3",
+          "name_es": "Sintasa de Óxido Nítrico (Recuperación y Oxigenación)",
+          "name_en": "Nitric Oxide Synthase (Recovery & Oxygenation)",
+          "chromosome": "7",
+          "position": 150700000,
+          "risk_genotypes": [
+            {
+              "genotype": "AA",
+              "risk": "moderate",
+              "description_es": "Menor flujo sanguíneo muscular periférico. Recuperación ligeramente más lenta tras el entrenamiento.",
+              "description_en": "Reduced peripheral muscle blood flow. Slightly slower post-workout recovery."
+            }
+          ],
+          "protective_genotypes": [
+            "GG",
+            "AG"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        },
+        {
+          "rsid": "rs1799983",
+          "gene": "NOS3",
+          "name_es": "Variante Glu298Asp (Eficiencia Cardiovascular en Deporte)",
+          "name_en": "Glu298Asp Variant (Cardiovascular Efficiency in Sport)",
+          "chromosome": "7",
+          "position": 150701000,
+          "risk_genotypes": [
+            {
+              "genotype": "TT",
+              "risk": "moderate",
+              "description_es": "Eficiencia respiratoria y de transporte de oxígeno ligeramente reducida en esfuerzos de alta intensidad.",
+              "description_en": "Slightly reduced respiratory and oxygen transport efficiency under high-intensity effort."
+            }
+          ],
+          "protective_genotypes": [
+            "GG",
+            "GT"
+          ],
+          "source": "ClinVar / PharmGKB / GWAS Catalog"
+        }
+      ]
+    }
+  ]
+}

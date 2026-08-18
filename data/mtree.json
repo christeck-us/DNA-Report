@@ -1,0 +1,3701 @@
+{
+  "L0": {
+    "parent": null,
+    "snps": [
+      {
+        "name": "L0-defining",
+        "rsid": "rs2853825",
+        "pos": 263,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 150000,
+    "formed": 200000,
+    "children": [
+      "L0d",
+      "L0k",
+      "L0a",
+      "L0f",
+      "L1"
+    ],
+    "region_es": "África Austral y Oriental (Eva Mitocondrial)",
+    "region_en": "Southern and Eastern Africa (Mitochondrial Eve)"
+  },
+  "L0d": {
+    "parent": "L0",
+    "snps": [
+      {
+        "name": "L0d-defining",
+        "rsid": "rs2853826",
+        "pos": 16223,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 100000,
+    "formed": 150000,
+    "children": [
+      "L0d1",
+      "L0d2"
+    ],
+    "region_es": "África Austral (Pueblo San / Khoisan)",
+    "region_en": "Southern Africa (San / Khoisan people)"
+  },
+  "L0d1": {
+    "parent": "L0d",
+    "snps": [
+      {
+        "name": "L0d1-defining",
+        "rsid": "rs2853827",
+        "pos": 16311,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 60000,
+    "formed": 100000,
+    "children": [],
+    "region_es": "Namibia / Sudáfrica (Khoisan)",
+    "region_en": "Namibia / South Africa (Khoisan)"
+  },
+  "L0d2": {
+    "parent": "L0d",
+    "snps": [
+      {
+        "name": "L0d2-defining",
+        "rsid": "rs2853828",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 50000,
+    "formed": 100000,
+    "children": [],
+    "region_es": "Botsuana / Sudáfrica",
+    "region_en": "Botswana / South Africa"
+  },
+  "L0k": {
+    "parent": "L0",
+    "snps": [
+      {
+        "name": "L0k-defining",
+        "rsid": "rs2853829",
+        "pos": 16298,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 80000,
+    "formed": 150000,
+    "children": [],
+    "region_es": "África Austral (Khoisan)",
+    "region_en": "Southern Africa (Khoisan)"
+  },
+  "L0a": {
+    "parent": "L0",
+    "snps": [
+      {
+        "name": "L0a-defining",
+        "rsid": "rs2853830",
+        "pos": 16168,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 45000,
+    "formed": 150000,
+    "children": [
+      "L0a1",
+      "L0a2"
+    ],
+    "region_es": "África Oriental / Central",
+    "region_en": "East / Central Africa"
+  },
+  "L0a1": {
+    "parent": "L0a",
+    "snps": [
+      {
+        "name": "L0a1-defining",
+        "rsid": "rs2853831",
+        "pos": 16209,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 30000,
+    "formed": 45000,
+    "children": [],
+    "region_es": "África Oriental / Diáspora Africana",
+    "region_en": "East Africa / African Diaspora"
+  },
+  "L0a2": {
+    "parent": "L0a",
+    "snps": [
+      {
+        "name": "L0a2-defining",
+        "rsid": "rs2853832",
+        "pos": 16362,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 45000,
+    "children": [],
+    "region_es": "Mozambique / Kenia",
+    "region_en": "Mozambique / Kenya"
+  },
+  "L0f": {
+    "parent": "L0",
+    "snps": [
+      {
+        "name": "L0f-defining",
+        "rsid": "rs2853833",
+        "pos": 16291,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 70000,
+    "formed": 150000,
+    "children": [],
+    "region_es": "África Oriental (Etiopía, Tanzania)",
+    "region_en": "East Africa (Ethiopia, Tanzania)"
+  },
+  "L1": {
+    "parent": "L0",
+    "snps": [
+      {
+        "name": "L1-defining",
+        "rsid": "rs41528348",
+        "pos": 709,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 130000,
+    "formed": 150000,
+    "children": [
+      "L1b",
+      "L1c",
+      "L2"
+    ],
+    "region_es": "África Central y Occidental",
+    "region_en": "Central and West Africa"
+  },
+  "L1b": {
+    "parent": "L1",
+    "snps": [
+      {
+        "name": "L1b-defining",
+        "rsid": "rs2854127",
+        "pos": 16264,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 35000,
+    "formed": 130000,
+    "children": [
+      "L1b1"
+    ],
+    "region_es": "África Occidental (Nigeria, Senegal)",
+    "region_en": "West Africa (Nigeria, Senegal)"
+  },
+  "L1b1": {
+    "parent": "L1b",
+    "snps": [
+      {
+        "name": "L1b1-defining",
+        "rsid": "rs2854128",
+        "pos": 16126,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 20000,
+    "formed": 35000,
+    "children": [],
+    "region_es": "África Occidental / Diáspora",
+    "region_en": "West Africa / Diaspora"
+  },
+  "L1c": {
+    "parent": "L1",
+    "snps": [
+      {
+        "name": "L1c-defining",
+        "rsid": "rs2854129",
+        "pos": 16187,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 60000,
+    "formed": 130000,
+    "children": [
+      "L1c1"
+    ],
+    "region_es": "África Central (Pigmeos Biaka y Mbuti)",
+    "region_en": "Central Africa (Biaka & Mbuti Pygmies)"
+  },
+  "L1c1": {
+    "parent": "L1c",
+    "snps": [
+      {
+        "name": "L1c1-defining",
+        "rsid": "rs2854130",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 40000,
+    "formed": 60000,
+    "children": [],
+    "region_es": "República Centroafricana / Congo",
+    "region_en": "Central African Republic / Congo"
+  },
+  "L2": {
+    "parent": "L1",
+    "snps": [
+      {
+        "name": "L2-defining",
+        "rsid": "rs2854128",
+        "pos": 16390,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 90000,
+    "formed": 130000,
+    "children": [
+      "L2a",
+      "L2b",
+      "L2c",
+      "L3"
+    ],
+    "region_es": "África Occidental (Linaje Femenino Más Común)",
+    "region_en": "West Africa (Most Common Maternal Lineage)"
+  },
+  "L2a": {
+    "parent": "L2",
+    "snps": [
+      {
+        "name": "L2a-defining",
+        "rsid": "rs2854131",
+        "pos": 16278,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 50000,
+    "formed": 90000,
+    "children": [
+      "L2a1"
+    ],
+    "region_es": "África Subsahariana / Expansión Bantú",
+    "region_en": "Sub-Saharan Africa / Bantu Expansion"
+  },
+  "L2a1": {
+    "parent": "L2a",
+    "snps": [
+      {
+        "name": "L2a1-defining",
+        "rsid": "rs2854132",
+        "pos": 16294,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 35000,
+    "formed": 50000,
+    "children": [
+      "L2a1a"
+    ],
+    "region_es": "África Occidental / Diáspora Africana / América",
+    "region_en": "West Africa / African Diaspora / Americas"
+  },
+  "L2a1a": {
+    "parent": "L2a1",
+    "snps": [
+      {
+        "name": "L2a1a-defining",
+        "rsid": "rs2854133",
+        "pos": 16309,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 20000,
+    "formed": 35000,
+    "children": [],
+    "region_es": "África Occidental / Sudoeste de Europa",
+    "region_en": "West Africa / Southwest Europe"
+  },
+  "L2b": {
+    "parent": "L2",
+    "snps": [
+      {
+        "name": "L2b-defining",
+        "rsid": "rs2854134",
+        "pos": 16114,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 30000,
+    "formed": 90000,
+    "children": [],
+    "region_es": "África Occidental (Sierra Leona, Ghana)",
+    "region_en": "West Africa (Sierra Leone, Ghana)"
+  },
+  "L2c": {
+    "parent": "L2",
+    "snps": [
+      {
+        "name": "L2c-defining",
+        "rsid": "rs2854135",
+        "pos": 16223,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 90000,
+    "children": [],
+    "region_es": "Senegal / Gambia",
+    "region_en": "Senegal / Gambia"
+  },
+  "L3": {
+    "parent": "L2",
+    "snps": [
+      {
+        "name": "L3-defining",
+        "rsid": "rs2853516",
+        "pos": 10873,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 70000,
+    "formed": 90000,
+    "children": [
+      "L3b",
+      "L3d",
+      "L3e",
+      "L3f",
+      "L4",
+      "L5",
+      "L6",
+      "M",
+      "N"
+    ],
+    "region_es": "África Oriental (Origen de la Migración Fuera de África)",
+    "region_en": "East Africa (Origin of Out-of-Africa Migration)"
+  },
+  "L3b": {
+    "parent": "L3",
+    "snps": [
+      {
+        "name": "L3b-defining",
+        "rsid": "rs2853517",
+        "pos": 16124,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 30000,
+    "formed": 70000,
+    "children": [],
+    "region_es": "África Occidental y Central",
+    "region_en": "West and Central Africa"
+  },
+  "L3d": {
+    "parent": "L3",
+    "snps": [
+      {
+        "name": "L3d-defining",
+        "rsid": "rs2853518",
+        "pos": 16051,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 35000,
+    "formed": 70000,
+    "children": [],
+    "region_es": "África Occidental / Diáspora",
+    "region_en": "West Africa / Diaspora"
+  },
+  "L3e": {
+    "parent": "L3",
+    "snps": [
+      {
+        "name": "L3e-defining",
+        "rsid": "rs2853519",
+        "pos": 16327,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 45000,
+    "formed": 70000,
+    "children": [
+      "L3e1",
+      "L3e2"
+    ],
+    "region_es": "África Central y del Sur (Expansión Bantú)",
+    "region_en": "Central & Southern Africa (Bantu)"
+  },
+  "L3e1": {
+    "parent": "L3e",
+    "snps": [
+      {
+        "name": "L3e1-defining",
+        "rsid": "rs2853520",
+        "pos": 16223,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 30000,
+    "formed": 45000,
+    "children": [],
+    "region_es": "África Central / América Afrodescendiente",
+    "region_en": "Central Africa / Afro-descendants"
+  },
+  "L3e2": {
+    "parent": "L3e",
+    "snps": [
+      {
+        "name": "L3e2-defining",
+        "rsid": "rs2853521",
+        "pos": 16325,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 45000,
+    "children": [],
+    "region_es": "África Occidental y del Sur",
+    "region_en": "West and Southern Africa"
+  },
+  "L3f": {
+    "parent": "L3",
+    "snps": [
+      {
+        "name": "L3f-defining",
+        "rsid": "rs2853522",
+        "pos": 16209,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 40000,
+    "formed": 70000,
+    "children": [],
+    "region_es": "Cuerno de África / Sahel",
+    "region_en": "Horn of Africa / Sahel"
+  },
+  "L4": {
+    "parent": "L3",
+    "snps": [
+      {
+        "name": "L4-defining",
+        "rsid": "rs2853523",
+        "pos": 16362,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 60000,
+    "formed": 70000,
+    "children": [],
+    "region_es": "África Oriental (Pueblos Hadza y Sandawe)",
+    "region_en": "East Africa (Hadza & Sandawe)"
+  },
+  "L5": {
+    "parent": "L3",
+    "snps": [
+      {
+        "name": "L5-defining",
+        "rsid": "rs2853524",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 65000,
+    "formed": 70000,
+    "children": [],
+    "region_es": "África Oriental / Pigmeos Mbuti",
+    "region_en": "East Africa / Mbuti Pygmies"
+  },
+  "L6": {
+    "parent": "L3",
+    "snps": [
+      {
+        "name": "L6-defining",
+        "rsid": "rs2853525",
+        "pos": 16223,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 50000,
+    "formed": 70000,
+    "children": [],
+    "region_es": "Yemen / Etiopía",
+    "region_en": "Yemen / Ethiopia"
+  },
+  "M": {
+    "parent": "L3",
+    "snps": [
+      {
+        "name": "M-defining",
+        "rsid": "rs2853493",
+        "pos": 10400,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 50000,
+    "formed": 70000,
+    "children": [
+      "C",
+      "D",
+      "G",
+      "Z",
+      "M7",
+      "M8",
+      "M9",
+      "M2",
+      "M3"
+    ],
+    "region_es": "Eurasia Meridional y Oriental / América",
+    "region_en": "Southern & Eastern Eurasia / Americas"
+  },
+  "C": {
+    "parent": "M",
+    "snps": [
+      {
+        "name": "C-defining",
+        "rsid": "rs41419549",
+        "pos": 14318,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 24000,
+    "formed": 50000,
+    "children": [
+      "C1",
+      "C4",
+      "C5"
+    ],
+    "region_es": "Asia Oriental / Siberia / América Indígena",
+    "region_en": "East Asia / Siberia / Indigenous Americas"
+  },
+  "C1": {
+    "parent": "C",
+    "snps": [
+      {
+        "name": "C1-defining",
+        "rsid": "rs2854122",
+        "pos": 16325,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 20000,
+    "formed": 24000,
+    "children": [
+      "C1a",
+      "C1b",
+      "C1c",
+      "C1d"
+    ],
+    "region_es": "América Indígena / Asia Oriental",
+    "region_en": "Indigenous Americas / East Asia"
+  },
+  "C1a": {
+    "parent": "C1",
+    "snps": [
+      {
+        "name": "C1a-defining",
+        "rsid": "rs2854123",
+        "pos": 16356,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 15000,
+    "formed": 20000,
+    "children": [],
+    "region_es": "Asia Oriental / Siberia",
+    "region_en": "East Asia / Siberia"
+  },
+  "C1b": {
+    "parent": "C1",
+    "snps": [
+      {
+        "name": "C1b-defining",
+        "rsid": "rs2854124",
+        "pos": 16298,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 16000,
+    "formed": 20000,
+    "children": [
+      "C1b1"
+    ],
+    "region_es": "América del Norte y del Sur (Linaje Fundador)",
+    "region_en": "North & South America (Founder Lineage)"
+  },
+  "C1b1": {
+    "parent": "C1b",
+    "snps": [
+      {
+        "name": "C1b1-defining",
+        "rsid": "rs2854125",
+        "pos": 16327,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 16000,
+    "children": [],
+    "region_es": "América del Sur (Andes / Amazonía)",
+    "region_en": "South America (Andes / Amazon)"
+  },
+  "C1c": {
+    "parent": "C1",
+    "snps": [
+      {
+        "name": "C1c-defining",
+        "rsid": "rs2854126",
+        "pos": 16325,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 14000,
+    "formed": 20000,
+    "children": [],
+    "region_es": "América del Norte y Central",
+    "region_en": "North and Central America"
+  },
+  "C1d": {
+    "parent": "C1",
+    "snps": [
+      {
+        "name": "C1d-defining",
+        "rsid": "rs2854127",
+        "pos": 16051,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 15000,
+    "formed": 20000,
+    "children": [],
+    "region_es": "América Indígena (Panamericano)",
+    "region_en": "Indigenous Americas (Pan-American)"
+  },
+  "C4": {
+    "parent": "C",
+    "snps": [
+      {
+        "name": "C4-defining",
+        "rsid": "rs2854128",
+        "pos": 16298,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 24000,
+    "children": [],
+    "region_es": "Siberia (Yakutos, Evenkis)",
+    "region_en": "Siberia (Yakuts, Evenks)"
+  },
+  "C5": {
+    "parent": "C",
+    "snps": [
+      {
+        "name": "C5-defining",
+        "rsid": "rs2854129",
+        "pos": 16288,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 15000,
+    "formed": 24000,
+    "children": [],
+    "region_es": "Siberia / Asia Central",
+    "region_en": "Siberia / Central Asia"
+  },
+  "D": {
+    "parent": "M",
+    "snps": [
+      {
+        "name": "D-defining",
+        "rsid": "rs2853495",
+        "pos": 5178,
+        "ancestral": "C",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 35000,
+    "formed": 50000,
+    "children": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D5"
+    ],
+    "region_es": "Asia Oriental / Siberia / América Indígena",
+    "region_en": "East Asia / Siberia / Indigenous Americas"
+  },
+  "D1": {
+    "parent": "D",
+    "snps": [
+      {
+        "name": "D1-defining",
+        "rsid": "rs2854130",
+        "pos": 16325,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 35000,
+    "children": [
+      "D1a"
+    ],
+    "region_es": "América Indígena (Linaje Fundador Americano)",
+    "region_en": "Indigenous Americas (Founder Lineage)"
+  },
+  "D1a": {
+    "parent": "D1",
+    "snps": [
+      {
+        "name": "D1a-defining",
+        "rsid": "rs2854131",
+        "pos": 16362,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 14000,
+    "formed": 18000,
+    "children": [],
+    "region_es": "América del Sur (Poblaciones Quechua y Aimara)",
+    "region_en": "South America (Quechua & Aymara)"
+  },
+  "D2": {
+    "parent": "D",
+    "snps": [
+      {
+        "name": "D2-defining",
+        "rsid": "rs2854132",
+        "pos": 16271,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 15000,
+    "formed": 35000,
+    "children": [],
+    "region_es": "Siberia Ártica / Esquimales Aleutianos",
+    "region_en": "Arctic Siberia / Aleut Eskimos"
+  },
+  "D3": {
+    "parent": "D",
+    "snps": [
+      {
+        "name": "D3-defining",
+        "rsid": "rs2854133",
+        "pos": 16319,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 35000,
+    "children": [],
+    "region_es": "Siberia (Pueblos Tunguses)",
+    "region_en": "Siberia (Tungusic Peoples)"
+  },
+  "D4": {
+    "parent": "D",
+    "snps": [
+      {
+        "name": "D4-defining",
+        "rsid": "rs2854134",
+        "pos": 3010,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 28000,
+    "formed": 35000,
+    "children": [
+      "D4a",
+      "D4b",
+      "D4h"
+    ],
+    "region_es": "Asia Oriental (China Han, Japón, Corea)",
+    "region_en": "East Asia (Han Chinese, Japan, Korea)"
+  },
+  "D4a": {
+    "parent": "D4",
+    "snps": [
+      {
+        "name": "D4a-defining",
+        "rsid": "rs2854135",
+        "pos": 16129,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 20000,
+    "formed": 28000,
+    "children": [],
+    "region_es": "Japón / Corea / China del Norte",
+    "region_en": "Japan / Korea / North China"
+  },
+  "D4b": {
+    "parent": "D4",
+    "snps": [
+      {
+        "name": "D4b-defining",
+        "rsid": "rs2854136",
+        "pos": 16144,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 28000,
+    "children": [],
+    "region_es": "China / Siberia",
+    "region_en": "China / Siberia"
+  },
+  "D4h": {
+    "parent": "D4",
+    "snps": [
+      {
+        "name": "D4h-defining",
+        "rsid": "rs2854137",
+        "pos": 16362,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 20000,
+    "formed": 28000,
+    "children": [
+      "D4h3a"
+    ],
+    "region_es": "Asia Oriental / América (Linaje Clovis)",
+    "region_en": "East Asia / Americas (Clovis Lineage)"
+  },
+  "D4h3a": {
+    "parent": "D4h",
+    "snps": [
+      {
+        "name": "D4h3a-defining",
+        "rsid": "rs2854138",
+        "pos": 16241,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 15000,
+    "formed": 20000,
+    "children": [],
+    "region_es": "Costa Pacífica de América (Migración Costera)",
+    "region_en": "Pacific Coast of Americas (Coastal Migration)"
+  },
+  "D5": {
+    "parent": "D",
+    "snps": [
+      {
+        "name": "D5-defining",
+        "rsid": "rs2854139",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 35000,
+    "children": [],
+    "region_es": "China del Sur / Sudeste Asiático",
+    "region_en": "South China / Southeast Asia"
+  },
+  "G": {
+    "parent": "M",
+    "snps": [
+      {
+        "name": "G-defining",
+        "rsid": "rs2853496",
+        "pos": 4833,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 35000,
+    "formed": 50000,
+    "children": [
+      "G1",
+      "G2"
+    ],
+    "region_es": "Asia Oriental / Siberia / Japón",
+    "region_en": "East Asia / Siberia / Japan"
+  },
+  "G1": {
+    "parent": "G",
+    "snps": [
+      {
+        "name": "G1-defining",
+        "rsid": "rs2853497",
+        "pos": 16017,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 20000,
+    "formed": 35000,
+    "children": [],
+    "region_es": "Siberia Oriental / Ainu / Koryakos",
+    "region_en": "East Siberia / Ainu / Koryaks"
+  },
+  "G2": {
+    "parent": "G",
+    "snps": [
+      {
+        "name": "G2-defining",
+        "rsid": "rs2853498",
+        "pos": 16278,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 35000,
+    "children": [
+      "G2a"
+    ],
+    "region_es": "China Han / Tíbet / Japón",
+    "region_en": "Han Chinese / Tibet / Japan"
+  },
+  "G2a": {
+    "parent": "G2",
+    "snps": [
+      {
+        "name": "G2a-defining",
+        "rsid": "rs2853499",
+        "pos": 16223,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 25000,
+    "children": [],
+    "region_es": "China / Japón / Tíbet",
+    "region_en": "China / Japan / Tibet"
+  },
+  "Z": {
+    "parent": "M",
+    "snps": [
+      {
+        "name": "Z-defining",
+        "rsid": "rs2853500",
+        "pos": 16185,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 50000,
+    "children": [
+      "Z1"
+    ],
+    "region_es": "Siberia / Fenoscandia (Pueblo Saami / Laponia)",
+    "region_en": "Siberia / Fennoscandia (Saami / Lapland)"
+  },
+  "Z1": {
+    "parent": "Z",
+    "snps": [
+      {
+        "name": "Z1-defining",
+        "rsid": "rs2853501",
+        "pos": 16260,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 25000,
+    "children": [],
+    "region_es": "Siberia / Rusia Ártica",
+    "region_en": "Siberia / Arctic Russia"
+  },
+  "M7": {
+    "parent": "M",
+    "snps": [
+      {
+        "name": "M7-defining",
+        "rsid": "rs2853502",
+        "pos": 16297,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 35000,
+    "formed": 50000,
+    "children": [
+      "M7a"
+    ],
+    "region_es": "Sudeste Asiático / Japón (Jomon)",
+    "region_en": "Southeast Asia / Japan (Jomon)"
+  },
+  "M7a": {
+    "parent": "M7",
+    "snps": [
+      {
+        "name": "M7a-defining",
+        "rsid": "rs2853503",
+        "pos": 16209,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 22000,
+    "formed": 35000,
+    "children": [],
+    "region_es": "Japón (Marcador Ancestral Jomon / Okinawa)",
+    "region_en": "Japan (Ancestral Jomon / Okinawa)"
+  },
+  "M8": {
+    "parent": "M",
+    "snps": [
+      {
+        "name": "M8-defining",
+        "rsid": "rs2853504",
+        "pos": 16184,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 32000,
+    "formed": 50000,
+    "children": [],
+    "region_es": "China / Siberia",
+    "region_en": "China / Siberia"
+  },
+  "M9": {
+    "parent": "M",
+    "snps": [
+      {
+        "name": "M9-defining",
+        "rsid": "rs2853505",
+        "pos": 16362,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 38000,
+    "formed": 50000,
+    "children": [],
+    "region_es": "Meseta Tibetana / Himalaya",
+    "region_en": "Tibetan Plateau / Himalayas"
+  },
+  "M2": {
+    "parent": "M",
+    "snps": [
+      {
+        "name": "M2-defining",
+        "rsid": "rs2853506",
+        "pos": 16223,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 45000,
+    "formed": 50000,
+    "children": [],
+    "region_es": "India (Subcontinente Indio / Dravídicos)",
+    "region_en": "India (Indian Subcontinent / Dravidians)"
+  },
+  "M3": {
+    "parent": "M",
+    "snps": [
+      {
+        "name": "M3-defining",
+        "rsid": "rs2853507",
+        "pos": 16126,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 40000,
+    "formed": 50000,
+    "children": [],
+    "region_es": "India Central y Occidental",
+    "region_en": "Central & Western India"
+  },
+  "N": {
+    "parent": "L3",
+    "snps": [
+      {
+        "name": "N-defining",
+        "rsid": "rs2853518",
+        "pos": 8701,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 60000,
+    "formed": 70000,
+    "children": [
+      "A",
+      "I",
+      "W",
+      "X",
+      "N1a",
+      "N1b",
+      "Y",
+      "R"
+    ],
+    "region_es": "Eurasia (Tronco Materno Euroasiático)",
+    "region_en": "Eurasia (Eurasian Maternal Trunk)"
+  },
+  "A": {
+    "parent": "N",
+    "snps": [
+      {
+        "name": "A-defining",
+        "rsid": "rs2854122",
+        "pos": 16290,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 30000,
+    "formed": 60000,
+    "children": [
+      "A2",
+      "A4"
+    ],
+    "region_es": "Asia Oriental / América Indígena",
+    "region_en": "East Asia / Indigenous Americas"
+  },
+  "A2": {
+    "parent": "A",
+    "snps": [
+      {
+        "name": "A2-defining",
+        "rsid": "rs2854123",
+        "pos": 16111,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 30000,
+    "children": [
+      "A2a",
+      "A2b"
+    ],
+    "region_es": "América del Norte y Central (Linaje Fundador)",
+    "region_en": "North and Central America (Founder)"
+  },
+  "A2a": {
+    "parent": "A2",
+    "snps": [
+      {
+        "name": "A2a-defining",
+        "rsid": "rs2854124",
+        "pos": 16265,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 18000,
+    "children": [],
+    "region_es": "Ártico / Esquimales Inuit / Na-Dené",
+    "region_en": "Arctic / Inuit Eskimos / Na-Dene"
+  },
+  "A2b": {
+    "parent": "A2",
+    "snps": [
+      {
+        "name": "A2b-defining",
+        "rsid": "rs2854125",
+        "pos": 16192,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 10000,
+    "formed": 18000,
+    "children": [],
+    "region_es": "Groenlandia / Canadá Ártico",
+    "region_en": "Greenland / Arctic Canada"
+  },
+  "A4": {
+    "parent": "A",
+    "snps": [
+      {
+        "name": "A4-defining",
+        "rsid": "rs2854126",
+        "pos": 16362,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 20000,
+    "formed": 30000,
+    "children": [],
+    "region_es": "China / Siberia / Asia Central",
+    "region_en": "China / Siberia / Central Asia"
+  },
+  "I": {
+    "parent": "N",
+    "snps": [
+      {
+        "name": "I-defining",
+        "rsid": "rs2853526",
+        "pos": 10034,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 60000,
+    "children": [
+      "I1",
+      "I2",
+      "I3"
+    ],
+    "region_es": "Europa del Norte / Escandinavia / Islas Británicas",
+    "region_en": "Northern Europe / Scandinavia / British Isles"
+  },
+  "I1": {
+    "parent": "I",
+    "snps": [
+      {
+        "name": "I1-defining",
+        "rsid": "rs2853527",
+        "pos": 16129,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 25000,
+    "children": [],
+    "region_es": "Escandinavia / Noruega / Gran Bretaña",
+    "region_en": "Scandinavia / Norway / Britain"
+  },
+  "I2": {
+    "parent": "I",
+    "snps": [
+      {
+        "name": "I2-defining",
+        "rsid": "rs2853528",
+        "pos": 16223,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 15000,
+    "formed": 25000,
+    "children": [],
+    "region_es": "Europa Central y Oriental",
+    "region_en": "Central and Eastern Europe"
+  },
+  "I3": {
+    "parent": "I",
+    "snps": [
+      {
+        "name": "I3-defining",
+        "rsid": "rs2853529",
+        "pos": 16391,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 25000,
+    "children": [],
+    "region_es": "Europa del Norte",
+    "region_en": "Northern Europe"
+  },
+  "W": {
+    "parent": "N",
+    "snps": [
+      {
+        "name": "W-defining",
+        "rsid": "rs2853530",
+        "pos": 8994,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 22000,
+    "formed": 60000,
+    "children": [
+      "W1",
+      "W3"
+    ],
+    "region_es": "Europa del Este / Estepa Póntica / Cáucaso",
+    "region_en": "Eastern Europe / Pontic Steppe / Caucasus"
+  },
+  "W1": {
+    "parent": "W",
+    "snps": [
+      {
+        "name": "W1-defining",
+        "rsid": "rs2853531",
+        "pos": 16292,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 15000,
+    "formed": 22000,
+    "children": [],
+    "region_es": "Europa Central y del Norte",
+    "region_en": "Central and Northern Europe"
+  },
+  "W3": {
+    "parent": "W",
+    "snps": [
+      {
+        "name": "W3-defining",
+        "rsid": "rs2853532",
+        "pos": 16292,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 14000,
+    "formed": 22000,
+    "children": [],
+    "region_es": "India del Norte / Europa Oriental",
+    "region_en": "North India / Eastern Europe"
+  },
+  "X": {
+    "parent": "N",
+    "snps": [
+      {
+        "name": "X-defining",
+        "rsid": "rs2853533",
+        "pos": 14470,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 30000,
+    "formed": 60000,
+    "children": [
+      "X1",
+      "X2"
+    ],
+    "region_es": "Eurasia Occidental / América Indígena",
+    "region_en": "Western Eurasia / Indigenous Americas"
+  },
+  "X1": {
+    "parent": "X",
+    "snps": [
+      {
+        "name": "X1-defining",
+        "rsid": "rs2853534",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 30000,
+    "children": [],
+    "region_es": "Norte de África / Medio Oriente",
+    "region_en": "North Africa / Middle East"
+  },
+  "X2": {
+    "parent": "X",
+    "snps": [
+      {
+        "name": "X2-defining",
+        "rsid": "rs2853535",
+        "pos": 16223,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 22000,
+    "formed": 30000,
+    "children": [
+      "X2a",
+      "X2b"
+    ],
+    "region_es": "Europa / Medio Oriente / Nativos Americanos",
+    "region_en": "Europe / Middle East / Native Americans"
+  },
+  "X2a": {
+    "parent": "X2",
+    "snps": [
+      {
+        "name": "X2a-defining",
+        "rsid": "rs2853536",
+        "pos": 16213,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 15000,
+    "formed": 22000,
+    "children": [],
+    "region_es": "Nativos Americanos de Norteamérica (Ojibwe, Siux)",
+    "region_en": "North American Native Americans (Ojibwe, Sioux)"
+  },
+  "X2b": {
+    "parent": "X2",
+    "snps": [
+      {
+        "name": "X2b-defining",
+        "rsid": "rs2853537",
+        "pos": 16325,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 14000,
+    "formed": 22000,
+    "children": [],
+    "region_es": "Europa Occidental / Mediterráneo",
+    "region_en": "Western Europe / Mediterranean"
+  },
+  "N1a": {
+    "parent": "N",
+    "snps": [
+      {
+        "name": "N1a-defining",
+        "rsid": "rs2853538",
+        "pos": 16147,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 60000,
+    "children": [
+      "N1a1a"
+    ],
+    "region_es": "Primeros Agricultores Neolíticos Europeos (EEF)",
+    "region_en": "Early European Neolithic Farmers (EEF)"
+  },
+  "N1a1a": {
+    "parent": "N1a",
+    "snps": [
+      {
+        "name": "N1a1a-defining",
+        "rsid": "rs2853539",
+        "pos": 16086,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 25000,
+    "children": [],
+    "region_es": "Cultura de la Cerámica de Bandas (LBK)",
+    "region_en": "Linear Pottery Culture (LBK)"
+  },
+  "N1b": {
+    "parent": "N",
+    "snps": [
+      {
+        "name": "N1b-defining",
+        "rsid": "rs2853540",
+        "pos": 16176,
+        "ancestral": "C",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 20000,
+    "formed": 60000,
+    "children": [],
+    "region_es": "Medio Oriente / Poblaciones Judías Asquenazíes",
+    "region_en": "Middle East / Ashkenazi Jewish Populations"
+  },
+  "Y": {
+    "parent": "N",
+    "snps": [
+      {
+        "name": "Y-defining",
+        "rsid": "rs2853541",
+        "pos": 16126,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 60000,
+    "children": [],
+    "region_es": "Siberia / Ainu / Pueblo Nivkh / Kamchatka",
+    "region_en": "Siberia / Ainu / Nivkh People / Kamchatka"
+  },
+  "R": {
+    "parent": "N",
+    "snps": [
+      {
+        "name": "R-defining",
+        "rsid": "rs2853521",
+        "pos": 12705,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 55000,
+    "formed": 60000,
+    "children": [
+      "B",
+      "F",
+      "JT",
+      "U",
+      "HV"
+    ],
+    "region_es": "Eurasia (Tronco Materno Principal de Europa y Asia)",
+    "region_en": "Eurasia (Main Maternal Trunk of Europe/Asia)"
+  },
+  "B": {
+    "parent": "R",
+    "snps": [
+      {
+        "name": "B-defining",
+        "rsid": "rs2853523",
+        "pos": 8281,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 50000,
+    "formed": 55000,
+    "children": [
+      "B2",
+      "B4",
+      "B5"
+    ],
+    "region_es": "Asia Oriental / América Indígena / Polinesia",
+    "region_en": "East Asia / Indigenous Americas / Polynesia"
+  },
+  "B2": {
+    "parent": "B",
+    "snps": [
+      {
+        "name": "B2-defining",
+        "rsid": "rs2854140",
+        "pos": 16217,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 50000,
+    "children": [
+      "B2a",
+      "B2b"
+    ],
+    "region_es": "América Indígena (Linaje Fundador Americano)",
+    "region_en": "Indigenous Americas (Founder Lineage)"
+  },
+  "B2a": {
+    "parent": "B2",
+    "snps": [
+      {
+        "name": "B2a-defining",
+        "rsid": "rs2854141",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 14000,
+    "formed": 18000,
+    "children": [],
+    "region_es": "América del Norte y Central",
+    "region_en": "North and Central America"
+  },
+  "B2b": {
+    "parent": "B2",
+    "snps": [
+      {
+        "name": "B2b-defining",
+        "rsid": "rs2854142",
+        "pos": 16261,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 18000,
+    "children": [],
+    "region_es": "América del Sur (Andes / Amazonía)",
+    "region_en": "South America (Andes / Amazon)"
+  },
+  "B4": {
+    "parent": "B",
+    "snps": [
+      {
+        "name": "B4-defining",
+        "rsid": "rs2854143",
+        "pos": 16261,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 35000,
+    "formed": 50000,
+    "children": [
+      "B4a"
+    ],
+    "region_es": "Asia Oriental / Austronesia / Polinesia",
+    "region_en": "East Asia / Austronesia / Polynesia"
+  },
+  "B4a": {
+    "parent": "B4",
+    "snps": [
+      {
+        "name": "B4a-defining",
+        "rsid": "rs2854144",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 35000,
+    "children": [
+      "B4a1a1"
+    ],
+    "region_es": "Taiwán / Sudeste Asiático",
+    "region_en": "Taiwan / Southeast Asia"
+  },
+  "B4a1a1": {
+    "parent": "B4a",
+    "snps": [
+      {
+        "name": "B4a1a1-Polynesian",
+        "rsid": "rs2854145",
+        "pos": 16247,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 6000,
+    "formed": 25000,
+    "children": [],
+    "region_es": "Polinesia (El Motivo Polinesio / Navegantes del Pacífico)",
+    "region_en": "Polynesia (The Polynesian Motif / Pacific Voyagers)"
+  },
+  "B5": {
+    "parent": "B",
+    "snps": [
+      {
+        "name": "B5-defining",
+        "rsid": "rs2854146",
+        "pos": 16140,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 30000,
+    "formed": 50000,
+    "children": [],
+    "region_es": "China / Japón / Sudeste Asiático",
+    "region_en": "China / Japan / Southeast Asia"
+  },
+  "F": {
+    "parent": "R",
+    "snps": [
+      {
+        "name": "F-defining",
+        "rsid": "rs2854147",
+        "pos": 16304,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 40000,
+    "formed": 55000,
+    "children": [
+      "F1"
+    ],
+    "region_es": "Sudeste Asiático / China del Sur",
+    "region_en": "Southeast Asia / South China"
+  },
+  "F1": {
+    "parent": "F",
+    "snps": [
+      {
+        "name": "F1-defining",
+        "rsid": "rs2854148",
+        "pos": 16129,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 40000,
+    "children": [
+      "F1a"
+    ],
+    "region_es": "China Han / Indochina",
+    "region_en": "Han Chinese / Indochina"
+  },
+  "F1a": {
+    "parent": "F1",
+    "snps": [
+      {
+        "name": "F1a-defining",
+        "rsid": "rs2854149",
+        "pos": 16311,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 25000,
+    "children": [],
+    "region_es": "Vietnam / Tailandia / China del Sur",
+    "region_en": "Vietnam / Thailand / South China"
+  },
+  "JT": {
+    "parent": "R",
+    "snps": [
+      {
+        "name": "JT-defining",
+        "rsid": "rs2853528",
+        "pos": 4216,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 40000,
+    "formed": 55000,
+    "children": [
+      "J",
+      "T"
+    ],
+    "region_es": "Medio Oriente / Europa",
+    "region_en": "Middle East / Europe"
+  },
+  "J": {
+    "parent": "JT",
+    "snps": [
+      {
+        "name": "J-defining",
+        "rsid": "rs2853529",
+        "pos": 11251,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 45000,
+    "formed": 40000,
+    "children": [
+      "J1",
+      "J2"
+    ],
+    "region_es": "Medio Oriente / Europa (Linaje de los Agricultores Neolíticos)",
+    "region_en": "Middle East / Europe (Neolithic Farmers)"
+  },
+  "J1": {
+    "parent": "J",
+    "snps": [
+      {
+        "name": "J1-defining",
+        "rsid": "rs2854150",
+        "pos": 16069,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 30000,
+    "formed": 45000,
+    "children": [
+      "J1b",
+      "J1c",
+      "J1d"
+    ],
+    "region_es": "Europa / Medio Oriente",
+    "region_en": "Europe / Middle East"
+  },
+  "J1b": {
+    "parent": "J1",
+    "snps": [
+      {
+        "name": "J1b-defining",
+        "rsid": "rs2854151",
+        "pos": 16145,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 30000,
+    "children": [],
+    "region_es": "Medio Oriente / Cáucaso / Europa",
+    "region_en": "Middle East / Caucasus / Europe"
+  },
+  "J1c": {
+    "parent": "J1",
+    "snps": [
+      {
+        "name": "J1c-defining",
+        "rsid": "rs2854152",
+        "pos": 16399,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 15000,
+    "formed": 30000,
+    "children": [
+      "J1c1",
+      "J1c2",
+      "J1c3"
+    ],
+    "region_es": "Europa Central y Occidental (Expansión Neolítica)",
+    "region_en": "Central & Western Europe (Neolithic Expansion)"
+  },
+  "J1c1": {
+    "parent": "J1c",
+    "snps": [
+      {
+        "name": "J1c1-defining",
+        "rsid": "rs2854153",
+        "pos": 16192,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 10000,
+    "formed": 15000,
+    "children": [],
+    "region_es": "Islas Británicas / Escandinavia",
+    "region_en": "British Isles / Scandinavia"
+  },
+  "J1c2": {
+    "parent": "J1c",
+    "snps": [
+      {
+        "name": "J1c2-defining",
+        "rsid": "rs2854154",
+        "pos": 16261,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 15000,
+    "children": [],
+    "region_es": "Europa Occidental / Península Ibérica",
+    "region_en": "Western Europe / Iberian Peninsula"
+  },
+  "J1c3": {
+    "parent": "J1c",
+    "snps": [
+      {
+        "name": "J1c3-defining",
+        "rsid": "rs2854155",
+        "pos": 16193,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 9000,
+    "formed": 15000,
+    "children": [],
+    "region_es": "Europa Central / Francia",
+    "region_en": "Central Europe / France"
+  },
+  "J1d": {
+    "parent": "J1",
+    "snps": [
+      {
+        "name": "J1d-defining",
+        "rsid": "rs2854156",
+        "pos": 16222,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 30000,
+    "children": [],
+    "region_es": "Mediterráneo / Levante",
+    "region_en": "Mediterranean / Levant"
+  },
+  "J2": {
+    "parent": "J",
+    "snps": [
+      {
+        "name": "J2-defining",
+        "rsid": "rs2854157",
+        "pos": 16193,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 45000,
+    "children": [
+      "J2a",
+      "J2b"
+    ],
+    "region_es": "Cáucaso / Anatolia / Europa del Sur",
+    "region_en": "Caucasus / Anatolia / Southern Europe"
+  },
+  "J2a": {
+    "parent": "J2",
+    "snps": [
+      {
+        "name": "J2a-defining",
+        "rsid": "rs2854158",
+        "pos": 16261,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 25000,
+    "children": [],
+    "region_es": "Italia / Grecia / Medio Oriente",
+    "region_en": "Italy / Greece / Middle East"
+  },
+  "J2b": {
+    "parent": "J2",
+    "snps": [
+      {
+        "name": "J2b-defining",
+        "rsid": "rs2854159",
+        "pos": 16145,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 16000,
+    "formed": 25000,
+    "children": [],
+    "region_es": "Medio Oriente / Cáucaso",
+    "region_en": "Middle East / Caucasus"
+  },
+  "T": {
+    "parent": "JT",
+    "snps": [
+      {
+        "name": "T-defining",
+        "rsid": "rs2853530",
+        "pos": 15607,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 17000,
+    "formed": 40000,
+    "children": [
+      "T1",
+      "T2"
+    ],
+    "region_es": "Europa / Medio Oriente (Linaje Agrícola y Ganadero)",
+    "region_en": "Europe / Middle East (Agricultural Lineage)"
+  },
+  "T1": {
+    "parent": "T",
+    "snps": [
+      {
+        "name": "T1-defining",
+        "rsid": "rs2854160",
+        "pos": 16126,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 15000,
+    "formed": 17000,
+    "children": [
+      "T1a"
+    ],
+    "region_es": "Medio Oriente / Europa / Asia Central",
+    "region_en": "Middle East / Europe / Central Asia"
+  },
+  "T1a": {
+    "parent": "T1",
+    "snps": [
+      {
+        "name": "T1a-defining",
+        "rsid": "rs2854161",
+        "pos": 16163,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 15000,
+    "children": [
+      "T1a1"
+    ],
+    "region_es": "Europa Central / Rusia / Cáucaso",
+    "region_en": "Central Europe / Russia / Caucasus"
+  },
+  "T1a1": {
+    "parent": "T1a",
+    "snps": [
+      {
+        "name": "T1a1-defining",
+        "rsid": "rs2854162",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 8000,
+    "formed": 12000,
+    "children": [],
+    "region_es": "Europa / Estepa Euroasiática",
+    "region_en": "Europe / Eurasian Steppe"
+  },
+  "T2": {
+    "parent": "T",
+    "snps": [
+      {
+        "name": "T2-defining",
+        "rsid": "rs2854163",
+        "pos": 16296,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 16000,
+    "formed": 17000,
+    "children": [
+      "T2a",
+      "T2b",
+      "T2c",
+      "T2e"
+    ],
+    "region_es": "Europa Central y Occidental / Neolítico",
+    "region_en": "Central & Western Europe / Neolithic"
+  },
+  "T2a": {
+    "parent": "T2",
+    "snps": [
+      {
+        "name": "T2a-defining",
+        "rsid": "rs2854164",
+        "pos": 16126,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 16000,
+    "children": [],
+    "region_es": "Italia / Balcanes / Europa Central",
+    "region_en": "Italy / Balkans / Central Europe"
+  },
+  "T2b": {
+    "parent": "T2",
+    "snps": [
+      {
+        "name": "T2b-defining",
+        "rsid": "rs2854165",
+        "pos": 16292,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 10000,
+    "formed": 16000,
+    "children": [
+      "T2b3"
+    ],
+    "region_es": "Europa Occidental / Vaso Campaniforme / Cerámica Cordada",
+    "region_en": "Western Europe / Bell Beaker / Corded Ware"
+  },
+  "T2b3": {
+    "parent": "T2b",
+    "snps": [
+      {
+        "name": "T2b3-defining",
+        "rsid": "rs2854166",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 6000,
+    "formed": 10000,
+    "children": [],
+    "region_es": "Gran Bretaña / Escandinavia",
+    "region_en": "Great Britain / Scandinavia"
+  },
+  "T2c": {
+    "parent": "T2",
+    "snps": [
+      {
+        "name": "T2c-defining",
+        "rsid": "rs2854167",
+        "pos": 16298,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 11000,
+    "formed": 16000,
+    "children": [],
+    "region_es": "Mediterráneo / Chipre / Italia",
+    "region_en": "Mediterranean / Cyprus / Italy"
+  },
+  "T2e": {
+    "parent": "T2",
+    "snps": [
+      {
+        "name": "T2e-defining",
+        "rsid": "rs2854168",
+        "pos": 16153,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 9000,
+    "formed": 16000,
+    "children": [],
+    "region_es": "Península Ibérica / Sefardíes",
+    "region_en": "Iberian Peninsula / Sephardim"
+  },
+  "U": {
+    "parent": "R",
+    "snps": [
+      {
+        "name": "U-defining",
+        "rsid": "rs2853531",
+        "pos": 11467,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 50000,
+    "formed": 55000,
+    "children": [
+      "U5",
+      "U2",
+      "U3",
+      "U4",
+      "U6",
+      "U7",
+      "U8"
+    ],
+    "region_es": "Europa / Medio Oriente / India (El Linaje de Cazadores Paleolíticos)",
+    "region_en": "Europe / Middle East / India (Paleolithic Hunters)"
+  },
+  "U5": {
+    "parent": "U",
+    "snps": [
+      {
+        "name": "U5-defining",
+        "rsid": "rs2854169",
+        "pos": 16270,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 30000,
+    "formed": 50000,
+    "children": [
+      "U5a",
+      "U5b"
+    ],
+    "region_es": "Europa (El Linaje Autóctono de los Cazadores-Recolectores Europeos)",
+    "region_en": "Europe (Indigenous European Hunter-Gatherers)"
+  },
+  "U5a": {
+    "parent": "U5",
+    "snps": [
+      {
+        "name": "U5a-defining",
+        "rsid": "rs2854170",
+        "pos": 16192,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 20000,
+    "formed": 30000,
+    "children": [
+      "U5a1",
+      "U5a2"
+    ],
+    "region_es": "Europa Central y Oriental / Estepa",
+    "region_en": "Central & Eastern Europe / Steppe"
+  },
+  "U5a1": {
+    "parent": "U5a",
+    "snps": [
+      {
+        "name": "U5a1-defining",
+        "rsid": "rs2854171",
+        "pos": 16256,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 15000,
+    "formed": 20000,
+    "children": [
+      "U5a1a",
+      "U5a1b"
+    ],
+    "region_es": "Europa del Norte / Escandinavia / Cerámica Cordada",
+    "region_en": "Northern Europe / Scandinavia / Corded Ware"
+  },
+  "U5a1a": {
+    "parent": "U5a1",
+    "snps": [
+      {
+        "name": "U5a1a-defining",
+        "rsid": "rs2854172",
+        "pos": 16399,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 10000,
+    "formed": 15000,
+    "children": [],
+    "region_es": "Rusia / Países Bálticos / Escandinavia",
+    "region_en": "Russia / Baltic States / Scandinavia"
+  },
+  "U5a1b": {
+    "parent": "U5a1",
+    "snps": [
+      {
+        "name": "U5a1b-defining",
+        "rsid": "rs2854173",
+        "pos": 16291,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 9000,
+    "formed": 15000,
+    "children": [],
+    "region_es": "Alemania / Polonia / Gran Bretaña",
+    "region_en": "Germany / Poland / Great Britain"
+  },
+  "U5a2": {
+    "parent": "U5a",
+    "snps": [
+      {
+        "name": "U5a2-defining",
+        "rsid": "rs2854174",
+        "pos": 16114,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 14000,
+    "formed": 20000,
+    "children": [],
+    "region_es": "Europa Central / Yamnaya",
+    "region_en": "Central Europe / Yamnaya"
+  },
+  "U5b": {
+    "parent": "U5",
+    "snps": [
+      {
+        "name": "U5b-defining",
+        "rsid": "rs2854175",
+        "pos": 16230,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 22000,
+    "formed": 30000,
+    "children": [
+      "U5b1",
+      "U5b2",
+      "U5b3"
+    ],
+    "region_es": "Europa Occidental / Refugio Franco-Cantábrico",
+    "region_en": "Western Europe / Franco-Cantabrian Refuge"
+  },
+  "U5b1": {
+    "parent": "U5b",
+    "snps": [
+      {
+        "name": "U5b1-defining",
+        "rsid": "rs2854176",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 16000,
+    "formed": 22000,
+    "children": [
+      "U5b1b"
+    ],
+    "region_es": "Europa Occidental y del Norte",
+    "region_en": "Western & Northern Europe"
+  },
+  "U5b1b": {
+    "parent": "U5b1",
+    "snps": [
+      {
+        "name": "U5b1b-defining",
+        "rsid": "rs2854177",
+        "pos": 16144,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 9000,
+    "formed": 16000,
+    "children": [],
+    "region_es": "Laponia (Pueblo Saami) / Norte de África (Bereberes)",
+    "region_en": "Lapland (Saami) / North Africa (Berbers)"
+  },
+  "U5b2": {
+    "parent": "U5b",
+    "snps": [
+      {
+        "name": "U5b2-defining",
+        "rsid": "rs2854178",
+        "pos": 16192,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 22000,
+    "children": [
+      "U5b2a",
+      "U5b2b"
+    ],
+    "region_es": "Europa Occidental (Cazadores del Mesolítico / La Braña)",
+    "region_en": "Western Europe (Mesolithic Hunters / La Brana)"
+  },
+  "U5b2a": {
+    "parent": "U5b2",
+    "snps": [
+      {
+        "name": "U5b2a-defining",
+        "rsid": "rs2854179",
+        "pos": 16291,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 14000,
+    "formed": 18000,
+    "children": [],
+    "region_es": "Europa Central / Islas Británicas",
+    "region_en": "Central Europe / British Isles"
+  },
+  "U5b2b": {
+    "parent": "U5b2",
+    "snps": [
+      {
+        "name": "U5b2b-defining",
+        "rsid": "rs2854180",
+        "pos": 16278,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 18000,
+    "children": [],
+    "region_es": "Iberia / Francia",
+    "region_en": "Iberia / France"
+  },
+  "U5b3": {
+    "parent": "U5b",
+    "snps": [
+      {
+        "name": "U5b3-defining",
+        "rsid": "rs2854181",
+        "pos": 16311,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 10000,
+    "formed": 22000,
+    "children": [],
+    "region_es": "Italia / Cerdeña (Refugio Italiano)",
+    "region_en": "Italy / Sardinia (Italian Refuge)"
+  },
+  "U2": {
+    "parent": "U",
+    "snps": [
+      {
+        "name": "U2-defining",
+        "rsid": "rs2854182",
+        "pos": 16051,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 40000,
+    "formed": 50000,
+    "children": [
+      "U2e"
+    ],
+    "region_es": "Eurasia / India / Europa",
+    "region_en": "Eurasia / India / Europe"
+  },
+  "U2e": {
+    "parent": "U2",
+    "snps": [
+      {
+        "name": "U2e-defining",
+        "rsid": "rs2854183",
+        "pos": 16129,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 20000,
+    "formed": 40000,
+    "children": [],
+    "region_es": "Europa / Cazadores del Paleolítico Superior (Kostenki)",
+    "region_en": "Europe / Upper Paleolithic Hunters (Kostenki)"
+  },
+  "U3": {
+    "parent": "U",
+    "snps": [
+      {
+        "name": "U3-defining",
+        "rsid": "rs2854184",
+        "pos": 16343,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 30000,
+    "formed": 50000,
+    "children": [],
+    "region_es": "Medio Oriente / Cáucaso / Pueblo Gitano (Roma)",
+    "region_en": "Middle East / Caucasus / Romani (Gypsy)"
+  },
+  "U4": {
+    "parent": "U",
+    "snps": [
+      {
+        "name": "U4-defining",
+        "rsid": "rs2854185",
+        "pos": 16356,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 50000,
+    "children": [
+      "U4a",
+      "U4b"
+    ],
+    "region_es": "Cazadores de Europa Oriental (EHG) / Siberia",
+    "region_en": "Eastern European Hunter-Gatherers (EHG) / Siberia"
+  },
+  "U4a": {
+    "parent": "U4",
+    "snps": [
+      {
+        "name": "U4a-defining",
+        "rsid": "rs2854186",
+        "pos": 16179,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 25000,
+    "children": [],
+    "region_es": "Rusia / Países Bálticos / Escandinavia",
+    "region_en": "Russia / Baltic States / Scandinavia"
+  },
+  "U4b": {
+    "parent": "U4",
+    "snps": [
+      {
+        "name": "U4b-defining",
+        "rsid": "rs2854187",
+        "pos": 16144,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 16000,
+    "formed": 25000,
+    "children": [],
+    "region_es": "Europa Central y Oriental",
+    "region_en": "Central and Eastern Europe"
+  },
+  "U6": {
+    "parent": "U",
+    "snps": [
+      {
+        "name": "U6-defining",
+        "rsid": "rs2854188",
+        "pos": 16172,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 35000,
+    "formed": 50000,
+    "children": [
+      "U6a",
+      "U6b"
+    ],
+    "region_es": "Norte de África / Magreb (El Linaje Materno Bereber)",
+    "region_en": "North Africa / Maghreb (Berber Maternal Lineage)"
+  },
+  "U6a": {
+    "parent": "U6",
+    "snps": [
+      {
+        "name": "U6a-defining",
+        "rsid": "rs2854189",
+        "pos": 16278,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 35000,
+    "children": [],
+    "region_es": "Marruecos / Argelia / Islas Canarias",
+    "region_en": "Morocco / Algeria / Canary Islands"
+  },
+  "U6b": {
+    "parent": "U6",
+    "snps": [
+      {
+        "name": "U6b-defining",
+        "rsid": "rs2854190",
+        "pos": 16219,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 15000,
+    "formed": 35000,
+    "children": [],
+    "region_es": "Islas Canarias (Guanches) / Iberia",
+    "region_en": "Canary Islands (Guanches) / Iberia"
+  },
+  "U7": {
+    "parent": "U",
+    "snps": [
+      {
+        "name": "U7-defining",
+        "rsid": "rs2854191",
+        "pos": 16318,
+        "ancestral": "A",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 30000,
+    "formed": 50000,
+    "children": [],
+    "region_es": "Irán / Asia Central / India",
+    "region_en": "Iran / Central Asia / India"
+  },
+  "U8": {
+    "parent": "U",
+    "snps": [
+      {
+        "name": "U8-defining",
+        "rsid": "rs2854192",
+        "pos": 16342,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 45000,
+    "formed": 50000,
+    "children": [
+      "U8a",
+      "U8b"
+    ],
+    "region_es": "Europa Occidental / Pirineos",
+    "region_en": "Western Europe / Pyrenees"
+  },
+  "U8a": {
+    "parent": "U8",
+    "snps": [
+      {
+        "name": "U8a-defining",
+        "rsid": "rs2854193",
+        "pos": 16144,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 25000,
+    "formed": 45000,
+    "children": [],
+    "region_es": "País Vasco (Linaje Paleolítico Vasco)",
+    "region_en": "Basque Country (Paleolithic Basque Lineage)"
+  },
+  "U8b": {
+    "parent": "U8",
+    "snps": [
+      {
+        "name": "U8b-defining",
+        "rsid": "rs2854194",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 35000,
+    "formed": 45000,
+    "children": [
+      "K"
+    ],
+    "region_es": "Medio Oriente / Europa",
+    "region_en": "Middle East / Europe"
+  },
+  "K": {
+    "parent": "U8b",
+    "snps": [
+      {
+        "name": "K-defining",
+        "rsid": "rs2853532",
+        "pos": 9055,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 30000,
+    "formed": 35000,
+    "children": [
+      "K1",
+      "K2"
+    ],
+    "region_es": "Europa / Medio Oriente (Expansión Neolítica y Ötzi)",
+    "region_en": "Europe / Middle East (Neolithic Expansion & Otzi)"
+  },
+  "K1": {
+    "parent": "K",
+    "snps": [
+      {
+        "name": "K1-defining",
+        "rsid": "rs2854195",
+        "pos": 16093,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 22000,
+    "formed": 30000,
+    "children": [
+      "K1a",
+      "K1b",
+      "K1c"
+    ],
+    "region_es": "Europa / Medio Oriente",
+    "region_en": "Europe / Middle East"
+  },
+  "K1a": {
+    "parent": "K1",
+    "snps": [
+      {
+        "name": "K1a-defining",
+        "rsid": "rs2854196",
+        "pos": 16224,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 22000,
+    "children": [
+      "K1a1",
+      "K1a4"
+    ],
+    "region_es": "Europa Central y Occidental",
+    "region_en": "Central and Western Europe"
+  },
+  "K1a1": {
+    "parent": "K1a",
+    "snps": [
+      {
+        "name": "K1a1-defining",
+        "rsid": "rs2854197",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 18000,
+    "children": [
+      "K1a1b1a"
+    ],
+    "region_es": "Europa / Asquenazíes",
+    "region_en": "Europe / Ashkenazim"
+  },
+  "K1a1b1a": {
+    "parent": "K1a1",
+    "snps": [
+      {
+        "name": "K1a1b1a-Ashkenazi",
+        "rsid": "rs2854198",
+        "pos": 16145,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 2000,
+    "formed": 12000,
+    "children": [],
+    "region_es": "Población Judía Asquenazí (32% de los Asquenazíes)",
+    "region_en": "Ashkenazi Jewish Population (32% of Ashkenazim)"
+  },
+  "K1a4": {
+    "parent": "K1a",
+    "snps": [
+      {
+        "name": "K1a4-defining",
+        "rsid": "rs2854199",
+        "pos": 16362,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 14000,
+    "formed": 18000,
+    "children": [
+      "K1a4a"
+    ],
+    "region_es": "Europa Neolítica / El Linaje Materno de Ötzi",
+    "region_en": "Neolithic Europe / Otzi's Maternal Lineage"
+  },
+  "K1a4a": {
+    "parent": "K1a4",
+    "snps": [
+      {
+        "name": "K1a4a-defining",
+        "rsid": "rs2854200",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 9000,
+    "formed": 14000,
+    "children": [],
+    "region_es": "Europa Central / Alpes",
+    "region_en": "Central Europe / Alps"
+  },
+  "K1b": {
+    "parent": "K1",
+    "snps": [
+      {
+        "name": "K1b-defining",
+        "rsid": "rs2854201",
+        "pos": 16311,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 15000,
+    "formed": 22000,
+    "children": [],
+    "region_es": "Europa Occidental / Gran Bretaña",
+    "region_en": "Western Europe / Great Britain"
+  },
+  "K1c": {
+    "parent": "K1",
+    "snps": [
+      {
+        "name": "K1c-defining",
+        "rsid": "rs2854202",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 22000,
+    "children": [],
+    "region_es": "Europa Central",
+    "region_en": "Central Europe"
+  },
+  "K2": {
+    "parent": "K",
+    "snps": [
+      {
+        "name": "K2-defining",
+        "rsid": "rs2854203",
+        "pos": 16224,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 20000,
+    "formed": 30000,
+    "children": [
+      "K2a",
+      "K2b"
+    ],
+    "region_es": "Europa / Mediterráneo",
+    "region_en": "Europe / Mediterranean"
+  },
+  "K2a": {
+    "parent": "K2",
+    "snps": [
+      {
+        "name": "K2a-defining",
+        "rsid": "rs2854204",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 14000,
+    "formed": 20000,
+    "children": [],
+    "region_es": "Europa Asquenazí y Occidental",
+    "region_en": "Ashkenazi & Western Europe"
+  },
+  "K2b": {
+    "parent": "K2",
+    "snps": [
+      {
+        "name": "K2b-defining",
+        "rsid": "rs2854205",
+        "pos": 16298,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 10000,
+    "formed": 20000,
+    "children": [],
+    "region_es": "Europa Central y del Norte",
+    "region_en": "Central & Northern Europe"
+  },
+  "HV": {
+    "parent": "R",
+    "snps": [
+      {
+        "name": "HV-defining",
+        "rsid": "rs2853525",
+        "pos": 14766,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 30000,
+    "formed": 55000,
+    "children": [
+      "HV0",
+      "HV1",
+      "HV4",
+      "H"
+    ],
+    "region_es": "Europa / Medio Oriente",
+    "region_en": "Europe / Middle East"
+  },
+  "HV0": {
+    "parent": "HV",
+    "snps": [
+      {
+        "name": "HV0-defining",
+        "rsid": "rs2854206",
+        "pos": 16298,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 20000,
+    "formed": 30000,
+    "children": [
+      "V"
+    ],
+    "region_es": "Europa Occidental / Refugio Cantábrico",
+    "region_en": "Western Europe / Cantabrian Refuge"
+  },
+  "HV1": {
+    "parent": "HV",
+    "snps": [
+      {
+        "name": "HV1-defining",
+        "rsid": "rs2854207",
+        "pos": 16067,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 30000,
+    "children": [],
+    "region_es": "Medio Oriente / Mediterráneo",
+    "region_en": "Middle East / Mediterranean"
+  },
+  "HV4": {
+    "parent": "HV",
+    "snps": [
+      {
+        "name": "HV4-defining",
+        "rsid": "rs2854208",
+        "pos": 16356,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 15000,
+    "formed": 30000,
+    "children": [],
+    "region_es": "Europa del Este / Cáucaso",
+    "region_en": "Eastern Europe / Caucasus"
+  },
+  "V": {
+    "parent": "HV0",
+    "snps": [
+      {
+        "name": "V-defining",
+        "rsid": "rs2853527",
+        "pos": 4580,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 20000,
+    "children": [
+      "V1",
+      "V2",
+      "V3",
+      "V7"
+    ],
+    "region_es": "Europa (Península Ibérica / Escandinavia / Saami)",
+    "region_en": "Europe (Iberia / Scandinavia / Saami)"
+  },
+  "V1": {
+    "parent": "V",
+    "snps": [
+      {
+        "name": "V1-defining",
+        "rsid": "rs2854209",
+        "pos": 16153,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 9000,
+    "formed": 12000,
+    "children": [
+      "V1a"
+    ],
+    "region_es": "Escandinavia / Noruega / Finlandia",
+    "region_en": "Scandinavia / Norway / Finland"
+  },
+  "V1a": {
+    "parent": "V1",
+    "snps": [
+      {
+        "name": "V1a-defining",
+        "rsid": "rs2854210",
+        "pos": 16298,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 6000,
+    "formed": 9000,
+    "children": [],
+    "region_es": "Laponia (Pueblo Saami)",
+    "region_en": "Lapland (Saami People)"
+  },
+  "V2": {
+    "parent": "V",
+    "snps": [
+      {
+        "name": "V2-defining",
+        "rsid": "rs2854211",
+        "pos": 16298,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 8000,
+    "formed": 12000,
+    "children": [],
+    "region_es": "Península Ibérica / País Vasco",
+    "region_en": "Iberian Peninsula / Basque Country"
+  },
+  "V3": {
+    "parent": "V",
+    "snps": [
+      {
+        "name": "V3-defining",
+        "rsid": "rs2854212",
+        "pos": 16311,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 7000,
+    "formed": 12000,
+    "children": [],
+    "region_es": "Europa Central y del Norte",
+    "region_en": "Central and Northern Europe"
+  },
+  "V7": {
+    "parent": "V",
+    "snps": [
+      {
+        "name": "V7-defining",
+        "rsid": "rs2854213",
+        "pos": 16291,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 6000,
+    "formed": 12000,
+    "children": [],
+    "region_es": "Europa Oriental / Polonia / Rusia",
+    "region_en": "Eastern Europe / Poland / Russia"
+  },
+  "H": {
+    "parent": "HV",
+    "snps": [
+      {
+        "name": "H-defining",
+        "rsid": "rs28025815",
+        "pos": 7028,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 18000,
+    "formed": 30000,
+    "children": [
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5",
+      "H6",
+      "H7",
+      "H10",
+      "H11",
+      "H13",
+      "H14",
+      "H20"
+    ],
+    "region_es": "Europa (Más del 40% de la Población Europea)",
+    "region_en": "Europe (Over 40% of European Population)"
+  },
+  "H1": {
+    "parent": "H",
+    "snps": [
+      {
+        "name": "H1-defining",
+        "rsid": "rs2854214",
+        "pos": 3010,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 14000,
+    "formed": 18000,
+    "children": [
+      "H1a",
+      "H1b",
+      "H1c",
+      "H1e",
+      "H1f",
+      "H1t",
+      "H1u"
+    ],
+    "region_es": "Europa Occidental (Máximo en País Vasco, Galicia, Iberia)",
+    "region_en": "Western Europe (Peak in Basque Country, Galicia, Iberia)"
+  },
+  "H1a": {
+    "parent": "H1",
+    "snps": [
+      {
+        "name": "H1a-defining",
+        "rsid": "rs2854215",
+        "pos": 16162,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 10000,
+    "formed": 14000,
+    "children": [
+      "H1a1"
+    ],
+    "region_es": "Europa Central y del Norte",
+    "region_en": "Central and Northern Europe"
+  },
+  "H1a1": {
+    "parent": "H1a",
+    "snps": [
+      {
+        "name": "H1a1-defining",
+        "rsid": "rs2854216",
+        "pos": 16399,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 7000,
+    "formed": 10000,
+    "children": [],
+    "region_es": "Escandinavia / Gran Bretaña",
+    "region_en": "Scandinavia / Great Britain"
+  },
+  "H1b": {
+    "parent": "H1",
+    "snps": [
+      {
+        "name": "H1b-defining",
+        "rsid": "rs2854217",
+        "pos": 16356,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 11000,
+    "formed": 14000,
+    "children": [],
+    "region_es": "Europa Oriental / Rusia / Bálticos",
+    "region_en": "Eastern Europe / Russia / Baltic States"
+  },
+  "H1c": {
+    "parent": "H1",
+    "snps": [
+      {
+        "name": "H1c-defining",
+        "rsid": "rs2854218",
+        "pos": 16327,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 9000,
+    "formed": 14000,
+    "children": [
+      "H1c1"
+    ],
+    "region_es": "Europa Occidental / Francia / Alemania",
+    "region_en": "Western Europe / France / Germany"
+  },
+  "H1c1": {
+    "parent": "H1c",
+    "snps": [
+      {
+        "name": "H1c1-defining",
+        "rsid": "rs2854219",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 6000,
+    "formed": 9000,
+    "children": [],
+    "region_es": "Francia / Bélgica",
+    "region_en": "France / Belgium"
+  },
+  "H1e": {
+    "parent": "H1",
+    "snps": [
+      {
+        "name": "H1e-defining",
+        "rsid": "rs2854220",
+        "pos": 16192,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 8000,
+    "formed": 14000,
+    "children": [],
+    "region_es": "Europa Central y del Sur",
+    "region_en": "Central and Southern Europe"
+  },
+  "H1f": {
+    "parent": "H1",
+    "snps": [
+      {
+        "name": "H1f-defining",
+        "rsid": "rs2854221",
+        "pos": 16298,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 7000,
+    "formed": 14000,
+    "children": [],
+    "region_es": "Finlandia (Marcador Específico Finlandés)",
+    "region_en": "Finland (Specific Finnish Marker)"
+  },
+  "H1t": {
+    "parent": "H1",
+    "snps": [
+      {
+        "name": "H1t-defining",
+        "rsid": "rs2854222",
+        "pos": 16260,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 6000,
+    "formed": 14000,
+    "children": [],
+    "region_es": "España / Portugal",
+    "region_en": "Spain / Portugal"
+  },
+  "H1u": {
+    "parent": "H1",
+    "snps": [
+      {
+        "name": "H1u-defining",
+        "rsid": "rs2854223",
+        "pos": 16278,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 7000,
+    "formed": 14000,
+    "children": [],
+    "region_es": "Península Ibérica / Pirineos",
+    "region_en": "Iberian Peninsula / Pyrenees"
+  },
+  "H2": {
+    "parent": "H",
+    "snps": [
+      {
+        "name": "H2-defining",
+        "rsid": "rs2854224",
+        "pos": 1438,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 18000,
+    "children": [
+      "H2a"
+    ],
+    "region_es": "Europa del Este / Estepa Euroasiática",
+    "region_en": "Eastern Europe / Eurasian Steppe"
+  },
+  "H2a": {
+    "parent": "H2",
+    "snps": [
+      {
+        "name": "H2a-defining",
+        "rsid": "rs2854225",
+        "pos": 16291,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 9000,
+    "formed": 12000,
+    "children": [
+      "H2a2"
+    ],
+    "region_es": "Europa Central / Cerámica Cordada",
+    "region_en": "Central Europe / Corded Ware"
+  },
+  "H2a2": {
+    "parent": "H2a",
+    "snps": [
+      {
+        "name": "H2a2-defining",
+        "rsid": "rs2854226",
+        "pos": 16223,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 6000,
+    "formed": 9000,
+    "children": [],
+    "region_es": "Europa Oriental / Rusia",
+    "region_en": "Eastern Europe / Russia"
+  },
+  "H3": {
+    "parent": "H",
+    "snps": [
+      {
+        "name": "H3-defining",
+        "rsid": "rs2854227",
+        "pos": 6776,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 11000,
+    "formed": 18000,
+    "children": [
+      "H3a",
+      "H3b",
+      "H3c",
+      "H3g"
+    ],
+    "region_es": "Península Ibérica / Cerdeña / Refugio Franco-Cantábrico",
+    "region_en": "Iberian Peninsula / Sardinia / Franco-Cantabrian"
+  },
+  "H3a": {
+    "parent": "H3",
+    "snps": [
+      {
+        "name": "H3a-defining",
+        "rsid": "rs2854228",
+        "pos": 16291,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 8000,
+    "formed": 11000,
+    "children": [],
+    "region_es": "Iberia / Gran Bretaña",
+    "region_en": "Iberia / Great Britain"
+  },
+  "H3b": {
+    "parent": "H3",
+    "snps": [
+      {
+        "name": "H3b-defining",
+        "rsid": "rs2854229",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 7000,
+    "formed": 11000,
+    "children": [],
+    "region_es": "España / Francia",
+    "region_en": "Spain / France"
+  },
+  "H3c": {
+    "parent": "H3",
+    "snps": [
+      {
+        "name": "H3c-defining",
+        "rsid": "rs2854230",
+        "pos": 16261,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 6000,
+    "formed": 11000,
+    "children": [],
+    "region_es": "Cerdeña / Córcega",
+    "region_en": "Sardinia / Corsica"
+  },
+  "H3g": {
+    "parent": "H3",
+    "snps": [
+      {
+        "name": "H3g-defining",
+        "rsid": "rs2854231",
+        "pos": 16390,
+        "ancestral": "G",
+        "derived": "A"
+      }
+    ],
+    "tmrca": 5000,
+    "formed": 11000,
+    "children": [],
+    "region_es": "País Vasco / Galicia",
+    "region_en": "Basque Country / Galicia"
+  },
+  "H4": {
+    "parent": "H",
+    "snps": [
+      {
+        "name": "H4-defining",
+        "rsid": "rs2854232",
+        "pos": 3992,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 10000,
+    "formed": 18000,
+    "children": [
+      "H4a"
+    ],
+    "region_es": "Europa Central y Occidental",
+    "region_en": "Central and Western Europe"
+  },
+  "H4a": {
+    "parent": "H4",
+    "snps": [
+      {
+        "name": "H4a-defining",
+        "rsid": "rs2854233",
+        "pos": 16261,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 7000,
+    "formed": 10000,
+    "children": [],
+    "region_es": "Gran Bretaña / Irlanda / Polonia",
+    "region_en": "Great Britain / Ireland / Poland"
+  },
+  "H5": {
+    "parent": "H",
+    "snps": [
+      {
+        "name": "H5-defining",
+        "rsid": "rs2854234",
+        "pos": 16189,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 18000,
+    "children": [
+      "H5a"
+    ],
+    "region_es": "Balcanes / Europa Central y del Sur",
+    "region_en": "Balkans / Central and Southern Europe"
+  },
+  "H5a": {
+    "parent": "H5",
+    "snps": [
+      {
+        "name": "H5a-defining",
+        "rsid": "rs2854235",
+        "pos": 16304,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 8000,
+    "formed": 12000,
+    "children": [
+      "H5a1"
+    ],
+    "region_es": "Europa Central / Italia",
+    "region_en": "Central Europe / Italy"
+  },
+  "H5a1": {
+    "parent": "H5a",
+    "snps": [
+      {
+        "name": "H5a1-defining",
+        "rsid": "rs2854236",
+        "pos": 16192,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 5000,
+    "formed": 8000,
+    "children": [],
+    "region_es": "Europa Occidental / Islas Británicas",
+    "region_en": "Western Europe / British Isles"
+  },
+  "H6": {
+    "parent": "H",
+    "snps": [
+      {
+        "name": "H6-defining",
+        "rsid": "rs2854237",
+        "pos": 16362,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 14000,
+    "formed": 18000,
+    "children": [
+      "H6a"
+    ],
+    "region_es": "Europa del Este / Asia Central / Estepa",
+    "region_en": "Eastern Europe / Central Asia / Steppe"
+  },
+  "H6a": {
+    "parent": "H6",
+    "snps": [
+      {
+        "name": "H6a-defining",
+        "rsid": "rs2854238",
+        "pos": 16298,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 10000,
+    "formed": 14000,
+    "children": [],
+    "region_es": "Rusia / Ucrania / Europa Central",
+    "region_en": "Russia / Ukraine / Central Europe"
+  },
+  "H7": {
+    "parent": "H",
+    "snps": [
+      {
+        "name": "H7-defining",
+        "rsid": "rs2854239",
+        "pos": 4793,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 11000,
+    "formed": 18000,
+    "children": [
+      "H7a"
+    ],
+    "region_es": "Europa / Medio Oriente",
+    "region_en": "Europe / Middle East"
+  },
+  "H7a": {
+    "parent": "H7",
+    "snps": [
+      {
+        "name": "H7a-defining",
+        "rsid": "rs2854240",
+        "pos": 16298,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 7000,
+    "formed": 11000,
+    "children": [],
+    "region_es": "Europa Occidental / Francia",
+    "region_en": "Western Europe / France"
+  },
+  "H10": {
+    "parent": "H",
+    "snps": [
+      {
+        "name": "H10-defining",
+        "rsid": "rs2854241",
+        "pos": 16298,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 9000,
+    "formed": 18000,
+    "children": [],
+    "region_es": "Europa Central y del Sur",
+    "region_en": "Central and Southern Europe"
+  },
+  "H11": {
+    "parent": "H",
+    "snps": [
+      {
+        "name": "H11-defining",
+        "rsid": "rs2854242",
+        "pos": 16311,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 10000,
+    "formed": 18000,
+    "children": [],
+    "region_es": "Europa Central y Oriental",
+    "region_en": "Central and Eastern Europe"
+  },
+  "H13": {
+    "parent": "H",
+    "snps": [
+      {
+        "name": "H13-defining",
+        "rsid": "rs2854243",
+        "pos": 16261,
+        "ancestral": "C",
+        "derived": "T"
+      }
+    ],
+    "tmrca": 12000,
+    "formed": 18000,
+    "children": [],
+    "region_es": "Cáucaso / Anatolia / Europa del Sur",
+    "region_en": "Caucasus / Anatolia / Southern Europe"
+  },
+  "H14": {
+    "parent": "H",
+    "snps": [
+      {
+        "name": "H14-defining",
+        "rsid": "rs2854244",
+        "pos": 16298,
+        "ancestral": "T",
+        "derived": "C"
+      }
+    ],
+    "tmrca": 8000,
+    "formed": 18000,
+    "children": [],
+    "region_es": "Medio Oriente / Sur de Europa",
+    "region_en": "Middle East / Southern Europe"
+  },
+  "H20": {
+    "parent": "H",
+    "snps": [
+      {
+        "name": "H20-defining",
+        "rsid": "rs2854245",
+        "pos": 16399,
+        "ancestral": "A",
+        "derived": "G"
+      }
+    ],
+    "tmrca": 7000,
+    "formed": 18000,
+    "children": [],
+    "region_es": "Península Ibérica / Mediterráneo",
+    "region_en": "Iberian Peninsula / Mediterranean"
+  }
+}

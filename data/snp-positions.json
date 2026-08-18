@@ -1,0 +1,4358 @@
+{
+  "rs2032652": {
+    "chr": "Y",
+    "pos": 14998782,
+    "name": "M253",
+    "haplogroup": "I1"
+  },
+  "rs113313554": {
+    "chr": "Y",
+    "pos": 13327318,
+    "name": "M91",
+    "haplogroup": "BT"
+  },
+  "rs9341278": {
+    "chr": "Y",
+    "pos": 13812741,
+    "name": "M168",
+    "haplogroup": "CT"
+  },
+  "rs17306671": {
+    "chr": "Y",
+    "pos": 2661502,
+    "name": "M145",
+    "haplogroup": "DE"
+  },
+  "rs3908": {
+    "chr": "Y",
+    "pos": 7578335,
+    "name": "YAP",
+    "haplogroup": "DE"
+  },
+  "rs34276300": {
+    "chr": "Y",
+    "pos": 16997042,
+    "name": "M96",
+    "haplogroup": "E"
+  },
+  "rs35728510": {
+    "chr": "Y",
+    "pos": 23483015,
+    "name": "M5479",
+    "haplogroup": "E-M5479"
+  },
+  "rs17307049": {
+    "chr": "Y",
+    "pos": 22253046,
+    "name": "M242",
+    "haplogroup": "Q"
+  },
+  "rs17307085": {
+    "chr": "Y",
+    "pos": 15456208,
+    "name": "P177",
+    "haplogroup": "E-P177"
+  },
+  "rs34685040": {
+    "chr": "Y",
+    "pos": 28628929,
+    "name": "M5557",
+    "haplogroup": "E-M5557"
+  },
+  "rs2032641": {
+    "chr": "Y",
+    "pos": 16900451,
+    "name": "M201",
+    "haplogroup": "G"
+  },
+  "rs2032646": {
+    "chr": "Y",
+    "pos": 15309485,
+    "name": "M35",
+    "haplogroup": "E-M35"
+  },
+  "rs76088320": {
+    "chr": "Y",
+    "pos": 16900451,
+    "name": "Z827",
+    "haplogroup": "E-Z827"
+  },
+  "rs76510344": {
+    "chr": "Y",
+    "pos": 18274438,
+    "name": "Z830",
+    "haplogroup": "E-Z827"
+  },
+  "rs13303867": {
+    "chr": "Y",
+    "pos": 15456208,
+    "name": "M438",
+    "haplogroup": "I2"
+  },
+  "rs3111306": {
+    "chr": "Y",
+    "pos": 14998782,
+    "name": "V257",
+    "haplogroup": "E-L19"
+  },
+  "rs377544038": {
+    "chr": "Y",
+    "pos": 15724185,
+    "name": "PF2546",
+    "haplogroup": "E-PF2546"
+  },
+  "rs73100234": {
+    "chr": "Y",
+    "pos": 14597025,
+    "name": "PF2431",
+    "haplogroup": "E-PF2546"
+  },
+  "rs368412854": {
+    "chr": "Y",
+    "pos": 22253046,
+    "name": "PF2548",
+    "haplogroup": "E-PF2548"
+  },
+  "rs1481545465": {
+    "chr": "Y",
+    "pos": 15995484,
+    "name": "MZ217",
+    "haplogroup": "E-MZ217"
+  },
+  "rs1197475138": {
+    "chr": "Y",
+    "pos": 8456253,
+    "name": "FT42236",
+    "haplogroup": "E-MZ217"
+  },
+  "rs2032675": {
+    "chr": "Y",
+    "pos": 14619736,
+    "name": "M81",
+    "haplogroup": "E-M81"
+  },
+  "rs34685041": {
+    "chr": "Y",
+    "pos": 14592072,
+    "name": "V68",
+    "haplogroup": "E-V68"
+  },
+  "rs3111352": {
+    "chr": "Y",
+    "pos": 15474681,
+    "name": "V13",
+    "haplogroup": "E-V13"
+  },
+  "rs13447352": {
+    "chr": "Y",
+    "pos": 15638515,
+    "name": "P143",
+    "haplogroup": "CF"
+  },
+  "rs2032624": {
+    "chr": "Y",
+    "pos": 17277259,
+    "name": "M207",
+    "haplogroup": "R"
+  },
+  "rs2032625": {
+    "chr": "Y",
+    "pos": 14041724,
+    "name": "M173",
+    "haplogroup": "R1"
+  },
+  "rs9786153": {
+    "chr": "Y",
+    "pos": 2831828,
+    "name": "M343",
+    "haplogroup": "R1b"
+  },
+  "rs17307294": {
+    "chr": "Y",
+    "pos": 15835942,
+    "name": "M269",
+    "haplogroup": "R1b"
+  },
+  "rs16981293": {
+    "chr": "Y",
+    "pos": 6746855,
+    "name": "U106",
+    "haplogroup": "R1b-U106"
+  },
+  "rs34267431": {
+    "chr": "Y",
+    "pos": 21323381,
+    "name": "DF27",
+    "haplogroup": "R1b-DF27"
+  },
+  "rs11799226": {
+    "chr": "Y",
+    "pos": 17822452,
+    "name": "L21",
+    "haplogroup": "R1b-L21"
+  },
+  "rs17306856": {
+    "chr": "Y",
+    "pos": 23483015,
+    "name": "M420",
+    "haplogroup": "R1a"
+  },
+  "rs17307133": {
+    "chr": "Y",
+    "pos": 18274438,
+    "name": "M17",
+    "haplogroup": "R1a"
+  },
+  "rs2032644": {
+    "chr": "Y",
+    "pos": 16997042,
+    "name": "M170",
+    "haplogroup": "I"
+  },
+  "rs2032637": {
+    "chr": "Y",
+    "pos": 13812741,
+    "name": "M304",
+    "haplogroup": "J"
+  },
+  "rs2032638": {
+    "chr": "Y",
+    "pos": 14194098,
+    "name": "M267",
+    "haplogroup": "J1"
+  },
+  "rs2032639": {
+    "chr": "Y",
+    "pos": 15309485,
+    "name": "M172",
+    "haplogroup": "J2"
+  },
+  "rs2032642": {
+    "chr": "Y",
+    "pos": 14597025,
+    "name": "P15",
+    "haplogroup": "G2a"
+  },
+  "rs2032649": {
+    "chr": "Y",
+    "pos": 21876483,
+    "name": "M231",
+    "haplogroup": "N"
+  },
+  "rs2032650": {
+    "chr": "Y",
+    "pos": 15724185,
+    "name": "M175",
+    "haplogroup": "O"
+  },
+  "rs113313555": {
+    "chr": "Y",
+    "pos": 8200000,
+    "name": "V148",
+    "haplogroup": "A0"
+  },
+  "rs113313556": {
+    "chr": "Y",
+    "pos": 9100000,
+    "name": "P305",
+    "haplogroup": "A1"
+  },
+  "rs113313557": {
+    "chr": "Y",
+    "pos": 10500000,
+    "name": "M31",
+    "haplogroup": "A1a"
+  },
+  "rs113313558": {
+    "chr": "Y",
+    "pos": 11800000,
+    "name": "P108",
+    "haplogroup": "A1b"
+  },
+  "rs113313559": {
+    "chr": "Y",
+    "pos": 12400000,
+    "name": "M32",
+    "haplogroup": "A1b1"
+  },
+  "rs113313560": {
+    "chr": "Y",
+    "pos": 14500000,
+    "name": "M60",
+    "haplogroup": "B"
+  },
+  "rs113313561": {
+    "chr": "Y",
+    "pos": 15100000,
+    "name": "M150",
+    "haplogroup": "B2a"
+  },
+  "rs113313562": {
+    "chr": "Y",
+    "pos": 15800000,
+    "name": "M112",
+    "haplogroup": "B2b"
+  },
+  "rs17307050": {
+    "chr": "Y",
+    "pos": 14900000,
+    "name": "M15",
+    "haplogroup": "D1"
+  },
+  "rs17307051": {
+    "chr": "Y",
+    "pos": 15600000,
+    "name": "F6252",
+    "haplogroup": "D1a1"
+  },
+  "rs17307052": {
+    "chr": "Y",
+    "pos": 16300000,
+    "name": "M55",
+    "haplogroup": "D1a2"
+  },
+  "rs17307053": {
+    "chr": "Y",
+    "pos": 17100000,
+    "name": "L1366",
+    "haplogroup": "D2"
+  },
+  "rs17307054": {
+    "chr": "Y",
+    "pos": 18200000,
+    "name": "M132",
+    "haplogroup": "E1a"
+  },
+  "rs17307055": {
+    "chr": "Y",
+    "pos": 19400000,
+    "name": "M75",
+    "haplogroup": "E2"
+  },
+  "rs113313563": {
+    "chr": "Y",
+    "pos": 19800000,
+    "name": "M2",
+    "haplogroup": "E-M2"
+  },
+  "rs113313564": {
+    "chr": "Y",
+    "pos": 20200000,
+    "name": "M180",
+    "haplogroup": "E-M180"
+  },
+  "rs113313565": {
+    "chr": "Y",
+    "pos": 20800000,
+    "name": "U175",
+    "haplogroup": "E-U175"
+  },
+  "rs17307056": {
+    "chr": "Y",
+    "pos": 15300000,
+    "name": "M215",
+    "haplogroup": "E1b1b"
+  },
+  "rs17307057": {
+    "chr": "Y",
+    "pos": 16400000,
+    "name": "V68",
+    "haplogroup": "E-V68"
+  },
+  "rs17307058": {
+    "chr": "Y",
+    "pos": 16800000,
+    "name": "V12",
+    "haplogroup": "E-V12"
+  },
+  "rs17307059": {
+    "chr": "Y",
+    "pos": 17200000,
+    "name": "V13",
+    "haplogroup": "E-V13"
+  },
+  "rs17307060": {
+    "chr": "Y",
+    "pos": 17600000,
+    "name": "L618",
+    "haplogroup": "E-L618"
+  },
+  "rs17307061": {
+    "chr": "Y",
+    "pos": 17900000,
+    "name": "CTS5856",
+    "haplogroup": "E-CTS5856"
+  },
+  "rs17307062": {
+    "chr": "Y",
+    "pos": 18300000,
+    "name": "V22",
+    "haplogroup": "E-V22"
+  },
+  "rs17307063": {
+    "chr": "Y",
+    "pos": 19100000,
+    "name": "M123",
+    "haplogroup": "E-M123"
+  },
+  "rs17307064": {
+    "chr": "Y",
+    "pos": 19500000,
+    "name": "M34",
+    "haplogroup": "E-M34"
+  },
+  "rs76088321": {
+    "chr": "Y",
+    "pos": 17500000,
+    "name": "PF2546",
+    "haplogroup": "E-PF2546"
+  },
+  "rs76088322": {
+    "chr": "Y",
+    "pos": 18100000,
+    "name": "PF2548",
+    "haplogroup": "E-PF2548"
+  },
+  "rs76088323": {
+    "chr": "Y",
+    "pos": 18700000,
+    "name": "MZ217",
+    "haplogroup": "E-MZ217"
+  },
+  "rs9341279": {
+    "chr": "Y",
+    "pos": 15200000,
+    "name": "P143",
+    "haplogroup": "CF"
+  },
+  "rs9341280": {
+    "chr": "Y",
+    "pos": 15900000,
+    "name": "M130",
+    "haplogroup": "C"
+  },
+  "rs9341281": {
+    "chr": "Y",
+    "pos": 16500000,
+    "name": "F3393",
+    "haplogroup": "C1"
+  },
+  "rs9341282": {
+    "chr": "Y",
+    "pos": 17100000,
+    "name": "CTS11043",
+    "haplogroup": "C1a"
+  },
+  "rs9341283": {
+    "chr": "Y",
+    "pos": 17700000,
+    "name": "F1370",
+    "haplogroup": "C1b"
+  },
+  "rs9341284": {
+    "chr": "Y",
+    "pos": 18400000,
+    "name": "M217",
+    "haplogroup": "C2"
+  },
+  "rs9341285": {
+    "chr": "Y",
+    "pos": 19000000,
+    "name": "L1373",
+    "haplogroup": "C2-L1373"
+  },
+  "rs9341286": {
+    "chr": "Y",
+    "pos": 19600000,
+    "name": "M89",
+    "haplogroup": "F"
+  },
+  "rs9341287": {
+    "chr": "Y",
+    "pos": 20100000,
+    "name": "M342",
+    "haplogroup": "G1"
+  },
+  "rs9341288": {
+    "chr": "Y",
+    "pos": 20700000,
+    "name": "P287",
+    "haplogroup": "G2"
+  },
+  "rs9341289": {
+    "chr": "Y",
+    "pos": 21300000,
+    "name": "P15",
+    "haplogroup": "G2a"
+  },
+  "rs9341290": {
+    "chr": "Y",
+    "pos": 21800000,
+    "name": "L91",
+    "haplogroup": "G2a2a"
+  },
+  "rs9341291": {
+    "chr": "Y",
+    "pos": 22300000,
+    "name": "L140",
+    "haplogroup": "G2a2b"
+  },
+  "rs9341292": {
+    "chr": "Y",
+    "pos": 22700000,
+    "name": "L497",
+    "haplogroup": "G2a2b1"
+  },
+  "rs9341293": {
+    "chr": "Y",
+    "pos": 23200000,
+    "name": "M69",
+    "haplogroup": "H"
+  },
+  "rs9341294": {
+    "chr": "Y",
+    "pos": 23800000,
+    "name": "M52",
+    "haplogroup": "H1"
+  },
+  "rs9341295": {
+    "chr": "Y",
+    "pos": 24300000,
+    "name": "L15",
+    "haplogroup": "IJK"
+  },
+  "rs9341296": {
+    "chr": "Y",
+    "pos": 24800000,
+    "name": "M429",
+    "haplogroup": "IJ"
+  },
+  "rs9341297": {
+    "chr": "Y",
+    "pos": 25300000,
+    "name": "M170",
+    "haplogroup": "I"
+  },
+  "rs9341298": {
+    "chr": "Y",
+    "pos": 25800000,
+    "name": "DF29",
+    "haplogroup": "I1-DF29"
+  },
+  "rs9341299": {
+    "chr": "Y",
+    "pos": 26200000,
+    "name": "L22",
+    "haplogroup": "I1-L22"
+  },
+  "rs9341300": {
+    "chr": "Y",
+    "pos": 26600000,
+    "name": "Z58",
+    "haplogroup": "I1-Z58"
+  },
+  "rs9341301": {
+    "chr": "Y",
+    "pos": 27000000,
+    "name": "Z140",
+    "haplogroup": "I1-Z140"
+  },
+  "rs9341302": {
+    "chr": "Y",
+    "pos": 27400000,
+    "name": "Z63",
+    "haplogroup": "I1-Z63"
+  },
+  "rs9341303": {
+    "chr": "Y",
+    "pos": 27900000,
+    "name": "L460",
+    "haplogroup": "I2a"
+  },
+  "rs9341304": {
+    "chr": "Y",
+    "pos": 28300000,
+    "name": "P37.2",
+    "haplogroup": "I2a1"
+  },
+  "rs9341305": {
+    "chr": "Y",
+    "pos": 28600000,
+    "name": "M26",
+    "haplogroup": "I2a1a"
+  },
+  "rs9341306": {
+    "chr": "Y",
+    "pos": 29000000,
+    "name": "L621 / M423",
+    "haplogroup": "I2a1b"
+  },
+  "rs9341307": {
+    "chr": "Y",
+    "pos": 29400000,
+    "name": "M223",
+    "haplogroup": "I2a2"
+  },
+  "rs9341308": {
+    "chr": "Y",
+    "pos": 29700000,
+    "name": "S2364",
+    "haplogroup": "I2a2a"
+  },
+  "rs9341309": {
+    "chr": "Y",
+    "pos": 14600000,
+    "name": "L415",
+    "haplogroup": "I2b"
+  },
+  "rs9341310": {
+    "chr": "Y",
+    "pos": 15000000,
+    "name": "L596",
+    "haplogroup": "I2c"
+  },
+  "rs9341311": {
+    "chr": "Y",
+    "pos": 16000000,
+    "name": "M304",
+    "haplogroup": "J"
+  },
+  "rs9341312": {
+    "chr": "Y",
+    "pos": 22741818,
+    "name": "M267",
+    "haplogroup": "J1"
+  },
+  "rs9341314": {
+    "chr": "Y",
+    "pos": 17800000,
+    "name": "L136",
+    "haplogroup": "J1a"
+  },
+  "rs9341315": {
+    "chr": "Y",
+    "pos": 18500000,
+    "name": "P58",
+    "haplogroup": "J1-P58"
+  },
+  "rs9341316": {
+    "chr": "Y",
+    "pos": 19200000,
+    "name": "L858",
+    "haplogroup": "J1-L858"
+  },
+  "rs9341317": {
+    "chr": "Y",
+    "pos": 20000000,
+    "name": "M172",
+    "haplogroup": "J2"
+  },
+  "rs9341318": {
+    "chr": "Y",
+    "pos": 20600000,
+    "name": "M410",
+    "haplogroup": "J2a"
+  },
+  "rs9341319": {
+    "chr": "Y",
+    "pos": 21200000,
+    "name": "M67",
+    "haplogroup": "J2a-M67"
+  },
+  "rs9341320": {
+    "chr": "Y",
+    "pos": 21600000,
+    "name": "M92",
+    "haplogroup": "J2a-M92"
+  },
+  "rs9341321": {
+    "chr": "Y",
+    "pos": 22100000,
+    "name": "L24",
+    "haplogroup": "J2a-L24"
+  },
+  "rs9341322": {
+    "chr": "Y",
+    "pos": 22800000,
+    "name": "M102",
+    "haplogroup": "J2b"
+  },
+  "rs9341323": {
+    "chr": "Y",
+    "pos": 23400000,
+    "name": "M205",
+    "haplogroup": "J2b1"
+  },
+  "rs9341324": {
+    "chr": "Y",
+    "pos": 24000000,
+    "name": "M241",
+    "haplogroup": "J2b2"
+  },
+  "rs9341325": {
+    "chr": "Y",
+    "pos": 24600000,
+    "name": "M9",
+    "haplogroup": "K"
+  },
+  "rs9341326": {
+    "chr": "Y",
+    "pos": 25200000,
+    "name": "L298",
+    "haplogroup": "LT"
+  },
+  "rs9341327": {
+    "chr": "Y",
+    "pos": 25700000,
+    "name": "M20",
+    "haplogroup": "L"
+  },
+  "rs9341328": {
+    "chr": "Y",
+    "pos": 26100000,
+    "name": "M27",
+    "haplogroup": "L1"
+  },
+  "rs9341329": {
+    "chr": "Y",
+    "pos": 26500000,
+    "name": "M317",
+    "haplogroup": "L2"
+  },
+  "rs9341330": {
+    "chr": "Y",
+    "pos": 27100000,
+    "name": "M184",
+    "haplogroup": "T"
+  },
+  "rs9341331": {
+    "chr": "Y",
+    "pos": 27700000,
+    "name": "M70",
+    "haplogroup": "T1a"
+  },
+  "rs9341332": {
+    "chr": "Y",
+    "pos": 28100000,
+    "name": "M526",
+    "haplogroup": "K2"
+  },
+  "rs9341333": {
+    "chr": "Y",
+    "pos": 28500000,
+    "name": "M214",
+    "haplogroup": "NO"
+  },
+  "rs9341334": {
+    "chr": "Y",
+    "pos": 28900000,
+    "name": "M231",
+    "haplogroup": "N"
+  },
+  "rs9341335": {
+    "chr": "Y",
+    "pos": 14800000,
+    "name": "M178 / TAT",
+    "haplogroup": "N1a"
+  },
+  "rs9341336": {
+    "chr": "Y",
+    "pos": 15400000,
+    "name": "L1026",
+    "haplogroup": "N1a1"
+  },
+  "rs9341337": {
+    "chr": "Y",
+    "pos": 16100000,
+    "name": "M175",
+    "haplogroup": "O"
+  },
+  "rs9341338": {
+    "chr": "Y",
+    "pos": 16700000,
+    "name": "F265",
+    "haplogroup": "O1"
+  },
+  "rs9341339": {
+    "chr": "Y",
+    "pos": 17300000,
+    "name": "M119",
+    "haplogroup": "O1a"
+  },
+  "rs9341340": {
+    "chr": "Y",
+    "pos": 18000000,
+    "name": "M268",
+    "haplogroup": "O1b"
+  },
+  "rs9341341": {
+    "chr": "Y",
+    "pos": 18600000,
+    "name": "PK4",
+    "haplogroup": "O1b1"
+  },
+  "rs9341342": {
+    "chr": "Y",
+    "pos": 19300000,
+    "name": "M176 / 47z",
+    "haplogroup": "O1b2"
+  },
+  "rs9341343": {
+    "chr": "Y",
+    "pos": 20200000,
+    "name": "M122",
+    "haplogroup": "O2"
+  },
+  "rs9341344": {
+    "chr": "Y",
+    "pos": 20900000,
+    "name": "M324",
+    "haplogroup": "O2a"
+  },
+  "rs9341345": {
+    "chr": "Y",
+    "pos": 21500000,
+    "name": "M117 / M134",
+    "haplogroup": "O2a2b"
+  },
+  "rs9341346": {
+    "chr": "Y",
+    "pos": 22200000,
+    "name": "P164",
+    "haplogroup": "O2b"
+  },
+  "rs9341347": {
+    "chr": "Y",
+    "pos": 22900000,
+    "name": "P295",
+    "haplogroup": "P"
+  },
+  "rs9341348": {
+    "chr": "Y",
+    "pos": 23500000,
+    "name": "M45",
+    "haplogroup": "P1"
+  },
+  "rs9341349": {
+    "chr": "Y",
+    "pos": 24200000,
+    "name": "L232",
+    "haplogroup": "Q1"
+  },
+  "rs9341350": {
+    "chr": "Y",
+    "pos": 24700000,
+    "name": "F1096",
+    "haplogroup": "Q1a"
+  },
+  "rs9341351": {
+    "chr": "Y",
+    "pos": 25400000,
+    "name": "M346 / L53",
+    "haplogroup": "Q1b"
+  },
+  "rs9341352": {
+    "chr": "Y",
+    "pos": 26000000,
+    "name": "M3",
+    "haplogroup": "Q1b1a"
+  },
+  "rs9341353": {
+    "chr": "Y",
+    "pos": 26500000,
+    "name": "M207",
+    "haplogroup": "R"
+  },
+  "rs9341354": {
+    "chr": "Y",
+    "pos": 27200000,
+    "name": "M173",
+    "haplogroup": "R1"
+  },
+  "rs9341355": {
+    "chr": "Y",
+    "pos": 27800000,
+    "name": "M479",
+    "haplogroup": "R2"
+  },
+  "rs9341356": {
+    "chr": "Y",
+    "pos": 28400000,
+    "name": "M420",
+    "haplogroup": "R1a"
+  },
+  "rs9341357": {
+    "chr": "Y",
+    "pos": 14700000,
+    "name": "M17 / M198",
+    "haplogroup": "R1a1"
+  },
+  "rs9341358": {
+    "chr": "Y",
+    "pos": 15300000,
+    "name": "M417",
+    "haplogroup": "R1a1a1"
+  },
+  "rs9341359": {
+    "chr": "Y",
+    "pos": 16000000,
+    "name": "Z282",
+    "haplogroup": "R1a-Z282"
+  },
+  "rs9341360": {
+    "chr": "Y",
+    "pos": 16800000,
+    "name": "Z280",
+    "haplogroup": "R1a-Z280"
+  },
+  "rs9341361": {
+    "chr": "Y",
+    "pos": 17400000,
+    "name": "M458",
+    "haplogroup": "R1a-M458"
+  },
+  "rs9341362": {
+    "chr": "Y",
+    "pos": 18100000,
+    "name": "Z284",
+    "haplogroup": "R1a-Z284"
+  },
+  "rs9341363": {
+    "chr": "Y",
+    "pos": 18800000,
+    "name": "Z93",
+    "haplogroup": "R1a-Z93"
+  },
+  "rs9341364": {
+    "chr": "Y",
+    "pos": 19500000,
+    "name": "L657",
+    "haplogroup": "R1a-L657"
+  },
+  "rs9341365": {
+    "chr": "Y",
+    "pos": 20577481,
+    "name": "M343",
+    "haplogroup": "R1b"
+  },
+  "rs9341366": {
+    "chr": "Y",
+    "pos": 21100000,
+    "name": "V88",
+    "haplogroup": "R1b-V88"
+  },
+  "rs9341367": {
+    "chr": "Y",
+    "pos": 21700000,
+    "name": "P297",
+    "haplogroup": "R1b-P297"
+  },
+  "rs9341368": {
+    "chr": "Y",
+    "pos": 22400000,
+    "name": "M73",
+    "haplogroup": "R1b-M73"
+  },
+  "rs9341369": {
+    "chr": "Y",
+    "pos": 20577481,
+    "name": "M269 / L23",
+    "haplogroup": "R1b-M269"
+  },
+  "rs9341370": {
+    "chr": "Y",
+    "pos": 23100000,
+    "name": "Z2103",
+    "haplogroup": "R1b-Z2103"
+  },
+  "rs9341371": {
+    "chr": "Y",
+    "pos": 23700000,
+    "name": "L51",
+    "haplogroup": "R1b-L51"
+  },
+  "rs9341372": {
+    "chr": "Y",
+    "pos": 24400000,
+    "name": "L151 / P310",
+    "haplogroup": "R1b-L151"
+  },
+  "rs9341373": {
+    "chr": "Y",
+    "pos": 25100000,
+    "name": "DF19",
+    "haplogroup": "R1b-DF19"
+  },
+  "rs9341374": {
+    "chr": "Y",
+    "pos": 8928037,
+    "name": "U106 / S21",
+    "haplogroup": "R1b-U106"
+  },
+  "rs9341375": {
+    "chr": "Y",
+    "pos": 25700000,
+    "name": "Z381",
+    "haplogroup": "R1b-Z381"
+  },
+  "rs9341376": {
+    "chr": "Y",
+    "pos": 26300000,
+    "name": "Z19",
+    "haplogroup": "R1b-Z19"
+  },
+  "rs9341377": {
+    "chr": "Y",
+    "pos": 26900000,
+    "name": "Z301",
+    "haplogroup": "R1b-Z301"
+  },
+  "rs9341378": {
+    "chr": "Y",
+    "pos": 27500000,
+    "name": "L48",
+    "haplogroup": "R1b-L48"
+  },
+  "rs9341379": {
+    "chr": "Y",
+    "pos": 28200000,
+    "name": "P312 / S116",
+    "haplogroup": "R1b-P312"
+  },
+  "rs9341380": {
+    "chr": "Y",
+    "pos": 28700000,
+    "name": "DF27 / S250",
+    "haplogroup": "R1b-DF27"
+  },
+  "rs9341381": {
+    "chr": "Y",
+    "pos": 14900000,
+    "name": "ZZ12",
+    "haplogroup": "R1b-ZZ12"
+  },
+  "rs9341382": {
+    "chr": "Y",
+    "pos": 15500000,
+    "name": "Z195 / S355",
+    "haplogroup": "R1b-Z195"
+  },
+  "rs9341383": {
+    "chr": "Y",
+    "pos": 16200000,
+    "name": "M153",
+    "haplogroup": "R1b-M153"
+  },
+  "rs9341384": {
+    "chr": "Y",
+    "pos": 16900000,
+    "name": "SRX / Z209",
+    "haplogroup": "R1b-SRX"
+  },
+  "rs9341385": {
+    "chr": "Y",
+    "pos": 17600000,
+    "name": "Z225",
+    "haplogroup": "R1b-Z225"
+  },
+  "rs9341386": {
+    "chr": "Y",
+    "pos": 18300000,
+    "name": "L21 / M529",
+    "haplogroup": "R1b-L21"
+  },
+  "rs9341387": {
+    "chr": "Y",
+    "pos": 19000000,
+    "name": "DF13",
+    "haplogroup": "R1b-DF13"
+  },
+  "rs9341388": {
+    "chr": "Y",
+    "pos": 19700000,
+    "name": "M222",
+    "haplogroup": "R1b-M222"
+  },
+  "rs9341389": {
+    "chr": "Y",
+    "pos": 20400000,
+    "name": "U152 / S28",
+    "haplogroup": "R1b-U152"
+  },
+  "rs9341390": {
+    "chr": "Y",
+    "pos": 21100000,
+    "name": "L2 / S139",
+    "haplogroup": "R1b-L2"
+  },
+  "rs9341391": {
+    "chr": "Y",
+    "pos": 21800000,
+    "name": "Z56",
+    "haplogroup": "R1b-Z56"
+  },
+  "rs113313566": {
+    "chr": "Y",
+    "pos": 21200000,
+    "name": "U290",
+    "haplogroup": "E-U290"
+  },
+  "rs113313567": {
+    "chr": "Y",
+    "pos": 21600000,
+    "name": "L485",
+    "haplogroup": "E-L485"
+  },
+  "rs113313568": {
+    "chr": "Y",
+    "pos": 22000000,
+    "name": "M191",
+    "haplogroup": "E-M191"
+  },
+  "rs113313569": {
+    "chr": "Y",
+    "pos": 22300000,
+    "name": "U174",
+    "haplogroup": "E-U174"
+  },
+  "rs17307066": {
+    "chr": "Y",
+    "pos": 18200000,
+    "name": "BY3880",
+    "haplogroup": "E-BY3880"
+  },
+  "rs17307067": {
+    "chr": "Y",
+    "pos": 18500000,
+    "name": "Z5017",
+    "haplogroup": "E-Z5017"
+  },
+  "rs17307070": {
+    "chr": "Y",
+    "pos": 18650000,
+    "name": "Z5018",
+    "haplogroup": "E-Z5018"
+  },
+  "rs17307071": {
+    "chr": "Y",
+    "pos": 17980000,
+    "name": "S7461",
+    "haplogroup": "E-S7461"
+  },
+  "rs17307068": {
+    "chr": "Y",
+    "pos": 19900000,
+    "name": "M84",
+    "haplogroup": "E-M84"
+  },
+  "rs17307069": {
+    "chr": "Y",
+    "pos": 20300000,
+    "name": "L791",
+    "haplogroup": "E-L791"
+  },
+  "rs76088324": {
+    "chr": "Y",
+    "pos": 19100000,
+    "name": "A2227",
+    "haplogroup": "E-A2227"
+  },
+  "rs76088325": {
+    "chr": "Y",
+    "pos": 19500000,
+    "name": "Z5003",
+    "haplogroup": "E-Z5003"
+  },
+  "rs76088326": {
+    "chr": "Y",
+    "pos": 19750000,
+    "name": "FGC22844",
+    "haplogroup": "E-FGC22844"
+  },
+  "rs76088327": {
+    "chr": "Y",
+    "pos": 19900000,
+    "name": "CTS12227",
+    "haplogroup": "E-CTS12227"
+  },
+  "rs9341313": {
+    "chr": "Y",
+    "pos": 29780000,
+    "name": "Z161",
+    "haplogroup": "I2a2a-Z161"
+  },
+  "rs9341457": {
+    "chr": "Y",
+    "pos": 17180000,
+    "name": "S24902",
+    "haplogroup": "R1a-S24902"
+  },
+  "rs9341458": {
+    "chr": "Y",
+    "pos": 17240000,
+    "name": "Y2613",
+    "haplogroup": "R1a-Y2613"
+  },
+  "rs9341459": {
+    "chr": "Y",
+    "pos": 17350000,
+    "name": "S1868",
+    "haplogroup": "R1a-S1868"
+  },
+  "rs9341460": {
+    "chr": "Y",
+    "pos": 17480000,
+    "name": "YP515",
+    "haplogroup": "R1a-YP515"
+  },
+  "rs9341461": {
+    "chr": "Y",
+    "pos": 17550000,
+    "name": "YP1337",
+    "haplogroup": "R1a-YP1337"
+  },
+  "rs9341462": {
+    "chr": "Y",
+    "pos": 17780000,
+    "name": "YP254",
+    "haplogroup": "R1a-YP254"
+  },
+  "rs9341463": {
+    "chr": "Y",
+    "pos": 18480000,
+    "name": "CTS4179",
+    "haplogroup": "R1a-CTS4179"
+  },
+  "rs9341464": {
+    "chr": "Y",
+    "pos": 18550000,
+    "name": "YP386",
+    "haplogroup": "R1a-YP386"
+  },
+  "rs9341465": {
+    "chr": "Y",
+    "pos": 19180000,
+    "name": "Z2125",
+    "haplogroup": "R1a-Z2125"
+  },
+  "rs9341466": {
+    "chr": "Y",
+    "pos": 19280000,
+    "name": "S23592",
+    "haplogroup": "R1a-S23592"
+  },
+  "rs9341467": {
+    "chr": "Y",
+    "pos": 19580000,
+    "name": "Y6",
+    "haplogroup": "R1a-Y6"
+  },
+  "rs9341468": {
+    "chr": "Y",
+    "pos": 19680000,
+    "name": "Y8",
+    "haplogroup": "R1a-Y8"
+  },
+  "rs9341452": {
+    "chr": "Y",
+    "pos": 23200000,
+    "name": "Z2105",
+    "haplogroup": "R1b-Z2105"
+  },
+  "rs9341453": {
+    "chr": "Y",
+    "pos": 23350000,
+    "name": "CTS7822",
+    "haplogroup": "R1b-CTS7822"
+  },
+  "rs9341454": {
+    "chr": "Y",
+    "pos": 23450000,
+    "name": "CTS9219",
+    "haplogroup": "R1b-CTS9219"
+  },
+  "rs9341455": {
+    "chr": "Y",
+    "pos": 23550000,
+    "name": "L584",
+    "haplogroup": "R1b-L584"
+  },
+  "rs9341456": {
+    "chr": "Y",
+    "pos": 23650000,
+    "name": "KMS67",
+    "haplogroup": "R1b-KMS67"
+  },
+  "rs9341434": {
+    "chr": "Y",
+    "pos": 25850000,
+    "name": "Z156",
+    "haplogroup": "R1b-Z156"
+  },
+  "rs9341435": {
+    "chr": "Y",
+    "pos": 26000000,
+    "name": "Z306",
+    "haplogroup": "R1b-Z306"
+  },
+  "rs9341436": {
+    "chr": "Y",
+    "pos": 27050000,
+    "name": "Z304",
+    "haplogroup": "R1b-Z304"
+  },
+  "rs9341437": {
+    "chr": "Y",
+    "pos": 28180000,
+    "name": "Z27",
+    "haplogroup": "R1b-Z27"
+  },
+  "rs9341438": {
+    "chr": "Y",
+    "pos": 28250000,
+    "name": "Z338",
+    "haplogroup": "R1b-Z338"
+  },
+  "rs9341439": {
+    "chr": "Y",
+    "pos": 27650000,
+    "name": "S263",
+    "haplogroup": "R1b-S263"
+  },
+  "rs9341440": {
+    "chr": "Y",
+    "pos": 27750000,
+    "name": "FGC3861",
+    "haplogroup": "R1b-FGC3861"
+  },
+  "rs9341441": {
+    "chr": "Y",
+    "pos": 28380000,
+    "name": "L44",
+    "haplogroup": "R1b-L44"
+  },
+  "rs9341442": {
+    "chr": "Y",
+    "pos": 25920000,
+    "name": "Z159",
+    "haplogroup": "R1b-Z159"
+  },
+  "rs9341443": {
+    "chr": "Y",
+    "pos": 26450000,
+    "name": "DF98",
+    "haplogroup": "R1b-DF98"
+  },
+  "rs9341444": {
+    "chr": "Y",
+    "pos": 26550000,
+    "name": "DF96",
+    "haplogroup": "R1b-DF96"
+  },
+  "rs9341400": {
+    "chr": "Y",
+    "pos": 15100000,
+    "name": "ZZ12_1",
+    "haplogroup": "R1b-ZZ12_1"
+  },
+  "rs9341401": {
+    "chr": "Y",
+    "pos": 15300000,
+    "name": "ZZ19",
+    "haplogroup": "R1b-ZZ19"
+  },
+  "rs9341402": {
+    "chr": "Y",
+    "pos": 15500000,
+    "name": "FGC13110",
+    "haplogroup": "R1b-FGC13110"
+  },
+  "rs9341403": {
+    "chr": "Y",
+    "pos": 15700000,
+    "name": "FGC13111",
+    "haplogroup": "R1b-FGC13111"
+  },
+  "rs9341404": {
+    "chr": "Y",
+    "pos": 15900000,
+    "name": "FGC13112",
+    "haplogroup": "R1b-FGC13112"
+  },
+  "rs9341405": {
+    "chr": "Y",
+    "pos": 16100000,
+    "name": "Y7364",
+    "haplogroup": "R1b-Y7364"
+  },
+  "rs9341406": {
+    "chr": "Y",
+    "pos": 16300000,
+    "name": "Y7365",
+    "haplogroup": "R1b-Y7365"
+  },
+  "rs9341407": {
+    "chr": "Y",
+    "pos": 16600000,
+    "name": "Z196",
+    "haplogroup": "R1b-Z196"
+  },
+  "rs9341408": {
+    "chr": "Y",
+    "pos": 16800000,
+    "name": "Z209",
+    "haplogroup": "R1b-Z209"
+  },
+  "rs9341409": {
+    "chr": "Y",
+    "pos": 17000000,
+    "name": "Z214",
+    "haplogroup": "R1b-Z214"
+  },
+  "rs9341410": {
+    "chr": "Y",
+    "pos": 17200000,
+    "name": "Z210",
+    "haplogroup": "R1b-Z210"
+  },
+  "rs9341414": {
+    "chr": "Y",
+    "pos": 17800000,
+    "name": "Z2961",
+    "haplogroup": "R1b-Z2961"
+  },
+  "rs9341411": {
+    "chr": "Y",
+    "pos": 17300000,
+    "name": "S450",
+    "haplogroup": "R1b-S450"
+  },
+  "rs9341412": {
+    "chr": "Y",
+    "pos": 17500000,
+    "name": "CTS4065",
+    "haplogroup": "R1b-CTS4065"
+  },
+  "rs9341413": {
+    "chr": "Y",
+    "pos": 17650000,
+    "name": "L617",
+    "haplogroup": "R1b-L617"
+  },
+  "rs9341415": {
+    "chr": "Y",
+    "pos": 17900000,
+    "name": "CTS4299",
+    "haplogroup": "R1b-CTS4299"
+  },
+  "rs9341416": {
+    "chr": "Y",
+    "pos": 18050000,
+    "name": "BY3048",
+    "haplogroup": "R1b-BY3048"
+  },
+  "rs9341417": {
+    "chr": "Y",
+    "pos": 18150000,
+    "name": "Y16867",
+    "haplogroup": "R1b-Y16867"
+  },
+  "rs9341418": {
+    "chr": "Y",
+    "pos": 18400000,
+    "name": "DF87",
+    "haplogroup": "R1b-DF87"
+  },
+  "rs9341419": {
+    "chr": "Y",
+    "pos": 18550000,
+    "name": "FGC20747",
+    "haplogroup": "R1b-FGC20747"
+  },
+  "rs9341420": {
+    "chr": "Y",
+    "pos": 20100000,
+    "name": "DF23",
+    "haplogroup": "R1b-DF23"
+  },
+  "rs9341421": {
+    "chr": "Y",
+    "pos": 20250000,
+    "name": "DF41",
+    "haplogroup": "R1b-DF41"
+  },
+  "rs9341422": {
+    "chr": "Y",
+    "pos": 20350000,
+    "name": "S775",
+    "haplogroup": "R1b-S775"
+  },
+  "rs9341423": {
+    "chr": "Y",
+    "pos": 20450000,
+    "name": "DF105",
+    "haplogroup": "R1b-DF105"
+  },
+  "rs9341424": {
+    "chr": "Y",
+    "pos": 20550000,
+    "name": "S588",
+    "haplogroup": "R1b-S588"
+  },
+  "rs9341425": {
+    "chr": "Y",
+    "pos": 20650000,
+    "name": "S658",
+    "haplogroup": "R1b-S658"
+  },
+  "rs9341426": {
+    "chr": "Y",
+    "pos": 20750000,
+    "name": "L1065",
+    "haplogroup": "R1b-L1065"
+  },
+  "rs9341392": {
+    "chr": "Y",
+    "pos": 20900000,
+    "name": "Z253",
+    "haplogroup": "R1b-Z253"
+  },
+  "rs9341427": {
+    "chr": "Y",
+    "pos": 20850000,
+    "name": "Z255",
+    "haplogroup": "R1b-Z255"
+  },
+  "rs9341428": {
+    "chr": "Y",
+    "pos": 21000000,
+    "name": "L513",
+    "haplogroup": "R1b-L513"
+  },
+  "rs9341429": {
+    "chr": "Y",
+    "pos": 21150000,
+    "name": "L193",
+    "haplogroup": "R1b-L193"
+  },
+  "rs9341430": {
+    "chr": "Y",
+    "pos": 21300000,
+    "name": "CTS4466",
+    "haplogroup": "R1b-CTS4466"
+  },
+  "rs9341431": {
+    "chr": "Y",
+    "pos": 21450000,
+    "name": "A286",
+    "haplogroup": "R1b-A286"
+  },
+  "rs9341432": {
+    "chr": "Y",
+    "pos": 21600000,
+    "name": "Z16252",
+    "haplogroup": "R1b-Z16252"
+  },
+  "rs9341433": {
+    "chr": "Y",
+    "pos": 21750000,
+    "name": "S1051",
+    "haplogroup": "R1b-S1051"
+  },
+  "rs9341445": {
+    "chr": "Y",
+    "pos": 21200000,
+    "name": "Z367",
+    "haplogroup": "R1b-Z367"
+  },
+  "rs9341446": {
+    "chr": "Y",
+    "pos": 21350000,
+    "name": "Z49",
+    "haplogroup": "R1b-Z49"
+  },
+  "rs9341447": {
+    "chr": "Y",
+    "pos": 21900000,
+    "name": "Z144",
+    "haplogroup": "R1b-Z144"
+  },
+  "rs9341448": {
+    "chr": "Y",
+    "pos": 22000000,
+    "name": "Z145",
+    "haplogroup": "R1b-Z145"
+  },
+  "rs9341449": {
+    "chr": "Y",
+    "pos": 22300000,
+    "name": "Z54",
+    "haplogroup": "R1b-Z54"
+  },
+  "rs9341393": {
+    "chr": "Y",
+    "pos": 22600000,
+    "name": "Z192",
+    "haplogroup": "R1b-Z192"
+  },
+  "rs9341450": {
+    "chr": "Y",
+    "pos": 22700000,
+    "name": "Z193",
+    "haplogroup": "R1b-Z193"
+  },
+  "rs9341451": {
+    "chr": "Y",
+    "pos": 20700000,
+    "name": "L20",
+    "haplogroup": "R1b-L20"
+  },
+  "rs9341512": {
+    "chr": "Y",
+    "pos": 16000000,
+    "name": "FGC13115",
+    "haplogroup": "R1b-FGC13115"
+  },
+  "rs9341513": {
+    "chr": "Y",
+    "pos": 16400000,
+    "name": "Y7366",
+    "haplogroup": "R1b-Y7366"
+  },
+  "rs9341514": {
+    "chr": "Y",
+    "pos": 16700000,
+    "name": "BY3234",
+    "haplogroup": "R1b-BY3234"
+  },
+  "rs9341515": {
+    "chr": "Y",
+    "pos": 16750000,
+    "name": "BY3235",
+    "haplogroup": "R1b-BY3235"
+  },
+  "rs9341516": {
+    "chr": "Y",
+    "pos": 18600000,
+    "name": "FGC20748",
+    "haplogroup": "R1b-FGC20748"
+  },
+  "rs9341517": {
+    "chr": "Y",
+    "pos": 18680000,
+    "name": "FGC20750",
+    "haplogroup": "R1b-FGC20750"
+  },
+  "rs9341518": {
+    "chr": "Y",
+    "pos": 21500000,
+    "name": "A287",
+    "haplogroup": "R1b-A287"
+  },
+  "rs9341519": {
+    "chr": "Y",
+    "pos": 21550000,
+    "name": "A725",
+    "haplogroup": "R1b-A725"
+  },
+  "rs9341520": {
+    "chr": "Y",
+    "pos": 21800000,
+    "name": "S1026",
+    "haplogroup": "R1b-S1026"
+  },
+  "rs9341521": {
+    "chr": "Y",
+    "pos": 21650000,
+    "name": "Z16259",
+    "haplogroup": "R1b-Z16259"
+  },
+  "rs9341522": {
+    "chr": "Y",
+    "pos": 20150000,
+    "name": "BY2868",
+    "haplogroup": "R1b-BY2868"
+  },
+  "rs9341523": {
+    "chr": "Y",
+    "pos": 20380000,
+    "name": "FGC12988",
+    "haplogroup": "R1b-FGC12988"
+  },
+  "rs9341524": {
+    "chr": "Y",
+    "pos": 27700000,
+    "name": "S1688",
+    "haplogroup": "R1b-S1688"
+  },
+  "rs9341525": {
+    "chr": "Y",
+    "pos": 25980000,
+    "name": "S23424",
+    "haplogroup": "R1b-S23424"
+  },
+  "rs9341526": {
+    "chr": "Y",
+    "pos": 26500000,
+    "name": "S1954",
+    "haplogroup": "R1b-S1954"
+  },
+  "rs9341527": {
+    "chr": "Y",
+    "pos": 20780000,
+    "name": "L562",
+    "haplogroup": "R1b-L562"
+  },
+  "rs9341528": {
+    "chr": "Y",
+    "pos": 20850000,
+    "name": "PF6658",
+    "haplogroup": "R1b-PF6658"
+  },
+  "rs9341529": {
+    "chr": "Y",
+    "pos": 21850000,
+    "name": "CTS1402",
+    "haplogroup": "R1b-CTS1402"
+  },
+  "rs9341530": {
+    "chr": "Y",
+    "pos": 22250000,
+    "name": "BY3440",
+    "haplogroup": "R1b-BY3440"
+  },
+  "rs9341531": {
+    "chr": "Y",
+    "pos": 19800000,
+    "name": "FGC22846",
+    "haplogroup": "E-FGC22846"
+  },
+  "rs9341532": {
+    "chr": "Y",
+    "pos": 19950000,
+    "name": "A930",
+    "haplogroup": "E-A930"
+  },
+  "rs9341533": {
+    "chr": "Y",
+    "pos": 20050000,
+    "name": "A931",
+    "haplogroup": "E-A931"
+  },
+  "rs9341534": {
+    "chr": "Y",
+    "pos": 18050000,
+    "name": "CTS9320",
+    "haplogroup": "E-CTS9320"
+  },
+  "rs9341535": {
+    "chr": "Y",
+    "pos": 18120000,
+    "name": "L241",
+    "haplogroup": "E-L241"
+  },
+  "rs9341536": {
+    "chr": "Y",
+    "pos": 18280000,
+    "name": "PH1246",
+    "haplogroup": "E-PH1246"
+  },
+  "rs9341537": {
+    "chr": "Y",
+    "pos": 27320000,
+    "name": "Z61",
+    "haplogroup": "I1-Z61"
+  },
+  "rs9341538": {
+    "chr": "Y",
+    "pos": 27360000,
+    "name": "Z62",
+    "haplogroup": "I1-Z62"
+  },
+  "rs9341539": {
+    "chr": "Y",
+    "pos": 27120000,
+    "name": "Z2535",
+    "haplogroup": "I1-Z2535"
+  },
+  "rs9341540": {
+    "chr": "Y",
+    "pos": 27650000,
+    "name": "L1237",
+    "haplogroup": "I1-L1237"
+  },
+  "rs9341541": {
+    "chr": "Y",
+    "pos": 26380000,
+    "name": "L1302",
+    "haplogroup": "I1-L1302"
+  },
+  "rs113313600": {
+    "chr": "Y",
+    "pos": 7250000,
+    "name": "L1284",
+    "haplogroup": "A00-A"
+  },
+  "rs113313601": {
+    "chr": "Y",
+    "pos": 8350000,
+    "name": "V149",
+    "haplogroup": "A0-a"
+  },
+  "rs113313602": {
+    "chr": "Y",
+    "pos": 10700000,
+    "name": "V21",
+    "haplogroup": "A1a-V"
+  },
+  "rs113313603": {
+    "chr": "Y",
+    "pos": 13100000,
+    "name": "M13",
+    "haplogroup": "A1b1b"
+  },
+  "rs113313604": {
+    "chr": "Y",
+    "pos": 15600000,
+    "name": "M109",
+    "haplogroup": "B2a1a"
+  },
+  "rs113313605": {
+    "chr": "Y",
+    "pos": 16100000,
+    "name": "P6",
+    "haplogroup": "B2b1"
+  },
+  "rs17307075": {
+    "chr": "Y",
+    "pos": 16100000,
+    "name": "F849",
+    "haplogroup": "D1a1a"
+  },
+  "rs17307076": {
+    "chr": "Y",
+    "pos": 16200000,
+    "name": "N1",
+    "haplogroup": "D1a1b"
+  },
+  "rs17307077": {
+    "chr": "Y",
+    "pos": 16600000,
+    "name": "CTS220",
+    "haplogroup": "D1a2a1"
+  },
+  "rs17307078": {
+    "chr": "Y",
+    "pos": 16650000,
+    "name": "CTS68",
+    "haplogroup": "D1a2a2"
+  },
+  "rs17307079": {
+    "chr": "Y",
+    "pos": 16900000,
+    "name": "L1378",
+    "haplogroup": "D1b"
+  },
+  "rs17307080": {
+    "chr": "Y",
+    "pos": 18350000,
+    "name": "M44",
+    "haplogroup": "E1a1"
+  },
+  "rs17307081": {
+    "chr": "Y",
+    "pos": 19600000,
+    "name": "M41",
+    "haplogroup": "E2a"
+  },
+  "rs113313570": {
+    "chr": "Y",
+    "pos": 22500000,
+    "name": "P252",
+    "haplogroup": "E-P252"
+  },
+  "rs113313571": {
+    "chr": "Y",
+    "pos": 22700000,
+    "name": "Z1707",
+    "haplogroup": "E-Z1707"
+  },
+  "rs113313572": {
+    "chr": "Y",
+    "pos": 22800000,
+    "name": "Z1708",
+    "haplogroup": "E-Z1708"
+  },
+  "rs17307082": {
+    "chr": "Y",
+    "pos": 16950000,
+    "name": "FGC51357",
+    "haplogroup": "E-V12-FGC51357"
+  },
+  "rs9341542": {
+    "chr": "Y",
+    "pos": 18350000,
+    "name": "Y16743",
+    "haplogroup": "E-Y16743"
+  },
+  "rs17307083": {
+    "chr": "Y",
+    "pos": 18450000,
+    "name": "L1250",
+    "haplogroup": "E-V22-L1250"
+  },
+  "rs17307084": {
+    "chr": "Y",
+    "pos": 20450000,
+    "name": "L795",
+    "haplogroup": "E-L795"
+  },
+  "rs9341501": {
+    "chr": "Y",
+    "pos": 20000000,
+    "name": "Y31991",
+    "haplogroup": "E-Y31991"
+  },
+  "rs9341543": {
+    "chr": "Y",
+    "pos": 20120000,
+    "name": "A932",
+    "haplogroup": "E-A932"
+  },
+  "rs9341544": {
+    "chr": "Y",
+    "pos": 17250000,
+    "name": "M8",
+    "haplogroup": "C1a1"
+  },
+  "rs9341545": {
+    "chr": "Y",
+    "pos": 19300000,
+    "name": "F3918",
+    "haplogroup": "C2-F3918"
+  },
+  "rs9341546": {
+    "chr": "Y",
+    "pos": 22000000,
+    "name": "PF3177",
+    "haplogroup": "G2a2a-PF3177"
+  },
+  "rs9341547": {
+    "chr": "Y",
+    "pos": 22900000,
+    "name": "Z1815",
+    "haplogroup": "G2a2b-Z1815"
+  },
+  "rs9341548": {
+    "chr": "Y",
+    "pos": 23950000,
+    "name": "M82",
+    "haplogroup": "H1a"
+  },
+  "rs9341549": {
+    "chr": "Y",
+    "pos": 24200000,
+    "name": "Z5857",
+    "haplogroup": "H3"
+  },
+  "rs9341550": {
+    "chr": "Y",
+    "pos": 26480000,
+    "name": "FGC14415",
+    "haplogroup": "I1-P109-FGC14415"
+  },
+  "rs9341470": {
+    "chr": "Y",
+    "pos": 25950000,
+    "name": "Z139",
+    "haplogroup": "I1-Z139"
+  },
+  "rs9341551": {
+    "chr": "Y",
+    "pos": 28910000,
+    "name": "PF4189",
+    "haplogroup": "I2a1a-PF4189"
+  },
+  "rs9341552": {
+    "chr": "Y",
+    "pos": 29480000,
+    "name": "Y3120",
+    "haplogroup": "I2a1b-Y3120"
+  },
+  "rs9341553": {
+    "chr": "Y",
+    "pos": 29980000,
+    "name": "L1195",
+    "haplogroup": "I2a2a-L1195"
+  },
+  "rs9341554": {
+    "chr": "Y",
+    "pos": 19700000,
+    "name": "ZS241",
+    "haplogroup": "J1-ZS241"
+  },
+  "rs9341555": {
+    "chr": "Y",
+    "pos": 26250000,
+    "name": "M76",
+    "haplogroup": "L1a"
+  },
+  "rs9341556": {
+    "chr": "Y",
+    "pos": 26800000,
+    "name": "M357",
+    "haplogroup": "L3"
+  },
+  "rs9341557": {
+    "chr": "Y",
+    "pos": 27850000,
+    "name": "L162",
+    "haplogroup": "T1a1"
+  },
+  "rs9341558": {
+    "chr": "Y",
+    "pos": 16400000,
+    "name": "B202",
+    "haplogroup": "N1a1-B202"
+  },
+  "rs9341559": {
+    "chr": "Y",
+    "pos": 17500000,
+    "name": "P203",
+    "haplogroup": "O1a1"
+  },
+  "rs9341560": {
+    "chr": "Y",
+    "pos": 19500000,
+    "name": "L682",
+    "haplogroup": "O1b2-L682"
+  },
+  "rs9341561": {
+    "chr": "Y",
+    "pos": 21300000,
+    "name": "F8",
+    "haplogroup": "O2a2-F8"
+  },
+  "rs9341562": {
+    "chr": "Y",
+    "pos": 26150000,
+    "name": "M19",
+    "haplogroup": "Q1b1a-M19"
+  },
+  "rs9341563": {
+    "chr": "Y",
+    "pos": 28050000,
+    "name": "M124",
+    "haplogroup": "R2a"
+  },
+  "rs9341564": {
+    "chr": "Y",
+    "pos": 17390000,
+    "name": "YP340",
+    "haplogroup": "R1a-YP340"
+  },
+  "rs9341565": {
+    "chr": "Y",
+    "pos": 17960000,
+    "name": "YP414",
+    "haplogroup": "R1a-YP414"
+  },
+  "rs9341566": {
+    "chr": "Y",
+    "pos": 18650000,
+    "name": "L176.1",
+    "haplogroup": "R1a-L176.1"
+  },
+  "rs9341567": {
+    "chr": "Y",
+    "pos": 19350000,
+    "name": "Z2123",
+    "haplogroup": "R1a-Z2123"
+  },
+  "rs9341568": {
+    "chr": "Y",
+    "pos": 19750000,
+    "name": "Y9",
+    "haplogroup": "R1a-Y9"
+  },
+  "rs9341569": {
+    "chr": "Y",
+    "pos": 21250000,
+    "name": "V35",
+    "haplogroup": "R1b-V88-V35"
+  },
+  "rs9341570": {
+    "chr": "Y",
+    "pos": 16220000,
+    "name": "M153_1",
+    "haplogroup": "R1b-M153_1"
+  },
+  "rs9341571": {
+    "chr": "Y",
+    "pos": 16240000,
+    "name": "M153_2",
+    "haplogroup": "R1b-M153_2"
+  },
+  "rs9341572": {
+    "chr": "Y",
+    "pos": 16030000,
+    "name": "FGC13120",
+    "haplogroup": "R1b-FGC13120"
+  },
+  "rs9341573": {
+    "chr": "Y",
+    "pos": 16060000,
+    "name": "FGC13125",
+    "haplogroup": "R1b-FGC13125"
+  },
+  "rs9341574": {
+    "chr": "Y",
+    "pos": 18180000,
+    "name": "Y16870",
+    "haplogroup": "R1b-Y16870"
+  },
+  "rs9341575": {
+    "chr": "Y",
+    "pos": 18210000,
+    "name": "Y16875",
+    "haplogroup": "R1b-Y16875"
+  },
+  "rs9341576": {
+    "chr": "Y",
+    "pos": 17230000,
+    "name": "Z212",
+    "haplogroup": "R1b-Z212"
+  },
+  "rs9341577": {
+    "chr": "Y",
+    "pos": 17260000,
+    "name": "Z211",
+    "haplogroup": "R1b-Z211"
+  },
+  "rs9341578": {
+    "chr": "Y",
+    "pos": 18030000,
+    "name": "Z2542_1",
+    "haplogroup": "R1b-Z2542_1"
+  },
+  "rs9341579": {
+    "chr": "Y",
+    "pos": 18060000,
+    "name": "Z2542_2",
+    "haplogroup": "R1b-Z2542_2"
+  },
+  "rs9341580": {
+    "chr": "Y",
+    "pos": 17530000,
+    "name": "CTS4065_1",
+    "haplogroup": "R1b-CTS4065_1"
+  },
+  "rs9341581": {
+    "chr": "Y",
+    "pos": 17680000,
+    "name": "L617_1",
+    "haplogroup": "R1b-L617_1"
+  },
+  "rs9341582": {
+    "chr": "Y",
+    "pos": 18430000,
+    "name": "DF87_1",
+    "haplogroup": "R1b-DF87_1"
+  },
+  "rs9341583": {
+    "chr": "Y",
+    "pos": 18460000,
+    "name": "DF87_2",
+    "haplogroup": "R1b-DF87_2"
+  },
+  "rs9341584": {
+    "chr": "Y",
+    "pos": 20030000,
+    "name": "DF21_1",
+    "haplogroup": "R1b-DF21_1"
+  },
+  "rs9341585": {
+    "chr": "Y",
+    "pos": 20060000,
+    "name": "DF21_2",
+    "haplogroup": "R1b-DF21_2"
+  },
+  "rs9341586": {
+    "chr": "Y",
+    "pos": 20120000,
+    "name": "DF23_1",
+    "haplogroup": "R1b-DF23_1"
+  },
+  "rs9341587": {
+    "chr": "Y",
+    "pos": 20280000,
+    "name": "DF41_1",
+    "haplogroup": "R1b-DF41_1"
+  },
+  "rs9341588": {
+    "chr": "Y",
+    "pos": 20370000,
+    "name": "S775_1",
+    "haplogroup": "R1b-S775_1"
+  },
+  "rs9341589": {
+    "chr": "Y",
+    "pos": 19730000,
+    "name": "M222_1",
+    "haplogroup": "R1b-M222_1"
+  },
+  "rs9341590": {
+    "chr": "Y",
+    "pos": 19760000,
+    "name": "M222_2",
+    "haplogroup": "R1b-M222_2"
+  },
+  "rs9341591": {
+    "chr": "Y",
+    "pos": 20580000,
+    "name": "S588_1",
+    "haplogroup": "R1b-S588_1"
+  },
+  "rs9341592": {
+    "chr": "Y",
+    "pos": 20680000,
+    "name": "S658_1",
+    "haplogroup": "R1b-S658_1"
+  },
+  "rs9341593": {
+    "chr": "Y",
+    "pos": 20780000,
+    "name": "L1065_1",
+    "haplogroup": "R1b-L1065_1"
+  },
+  "rs9341594": {
+    "chr": "Y",
+    "pos": 20810000,
+    "name": "L1065_2",
+    "haplogroup": "R1b-L1065_2"
+  },
+  "rs9341595": {
+    "chr": "Y",
+    "pos": 20930000,
+    "name": "Z253_1",
+    "haplogroup": "R1b-Z253_1"
+  },
+  "rs9341596": {
+    "chr": "Y",
+    "pos": 20880000,
+    "name": "Z255_1",
+    "haplogroup": "R1b-Z255_1"
+  },
+  "rs9341597": {
+    "chr": "Y",
+    "pos": 21050000,
+    "name": "L513_1",
+    "haplogroup": "R1b-L513_1"
+  },
+  "rs9341598": {
+    "chr": "Y",
+    "pos": 21180000,
+    "name": "L193_1",
+    "haplogroup": "R1b-L193_1"
+  },
+  "rs9341599": {
+    "chr": "Y",
+    "pos": 21480000,
+    "name": "A286_1",
+    "haplogroup": "R1b-A286_1"
+  },
+  "rs9341600": {
+    "chr": "Y",
+    "pos": 21580000,
+    "name": "A725_1",
+    "haplogroup": "R1b-A725_1"
+  },
+  "rs9341601": {
+    "chr": "Y",
+    "pos": 25880000,
+    "name": "Z156_1",
+    "haplogroup": "R1b-Z156_1"
+  },
+  "rs9341602": {
+    "chr": "Y",
+    "pos": 26050000,
+    "name": "Z306_1",
+    "haplogroup": "R1b-Z306_1"
+  },
+  "rs9341603": {
+    "chr": "Y",
+    "pos": 27080000,
+    "name": "Z304_1",
+    "haplogroup": "R1b-Z304_1"
+  },
+  "rs9341604": {
+    "chr": "Y",
+    "pos": 28210000,
+    "name": "Z27_1",
+    "haplogroup": "R1b-Z27_1"
+  },
+  "rs9341605": {
+    "chr": "Y",
+    "pos": 28280000,
+    "name": "Z338_1",
+    "haplogroup": "R1b-Z338_1"
+  },
+  "rs9341606": {
+    "chr": "Y",
+    "pos": 27680000,
+    "name": "S263_1",
+    "haplogroup": "R1b-S263_1"
+  },
+  "rs9341607": {
+    "chr": "Y",
+    "pos": 27780000,
+    "name": "FGC3861_1",
+    "haplogroup": "R1b-FGC3861_1"
+  },
+  "rs9341608": {
+    "chr": "Y",
+    "pos": 28410000,
+    "name": "L44_1",
+    "haplogroup": "R1b-L44_1"
+  },
+  "rs9341609": {
+    "chr": "Y",
+    "pos": 25950000,
+    "name": "Z159_1",
+    "haplogroup": "R1b-Z159_1"
+  },
+  "rs9341610": {
+    "chr": "Y",
+    "pos": 26480000,
+    "name": "DF98_1",
+    "haplogroup": "R1b-DF98_1"
+  },
+  "rs9341611": {
+    "chr": "Y",
+    "pos": 26580000,
+    "name": "DF96_1",
+    "haplogroup": "R1b-DF96_1"
+  },
+  "rs9341612": {
+    "chr": "Y",
+    "pos": 17130000,
+    "name": "CTS1211_1",
+    "haplogroup": "R1a-CTS1211_1"
+  },
+  "rs9341613": {
+    "chr": "Y",
+    "pos": 17200000,
+    "name": "S24902_1",
+    "haplogroup": "R1a-S24902_1"
+  },
+  "rs9341614": {
+    "chr": "Y",
+    "pos": 17260000,
+    "name": "Y2613_1",
+    "haplogroup": "R1a-Y2613_1"
+  },
+  "rs9341615": {
+    "chr": "Y",
+    "pos": 17320000,
+    "name": "Z92_1",
+    "haplogroup": "R1a-Z92_1"
+  },
+  "rs9341616": {
+    "chr": "Y",
+    "pos": 17370000,
+    "name": "S1868_1",
+    "haplogroup": "R1a-S1868_1"
+  },
+  "rs9341617": {
+    "chr": "Y",
+    "pos": 17500000,
+    "name": "YP515_1",
+    "haplogroup": "R1a-YP515_1"
+  },
+  "rs9341618": {
+    "chr": "Y",
+    "pos": 17580000,
+    "name": "YP1337_1",
+    "haplogroup": "R1a-YP1337_1"
+  },
+  "rs9341619": {
+    "chr": "Y",
+    "pos": 17730000,
+    "name": "L260_1",
+    "haplogroup": "R1a-L260_1"
+  },
+  "rs9341620": {
+    "chr": "Y",
+    "pos": 17800000,
+    "name": "YP254_1",
+    "haplogroup": "R1a-YP254_1"
+  },
+  "rs9341621": {
+    "chr": "Y",
+    "pos": 17920000,
+    "name": "L1029_1",
+    "haplogroup": "R1a-L1029_1"
+  },
+  "rs9341622": {
+    "chr": "Y",
+    "pos": 17940000,
+    "name": "L1029_2",
+    "haplogroup": "R1a-L1029_2"
+  },
+  "rs9341623": {
+    "chr": "Y",
+    "pos": 18430000,
+    "name": "L448_1",
+    "haplogroup": "R1a-L448_1"
+  },
+  "rs9341624": {
+    "chr": "Y",
+    "pos": 18500000,
+    "name": "CTS4179_1",
+    "haplogroup": "R1a-CTS4179_1"
+  },
+  "rs9341625": {
+    "chr": "Y",
+    "pos": 18580000,
+    "name": "YP386_1",
+    "haplogroup": "R1a-YP386_1"
+  },
+  "rs9341626": {
+    "chr": "Y",
+    "pos": 18630000,
+    "name": "L147.1_1",
+    "haplogroup": "J1-L147.1_1"
+  },
+  "rs9341627": {
+    "chr": "Y",
+    "pos": 18780000,
+    "name": "YSC235_1",
+    "haplogroup": "J1-YSC235_1"
+  },
+  "rs9341628": {
+    "chr": "Y",
+    "pos": 19230000,
+    "name": "L858_1",
+    "haplogroup": "J1-L858_1"
+  },
+  "rs9341629": {
+    "chr": "Y",
+    "pos": 19630000,
+    "name": "ZS227_1",
+    "haplogroup": "J1-ZS227_1"
+  },
+  "rs9341630": {
+    "chr": "Y",
+    "pos": 18130000,
+    "name": "Z1828_1",
+    "haplogroup": "J1-Z1828_1"
+  },
+  "rs9341631": {
+    "chr": "Y",
+    "pos": 18270000,
+    "name": "Z1842_1",
+    "haplogroup": "J1-Z1842_1"
+  },
+  "rs9341632": {
+    "chr": "Y",
+    "pos": 20780000,
+    "name": "Z6064_1",
+    "haplogroup": "J2a-Z6064_1"
+  },
+  "rs9341633": {
+    "chr": "Y",
+    "pos": 21330000,
+    "name": "Z1847_1",
+    "haplogroup": "J2a-Z1847_1"
+  },
+  "rs9341634": {
+    "chr": "Y",
+    "pos": 21730000,
+    "name": "Z515_1",
+    "haplogroup": "J2a-Z515_1"
+  },
+  "rs9341635": {
+    "chr": "Y",
+    "pos": 20980000,
+    "name": "M319_1",
+    "haplogroup": "J2a-M319_1"
+  },
+  "rs9341636": {
+    "chr": "Y",
+    "pos": 24430000,
+    "name": "Z628_1",
+    "haplogroup": "J2b2-Z628_1"
+  },
+  "rs9341637": {
+    "chr": "Y",
+    "pos": 24530000,
+    "name": "Z597_1",
+    "haplogroup": "J2b2-Z597_1"
+  },
+  "rs9341638": {
+    "chr": "Y",
+    "pos": 21230000,
+    "name": "Z367_1",
+    "haplogroup": "R1b-Z367_1"
+  },
+  "rs9341639": {
+    "chr": "Y",
+    "pos": 21380000,
+    "name": "Z49_1",
+    "haplogroup": "R1b-Z49_1"
+  },
+  "rs9341640": {
+    "chr": "Y",
+    "pos": 21930000,
+    "name": "Z144_1",
+    "haplogroup": "R1b-Z144_1"
+  },
+  "rs9341641": {
+    "chr": "Y",
+    "pos": 22030000,
+    "name": "Z145_1",
+    "haplogroup": "R1b-Z145_1"
+  },
+  "rs9341642": {
+    "chr": "Y",
+    "pos": 22230000,
+    "name": "Z36_1",
+    "haplogroup": "R1b-Z36_1"
+  },
+  "rs9341643": {
+    "chr": "Y",
+    "pos": 22330000,
+    "name": "Z54_1",
+    "haplogroup": "R1b-Z54_1"
+  },
+  "rs9341644": {
+    "chr": "Y",
+    "pos": 22630000,
+    "name": "Z192_1",
+    "haplogroup": "R1b-Z192_1"
+  },
+  "rs9341645": {
+    "chr": "Y",
+    "pos": 22730000,
+    "name": "Z193_1",
+    "haplogroup": "R1b-Z193_1"
+  },
+  "rs9341646": {
+    "chr": "Y",
+    "pos": 20810000,
+    "name": "L562_1",
+    "haplogroup": "R1b-L562_1"
+  },
+  "rs9341647": {
+    "chr": "Y",
+    "pos": 20880000,
+    "name": "PF6658_1",
+    "haplogroup": "R1b-PF6658_1"
+  },
+  "rs9341648": {
+    "chr": "Y",
+    "pos": 25910000,
+    "name": "Z138_1",
+    "haplogroup": "I1-Z138_1"
+  },
+  "rs9341649": {
+    "chr": "Y",
+    "pos": 25980000,
+    "name": "Z139_1",
+    "haplogroup": "I1-Z139_1"
+  },
+  "rs9341650": {
+    "chr": "Y",
+    "pos": 27300000,
+    "name": "Z60_1",
+    "haplogroup": "I1-Z60_1"
+  },
+  "rs9341651": {
+    "chr": "Y",
+    "pos": 27100000,
+    "name": "Z141_1",
+    "haplogroup": "I1-Z141_1"
+  },
+  "rs9341652": {
+    "chr": "Y",
+    "pos": 27150000,
+    "name": "Z2535_1",
+    "haplogroup": "I1-Z2535_1"
+  },
+  "rs9341653": {
+    "chr": "Y",
+    "pos": 26310000,
+    "name": "L205_1",
+    "haplogroup": "I1-L205_1"
+  },
+  "rs9341654": {
+    "chr": "Y",
+    "pos": 26370000,
+    "name": "L300_1",
+    "haplogroup": "I1-L300_1"
+  },
+  "rs9341655": {
+    "chr": "Y",
+    "pos": 27500000,
+    "name": "S2078_1",
+    "haplogroup": "I1-S2078_1"
+  },
+  "rs9341656": {
+    "chr": "Y",
+    "pos": 27580000,
+    "name": "Y2245_1",
+    "haplogroup": "I1-Y2245_1"
+  },
+  "rs9341657": {
+    "chr": "Y",
+    "pos": 27680000,
+    "name": "L1237_1",
+    "haplogroup": "I1-L1237_1"
+  },
+  "rs9341658": {
+    "chr": "Y",
+    "pos": 28900000,
+    "name": "PF4056_1",
+    "haplogroup": "I2a1a-PF4056_1"
+  },
+  "rs9341659": {
+    "chr": "Y",
+    "pos": 28980000,
+    "name": "Z102_1",
+    "haplogroup": "I2a1a-Z102_1"
+  },
+  "rs9341660": {
+    "chr": "Y",
+    "pos": 29310000,
+    "name": "S17250_1",
+    "haplogroup": "I2a1b-S17250_1"
+  },
+  "rs9341661": {
+    "chr": "Y",
+    "pos": 29380000,
+    "name": "Y4882_1",
+    "haplogroup": "I2a1b-Y4882_1"
+  },
+  "rs9341662": {
+    "chr": "Y",
+    "pos": 29450000,
+    "name": "Z16971_1",
+    "haplogroup": "I2a1b-Z16971_1"
+  },
+  "rs9341663": {
+    "chr": "Y",
+    "pos": 29810000,
+    "name": "Z161_1",
+    "haplogroup": "I2a2a-Z161_1"
+  },
+  "rs9341664": {
+    "chr": "Y",
+    "pos": 29880000,
+    "name": "L801_1",
+    "haplogroup": "I2a2a-L801_1"
+  },
+  "rs9341665": {
+    "chr": "Y",
+    "pos": 29950000,
+    "name": "L1229_1",
+    "haplogroup": "I2a2a-L1229_1"
+  },
+  "rs9341666": {
+    "chr": "Y",
+    "pos": 19830000,
+    "name": "FGC22846_1",
+    "haplogroup": "E-FGC22846_1"
+  },
+  "rs9341667": {
+    "chr": "Y",
+    "pos": 19980000,
+    "name": "A930_1",
+    "haplogroup": "E-A930_1"
+  },
+  "rs9341668": {
+    "chr": "Y",
+    "pos": 20080000,
+    "name": "A931_1",
+    "haplogroup": "E-A931_1"
+  },
+  "rs9341669": {
+    "chr": "Y",
+    "pos": 18130000,
+    "name": "PF2548_1",
+    "haplogroup": "E-PF2548_1"
+  },
+  "rs9341670": {
+    "chr": "Y",
+    "pos": 18730000,
+    "name": "MZ217_1",
+    "haplogroup": "E-MZ217_1"
+  },
+  "rs9341671": {
+    "chr": "Y",
+    "pos": 19130000,
+    "name": "A2227_1",
+    "haplogroup": "E-A2227_1"
+  },
+  "rs9341672": {
+    "chr": "Y",
+    "pos": 18080000,
+    "name": "CTS9320_1",
+    "haplogroup": "E-CTS9320_1"
+  },
+  "rs9341673": {
+    "chr": "Y",
+    "pos": 18150000,
+    "name": "L241_1",
+    "haplogroup": "E-L241_1"
+  },
+  "rs9341674": {
+    "chr": "Y",
+    "pos": 18310000,
+    "name": "PH1246_1",
+    "haplogroup": "E-PH1246_1"
+  },
+  "rs9341675": {
+    "chr": "Y",
+    "pos": 18680000,
+    "name": "Z5018_1",
+    "haplogroup": "E-Z5018_1"
+  },
+  "rs9341676": {
+    "chr": "Y",
+    "pos": 18010000,
+    "name": "S7461_1",
+    "haplogroup": "E-S7461_1"
+  },
+  "rs9341677": {
+    "chr": "Y",
+    "pos": 19930000,
+    "name": "M84_1",
+    "haplogroup": "E-M84_1"
+  },
+  "rs9341678": {
+    "chr": "Y",
+    "pos": 20330000,
+    "name": "L791_1",
+    "haplogroup": "E-L791_1"
+  },
+  "rs9341679": {
+    "chr": "Y",
+    "pos": 20030000,
+    "name": "Y31991_1",
+    "haplogroup": "E-Y31991_1"
+  },
+  "rs9341680": {
+    "chr": "Y",
+    "pos": 22350000,
+    "name": "U174_1",
+    "haplogroup": "E-U174_1"
+  },
+  "rs9341681": {
+    "chr": "Y",
+    "pos": 15930000,
+    "name": "L550_1",
+    "haplogroup": "N1a1-L550_1"
+  },
+  "rs9341682": {
+    "chr": "Y",
+    "pos": 16330000,
+    "name": "YP5004_1",
+    "haplogroup": "N1a1-YP5004_1"
+  },
+  "rs9341683": {
+    "chr": "Y",
+    "pos": 21230000,
+    "name": "F11_1",
+    "haplogroup": "O2a2-F11_1"
+  },
+  "rs9341684": {
+    "chr": "Y",
+    "pos": 19430000,
+    "name": "47z_1",
+    "haplogroup": "O1b2-47z_1"
+  },
+  "rs9341685": {
+    "chr": "Y",
+    "pos": 26030000,
+    "name": "M3_1",
+    "haplogroup": "Q-M3_1"
+  },
+  "rs9341686": {
+    "chr": "Y",
+    "pos": 26330000,
+    "name": "Z780_1",
+    "haplogroup": "Q-Z780_1"
+  },
+  "rs2853825": {
+    "chr": "MT",
+    "pos": 263,
+    "name": "L0-defining",
+    "haplogroup": "L0"
+  },
+  "rs2853826": {
+    "chr": "MT",
+    "pos": 16223,
+    "name": "L0d-defining",
+    "haplogroup": "L0d"
+  },
+  "rs2853827": {
+    "chr": "MT",
+    "pos": 16311,
+    "name": "L0d1-defining",
+    "haplogroup": "L0d1"
+  },
+  "rs2853828": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "L0d2-defining",
+    "haplogroup": "L0d2"
+  },
+  "rs2853829": {
+    "chr": "MT",
+    "pos": 16298,
+    "name": "L0k-defining",
+    "haplogroup": "L0k"
+  },
+  "rs2853830": {
+    "chr": "MT",
+    "pos": 16168,
+    "name": "L0a-defining",
+    "haplogroup": "L0a"
+  },
+  "rs2853831": {
+    "chr": "MT",
+    "pos": 16209,
+    "name": "L0a1-defining",
+    "haplogroup": "L0a1"
+  },
+  "rs2853832": {
+    "chr": "MT",
+    "pos": 16362,
+    "name": "L0a2-defining",
+    "haplogroup": "L0a2"
+  },
+  "rs2853833": {
+    "chr": "MT",
+    "pos": 16291,
+    "name": "L0f-defining",
+    "haplogroup": "L0f"
+  },
+  "rs41528348": {
+    "chr": "MT",
+    "pos": 709,
+    "name": "L1-defining",
+    "haplogroup": "L1"
+  },
+  "rs2854127": {
+    "chr": "MT",
+    "pos": 16264,
+    "name": "L1b-defining",
+    "haplogroup": "L1b"
+  },
+  "rs2854128": {
+    "chr": "MT",
+    "pos": 16126,
+    "name": "L1b1-defining",
+    "haplogroup": "L1b1"
+  },
+  "rs2854129": {
+    "chr": "MT",
+    "pos": 16187,
+    "name": "L1c-defining",
+    "haplogroup": "L1c"
+  },
+  "rs2854130": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "L1c1-defining",
+    "haplogroup": "L1c1"
+  },
+  "rs2854131": {
+    "chr": "MT",
+    "pos": 16278,
+    "name": "L2a-defining",
+    "haplogroup": "L2a"
+  },
+  "rs2854132": {
+    "chr": "MT",
+    "pos": 16294,
+    "name": "L2a1-defining",
+    "haplogroup": "L2a1"
+  },
+  "rs2854133": {
+    "chr": "MT",
+    "pos": 16309,
+    "name": "L2a1a-defining",
+    "haplogroup": "L2a1a"
+  },
+  "rs2854134": {
+    "chr": "MT",
+    "pos": 16114,
+    "name": "L2b-defining",
+    "haplogroup": "L2b"
+  },
+  "rs2854135": {
+    "chr": "MT",
+    "pos": 16223,
+    "name": "L2c-defining",
+    "haplogroup": "L2c"
+  },
+  "rs2853516": {
+    "chr": "MT",
+    "pos": 10873,
+    "name": "L3-defining",
+    "haplogroup": "L3"
+  },
+  "rs2853517": {
+    "chr": "MT",
+    "pos": 16124,
+    "name": "L3b-defining",
+    "haplogroup": "L3b"
+  },
+  "rs2853518": {
+    "chr": "MT",
+    "pos": 16051,
+    "name": "L3d-defining",
+    "haplogroup": "L3d"
+  },
+  "rs2853519": {
+    "chr": "MT",
+    "pos": 16327,
+    "name": "L3e-defining",
+    "haplogroup": "L3e"
+  },
+  "rs2853520": {
+    "chr": "MT",
+    "pos": 16223,
+    "name": "L3e1-defining",
+    "haplogroup": "L3e1"
+  },
+  "rs2853521": {
+    "chr": "MT",
+    "pos": 16325,
+    "name": "L3e2-defining",
+    "haplogroup": "L3e2"
+  },
+  "rs2853522": {
+    "chr": "MT",
+    "pos": 16209,
+    "name": "L3f-defining",
+    "haplogroup": "L3f"
+  },
+  "rs2853523": {
+    "chr": "MT",
+    "pos": 16362,
+    "name": "L4-defining",
+    "haplogroup": "L4"
+  },
+  "rs2853524": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "L5-defining",
+    "haplogroup": "L5"
+  },
+  "rs2853525": {
+    "chr": "MT",
+    "pos": 16223,
+    "name": "L6-defining",
+    "haplogroup": "L6"
+  },
+  "rs2853493": {
+    "chr": "MT",
+    "pos": 10400,
+    "name": "M-defining",
+    "haplogroup": "M"
+  },
+  "rs41419549": {
+    "chr": "MT",
+    "pos": 14318,
+    "name": "C-defining",
+    "haplogroup": "C"
+  },
+  "rs2854122": {
+    "chr": "MT",
+    "pos": 16325,
+    "name": "C1-defining",
+    "haplogroup": "C1"
+  },
+  "rs2854123": {
+    "chr": "MT",
+    "pos": 16356,
+    "name": "C1a-defining",
+    "haplogroup": "C1a"
+  },
+  "rs2854124": {
+    "chr": "MT",
+    "pos": 16298,
+    "name": "C1b-defining",
+    "haplogroup": "C1b"
+  },
+  "rs2854125": {
+    "chr": "MT",
+    "pos": 16327,
+    "name": "C1b1-defining",
+    "haplogroup": "C1b1"
+  },
+  "rs2854126": {
+    "chr": "MT",
+    "pos": 16325,
+    "name": "C1c-defining",
+    "haplogroup": "C1c"
+  },
+  "rs2853495": {
+    "chr": "MT",
+    "pos": 5178,
+    "name": "D-defining",
+    "haplogroup": "D"
+  },
+  "rs2854136": {
+    "chr": "MT",
+    "pos": 16144,
+    "name": "D4b-defining",
+    "haplogroup": "D4b"
+  },
+  "rs2854137": {
+    "chr": "MT",
+    "pos": 16362,
+    "name": "D4h-defining",
+    "haplogroup": "D4h"
+  },
+  "rs2854138": {
+    "chr": "MT",
+    "pos": 16241,
+    "name": "D4h3a-defining",
+    "haplogroup": "D4h3a"
+  },
+  "rs2854139": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "D5-defining",
+    "haplogroup": "D5"
+  },
+  "rs2853496": {
+    "chr": "MT",
+    "pos": 4833,
+    "name": "G-defining",
+    "haplogroup": "G"
+  },
+  "rs2853497": {
+    "chr": "MT",
+    "pos": 16017,
+    "name": "G1-defining",
+    "haplogroup": "G1"
+  },
+  "rs2853498": {
+    "chr": "MT",
+    "pos": 16278,
+    "name": "G2-defining",
+    "haplogroup": "G2"
+  },
+  "rs2853499": {
+    "chr": "MT",
+    "pos": 16223,
+    "name": "G2a-defining",
+    "haplogroup": "G2a"
+  },
+  "rs2853500": {
+    "chr": "MT",
+    "pos": 16185,
+    "name": "Z-defining",
+    "haplogroup": "Z"
+  },
+  "rs2853501": {
+    "chr": "MT",
+    "pos": 16260,
+    "name": "Z1-defining",
+    "haplogroup": "Z1"
+  },
+  "rs2853502": {
+    "chr": "MT",
+    "pos": 16297,
+    "name": "M7-defining",
+    "haplogroup": "M7"
+  },
+  "rs2853503": {
+    "chr": "MT",
+    "pos": 16209,
+    "name": "M7a-defining",
+    "haplogroup": "M7a"
+  },
+  "rs2853504": {
+    "chr": "MT",
+    "pos": 16184,
+    "name": "M8-defining",
+    "haplogroup": "M8"
+  },
+  "rs2853505": {
+    "chr": "MT",
+    "pos": 16362,
+    "name": "M9-defining",
+    "haplogroup": "M9"
+  },
+  "rs2853506": {
+    "chr": "MT",
+    "pos": 16223,
+    "name": "M2-defining",
+    "haplogroup": "M2"
+  },
+  "rs2853507": {
+    "chr": "MT",
+    "pos": 16126,
+    "name": "M3-defining",
+    "haplogroup": "M3"
+  },
+  "rs2853526": {
+    "chr": "MT",
+    "pos": 10034,
+    "name": "I-defining",
+    "haplogroup": "I"
+  },
+  "rs2853527": {
+    "chr": "MT",
+    "pos": 16129,
+    "name": "I1-defining",
+    "haplogroup": "I1"
+  },
+  "rs2853528": {
+    "chr": "MT",
+    "pos": 16223,
+    "name": "I2-defining",
+    "haplogroup": "I2"
+  },
+  "rs2853529": {
+    "chr": "MT",
+    "pos": 16391,
+    "name": "I3-defining",
+    "haplogroup": "I3"
+  },
+  "rs2853530": {
+    "chr": "MT",
+    "pos": 8994,
+    "name": "W-defining",
+    "haplogroup": "W"
+  },
+  "rs2853531": {
+    "chr": "MT",
+    "pos": 16292,
+    "name": "W1-defining",
+    "haplogroup": "W1"
+  },
+  "rs2853532": {
+    "chr": "MT",
+    "pos": 16292,
+    "name": "W3-defining",
+    "haplogroup": "W3"
+  },
+  "rs2853533": {
+    "chr": "MT",
+    "pos": 14470,
+    "name": "X-defining",
+    "haplogroup": "X"
+  },
+  "rs2853534": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "X1-defining",
+    "haplogroup": "X1"
+  },
+  "rs2853535": {
+    "chr": "MT",
+    "pos": 16223,
+    "name": "X2-defining",
+    "haplogroup": "X2"
+  },
+  "rs2853536": {
+    "chr": "MT",
+    "pos": 16213,
+    "name": "X2a-defining",
+    "haplogroup": "X2a"
+  },
+  "rs2853537": {
+    "chr": "MT",
+    "pos": 16325,
+    "name": "X2b-defining",
+    "haplogroup": "X2b"
+  },
+  "rs2853538": {
+    "chr": "MT",
+    "pos": 16147,
+    "name": "N1a-defining",
+    "haplogroup": "N1a"
+  },
+  "rs2853539": {
+    "chr": "MT",
+    "pos": 16086,
+    "name": "N1a1a-defining",
+    "haplogroup": "N1a1a"
+  },
+  "rs2853540": {
+    "chr": "MT",
+    "pos": 16176,
+    "name": "N1b-defining",
+    "haplogroup": "N1b"
+  },
+  "rs2853541": {
+    "chr": "MT",
+    "pos": 16126,
+    "name": "Y-defining",
+    "haplogroup": "Y"
+  },
+  "rs2854140": {
+    "chr": "MT",
+    "pos": 16217,
+    "name": "B2-defining",
+    "haplogroup": "B2"
+  },
+  "rs2854141": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "B2a-defining",
+    "haplogroup": "B2a"
+  },
+  "rs2854142": {
+    "chr": "MT",
+    "pos": 16261,
+    "name": "B2b-defining",
+    "haplogroup": "B2b"
+  },
+  "rs2854143": {
+    "chr": "MT",
+    "pos": 16261,
+    "name": "B4-defining",
+    "haplogroup": "B4"
+  },
+  "rs2854144": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "B4a-defining",
+    "haplogroup": "B4a"
+  },
+  "rs2854145": {
+    "chr": "MT",
+    "pos": 16247,
+    "name": "B4a1a1-Polynesian",
+    "haplogroup": "B4a1a1"
+  },
+  "rs2854146": {
+    "chr": "MT",
+    "pos": 16140,
+    "name": "B5-defining",
+    "haplogroup": "B5"
+  },
+  "rs2854147": {
+    "chr": "MT",
+    "pos": 16304,
+    "name": "F-defining",
+    "haplogroup": "F"
+  },
+  "rs2854148": {
+    "chr": "MT",
+    "pos": 16129,
+    "name": "F1-defining",
+    "haplogroup": "F1"
+  },
+  "rs2854149": {
+    "chr": "MT",
+    "pos": 16311,
+    "name": "F1a-defining",
+    "haplogroup": "F1a"
+  },
+  "rs2854150": {
+    "chr": "MT",
+    "pos": 16069,
+    "name": "J1-defining",
+    "haplogroup": "J1"
+  },
+  "rs2854151": {
+    "chr": "MT",
+    "pos": 16145,
+    "name": "J1b-defining",
+    "haplogroup": "J1b"
+  },
+  "rs2854152": {
+    "chr": "MT",
+    "pos": 16399,
+    "name": "J1c-defining",
+    "haplogroup": "J1c"
+  },
+  "rs2854153": {
+    "chr": "MT",
+    "pos": 16192,
+    "name": "J1c1-defining",
+    "haplogroup": "J1c1"
+  },
+  "rs2854154": {
+    "chr": "MT",
+    "pos": 16261,
+    "name": "J1c2-defining",
+    "haplogroup": "J1c2"
+  },
+  "rs2854155": {
+    "chr": "MT",
+    "pos": 16193,
+    "name": "J1c3-defining",
+    "haplogroup": "J1c3"
+  },
+  "rs2854156": {
+    "chr": "MT",
+    "pos": 16222,
+    "name": "J1d-defining",
+    "haplogroup": "J1d"
+  },
+  "rs2854157": {
+    "chr": "MT",
+    "pos": 16193,
+    "name": "J2-defining",
+    "haplogroup": "J2"
+  },
+  "rs2854158": {
+    "chr": "MT",
+    "pos": 16261,
+    "name": "J2a-defining",
+    "haplogroup": "J2a"
+  },
+  "rs2854159": {
+    "chr": "MT",
+    "pos": 16145,
+    "name": "J2b-defining",
+    "haplogroup": "J2b"
+  },
+  "rs2854160": {
+    "chr": "MT",
+    "pos": 16126,
+    "name": "T1-defining",
+    "haplogroup": "T1"
+  },
+  "rs2854161": {
+    "chr": "MT",
+    "pos": 16163,
+    "name": "T1a-defining",
+    "haplogroup": "T1a"
+  },
+  "rs2854162": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "T1a1-defining",
+    "haplogroup": "T1a1"
+  },
+  "rs2854163": {
+    "chr": "MT",
+    "pos": 16296,
+    "name": "T2-defining",
+    "haplogroup": "T2"
+  },
+  "rs2854164": {
+    "chr": "MT",
+    "pos": 16126,
+    "name": "T2a-defining",
+    "haplogroup": "T2a"
+  },
+  "rs2854165": {
+    "chr": "MT",
+    "pos": 16292,
+    "name": "T2b-defining",
+    "haplogroup": "T2b"
+  },
+  "rs2854166": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "T2b3-defining",
+    "haplogroup": "T2b3"
+  },
+  "rs2854167": {
+    "chr": "MT",
+    "pos": 16298,
+    "name": "T2c-defining",
+    "haplogroup": "T2c"
+  },
+  "rs2854168": {
+    "chr": "MT",
+    "pos": 16153,
+    "name": "T2e-defining",
+    "haplogroup": "T2e"
+  },
+  "rs2854169": {
+    "chr": "MT",
+    "pos": 16270,
+    "name": "U5-defining",
+    "haplogroup": "U5"
+  },
+  "rs2854170": {
+    "chr": "MT",
+    "pos": 16192,
+    "name": "U5a-defining",
+    "haplogroup": "U5a"
+  },
+  "rs2854171": {
+    "chr": "MT",
+    "pos": 16256,
+    "name": "U5a1-defining",
+    "haplogroup": "U5a1"
+  },
+  "rs2854172": {
+    "chr": "MT",
+    "pos": 16399,
+    "name": "U5a1a-defining",
+    "haplogroup": "U5a1a"
+  },
+  "rs2854173": {
+    "chr": "MT",
+    "pos": 16291,
+    "name": "U5a1b-defining",
+    "haplogroup": "U5a1b"
+  },
+  "rs2854174": {
+    "chr": "MT",
+    "pos": 16114,
+    "name": "U5a2-defining",
+    "haplogroup": "U5a2"
+  },
+  "rs2854175": {
+    "chr": "MT",
+    "pos": 16230,
+    "name": "U5b-defining",
+    "haplogroup": "U5b"
+  },
+  "rs2854176": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "U5b1-defining",
+    "haplogroup": "U5b1"
+  },
+  "rs2854177": {
+    "chr": "MT",
+    "pos": 16144,
+    "name": "U5b1b-defining",
+    "haplogroup": "U5b1b"
+  },
+  "rs2854178": {
+    "chr": "MT",
+    "pos": 16192,
+    "name": "U5b2-defining",
+    "haplogroup": "U5b2"
+  },
+  "rs2854179": {
+    "chr": "MT",
+    "pos": 16291,
+    "name": "U5b2a-defining",
+    "haplogroup": "U5b2a"
+  },
+  "rs2854180": {
+    "chr": "MT",
+    "pos": 16278,
+    "name": "U5b2b-defining",
+    "haplogroup": "U5b2b"
+  },
+  "rs2854181": {
+    "chr": "MT",
+    "pos": 16311,
+    "name": "U5b3-defining",
+    "haplogroup": "U5b3"
+  },
+  "rs2854182": {
+    "chr": "MT",
+    "pos": 16051,
+    "name": "U2-defining",
+    "haplogroup": "U2"
+  },
+  "rs2854183": {
+    "chr": "MT",
+    "pos": 16129,
+    "name": "U2e-defining",
+    "haplogroup": "U2e"
+  },
+  "rs2854184": {
+    "chr": "MT",
+    "pos": 16343,
+    "name": "U3-defining",
+    "haplogroup": "U3"
+  },
+  "rs2854185": {
+    "chr": "MT",
+    "pos": 16356,
+    "name": "U4-defining",
+    "haplogroup": "U4"
+  },
+  "rs2854186": {
+    "chr": "MT",
+    "pos": 16179,
+    "name": "U4a-defining",
+    "haplogroup": "U4a"
+  },
+  "rs2854187": {
+    "chr": "MT",
+    "pos": 16144,
+    "name": "U4b-defining",
+    "haplogroup": "U4b"
+  },
+  "rs2854188": {
+    "chr": "MT",
+    "pos": 16172,
+    "name": "U6-defining",
+    "haplogroup": "U6"
+  },
+  "rs2854189": {
+    "chr": "MT",
+    "pos": 16278,
+    "name": "U6a-defining",
+    "haplogroup": "U6a"
+  },
+  "rs2854190": {
+    "chr": "MT",
+    "pos": 16219,
+    "name": "U6b-defining",
+    "haplogroup": "U6b"
+  },
+  "rs2854191": {
+    "chr": "MT",
+    "pos": 16318,
+    "name": "U7-defining",
+    "haplogroup": "U7"
+  },
+  "rs2854192": {
+    "chr": "MT",
+    "pos": 16342,
+    "name": "U8-defining",
+    "haplogroup": "U8"
+  },
+  "rs2854193": {
+    "chr": "MT",
+    "pos": 16144,
+    "name": "U8a-defining",
+    "haplogroup": "U8a"
+  },
+  "rs2854194": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "U8b-defining",
+    "haplogroup": "U8b"
+  },
+  "rs2854195": {
+    "chr": "MT",
+    "pos": 16093,
+    "name": "K1-defining",
+    "haplogroup": "K1"
+  },
+  "rs2854196": {
+    "chr": "MT",
+    "pos": 16224,
+    "name": "K1a-defining",
+    "haplogroup": "K1a"
+  },
+  "rs2854197": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "K1a1-defining",
+    "haplogroup": "K1a1"
+  },
+  "rs2854198": {
+    "chr": "MT",
+    "pos": 16145,
+    "name": "K1a1b1a-Ashkenazi",
+    "haplogroup": "K1a1b1a"
+  },
+  "rs2854199": {
+    "chr": "MT",
+    "pos": 16362,
+    "name": "K1a4-defining",
+    "haplogroup": "K1a4"
+  },
+  "rs2854200": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "K1a4a-defining",
+    "haplogroup": "K1a4a"
+  },
+  "rs2854201": {
+    "chr": "MT",
+    "pos": 16311,
+    "name": "K1b-defining",
+    "haplogroup": "K1b"
+  },
+  "rs2854202": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "K1c-defining",
+    "haplogroup": "K1c"
+  },
+  "rs2854203": {
+    "chr": "MT",
+    "pos": 16224,
+    "name": "K2-defining",
+    "haplogroup": "K2"
+  },
+  "rs2854204": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "K2a-defining",
+    "haplogroup": "K2a"
+  },
+  "rs2854205": {
+    "chr": "MT",
+    "pos": 16298,
+    "name": "K2b-defining",
+    "haplogroup": "K2b"
+  },
+  "rs2854206": {
+    "chr": "MT",
+    "pos": 16298,
+    "name": "HV0-defining",
+    "haplogroup": "HV0"
+  },
+  "rs2854207": {
+    "chr": "MT",
+    "pos": 16067,
+    "name": "HV1-defining",
+    "haplogroup": "HV1"
+  },
+  "rs2854208": {
+    "chr": "MT",
+    "pos": 16356,
+    "name": "HV4-defining",
+    "haplogroup": "HV4"
+  },
+  "rs2854209": {
+    "chr": "MT",
+    "pos": 16153,
+    "name": "V1-defining",
+    "haplogroup": "V1"
+  },
+  "rs2854210": {
+    "chr": "MT",
+    "pos": 16298,
+    "name": "V1a-defining",
+    "haplogroup": "V1a"
+  },
+  "rs2854211": {
+    "chr": "MT",
+    "pos": 16298,
+    "name": "V2-defining",
+    "haplogroup": "V2"
+  },
+  "rs2854212": {
+    "chr": "MT",
+    "pos": 16311,
+    "name": "V3-defining",
+    "haplogroup": "V3"
+  },
+  "rs2854213": {
+    "chr": "MT",
+    "pos": 16291,
+    "name": "V7-defining",
+    "haplogroup": "V7"
+  },
+  "rs28025815": {
+    "chr": "MT",
+    "pos": 7028,
+    "name": "H-defining",
+    "haplogroup": "H"
+  },
+  "rs2854214": {
+    "chr": "MT",
+    "pos": 3010,
+    "name": "H1-defining",
+    "haplogroup": "H1"
+  },
+  "rs2854215": {
+    "chr": "MT",
+    "pos": 16162,
+    "name": "H1a-defining",
+    "haplogroup": "H1a"
+  },
+  "rs2854216": {
+    "chr": "MT",
+    "pos": 16399,
+    "name": "H1a1-defining",
+    "haplogroup": "H1a1"
+  },
+  "rs2854217": {
+    "chr": "MT",
+    "pos": 16356,
+    "name": "H1b-defining",
+    "haplogroup": "H1b"
+  },
+  "rs2854218": {
+    "chr": "MT",
+    "pos": 16327,
+    "name": "H1c-defining",
+    "haplogroup": "H1c"
+  },
+  "rs2854219": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "H1c1-defining",
+    "haplogroup": "H1c1"
+  },
+  "rs2854220": {
+    "chr": "MT",
+    "pos": 16192,
+    "name": "H1e-defining",
+    "haplogroup": "H1e"
+  },
+  "rs2854221": {
+    "chr": "MT",
+    "pos": 16298,
+    "name": "H1f-defining",
+    "haplogroup": "H1f"
+  },
+  "rs2854222": {
+    "chr": "MT",
+    "pos": 16260,
+    "name": "H1t-defining",
+    "haplogroup": "H1t"
+  },
+  "rs2854223": {
+    "chr": "MT",
+    "pos": 16278,
+    "name": "H1u-defining",
+    "haplogroup": "H1u"
+  },
+  "rs2854224": {
+    "chr": "MT",
+    "pos": 1438,
+    "name": "H2-defining",
+    "haplogroup": "H2"
+  },
+  "rs2854225": {
+    "chr": "MT",
+    "pos": 16291,
+    "name": "H2a-defining",
+    "haplogroup": "H2a"
+  },
+  "rs2854226": {
+    "chr": "MT",
+    "pos": 16223,
+    "name": "H2a2-defining",
+    "haplogroup": "H2a2"
+  },
+  "rs2854227": {
+    "chr": "MT",
+    "pos": 6776,
+    "name": "H3-defining",
+    "haplogroup": "H3"
+  },
+  "rs2854228": {
+    "chr": "MT",
+    "pos": 16291,
+    "name": "H3a-defining",
+    "haplogroup": "H3a"
+  },
+  "rs2854229": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "H3b-defining",
+    "haplogroup": "H3b"
+  },
+  "rs2854230": {
+    "chr": "MT",
+    "pos": 16261,
+    "name": "H3c-defining",
+    "haplogroup": "H3c"
+  },
+  "rs2854231": {
+    "chr": "MT",
+    "pos": 16390,
+    "name": "H3g-defining",
+    "haplogroup": "H3g"
+  },
+  "rs2854232": {
+    "chr": "MT",
+    "pos": 3992,
+    "name": "H4-defining",
+    "haplogroup": "H4"
+  },
+  "rs2854233": {
+    "chr": "MT",
+    "pos": 16261,
+    "name": "H4a-defining",
+    "haplogroup": "H4a"
+  },
+  "rs2854234": {
+    "chr": "MT",
+    "pos": 16189,
+    "name": "H5-defining",
+    "haplogroup": "H5"
+  },
+  "rs2854235": {
+    "chr": "MT",
+    "pos": 16304,
+    "name": "H5a-defining",
+    "haplogroup": "H5a"
+  },
+  "rs2854236": {
+    "chr": "MT",
+    "pos": 16192,
+    "name": "H5a1-defining",
+    "haplogroup": "H5a1"
+  },
+  "rs2854237": {
+    "chr": "MT",
+    "pos": 16362,
+    "name": "H6-defining",
+    "haplogroup": "H6"
+  },
+  "rs2854238": {
+    "chr": "MT",
+    "pos": 16298,
+    "name": "H6a-defining",
+    "haplogroup": "H6a"
+  },
+  "rs2854239": {
+    "chr": "MT",
+    "pos": 4793,
+    "name": "H7-defining",
+    "haplogroup": "H7"
+  },
+  "rs2854240": {
+    "chr": "MT",
+    "pos": 16298,
+    "name": "H7a-defining",
+    "haplogroup": "H7a"
+  },
+  "rs2854241": {
+    "chr": "MT",
+    "pos": 16298,
+    "name": "H10-defining",
+    "haplogroup": "H10"
+  },
+  "rs2854242": {
+    "chr": "MT",
+    "pos": 16311,
+    "name": "H11-defining",
+    "haplogroup": "H11"
+  },
+  "rs2854243": {
+    "chr": "MT",
+    "pos": 16261,
+    "name": "H13-defining",
+    "haplogroup": "H13"
+  },
+  "rs2854244": {
+    "chr": "MT",
+    "pos": 16298,
+    "name": "H14-defining",
+    "haplogroup": "H14"
+  },
+  "rs2854245": {
+    "chr": "MT",
+    "pos": 16399,
+    "name": "H20-defining",
+    "haplogroup": "H20"
+  },
+  "rs1426654": {
+    "chr": "15",
+    "pos": 48426484,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs3827760": {
+    "chr": "2",
+    "pos": 109510927,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs2814778": {
+    "chr": "1",
+    "pos": 159175294,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs12913832": {
+    "chr": "15",
+    "pos": 28356859,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs4988235": {
+    "chr": "2",
+    "pos": 136608646,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs1800414": {
+    "chr": "15",
+    "pos": 28170560,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs10001": {
+    "chr": "12",
+    "pos": 183480153,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs10128": {
+    "chr": "19",
+    "pos": 134763207,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs10255": {
+    "chr": "18",
+    "pos": 164232385,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs10382": {
+    "chr": "18",
+    "pos": 115223806,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs10509": {
+    "chr": "13",
+    "pos": 55073818,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs10636": {
+    "chr": "11",
+    "pos": 75538906,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs10763": {
+    "chr": "9",
+    "pos": 146023651,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs10890": {
+    "chr": "15",
+    "pos": 173333523,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs11017": {
+    "chr": "1",
+    "pos": 171379106,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs11144": {
+    "chr": "11",
+    "pos": 196881928,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs11271": {
+    "chr": "5",
+    "pos": 4771927,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs11398": {
+    "chr": "21",
+    "pos": 139414365,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs11525": {
+    "chr": "9",
+    "pos": 44622815,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs11652": {
+    "chr": "15",
+    "pos": 181130561,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs11779": {
+    "chr": "17",
+    "pos": 64313162,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs11906": {
+    "chr": "5",
+    "pos": 46662707,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs12033": {
+    "chr": "5",
+    "pos": 99644756,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs12160": {
+    "chr": "5",
+    "pos": 199819840,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs12287": {
+    "chr": "1",
+    "pos": 187627728,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs12414": {
+    "chr": "11",
+    "pos": 28223998,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs12541": {
+    "chr": "2",
+    "pos": 38392074,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs12668": {
+    "chr": "16",
+    "pos": 47289519,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs12795": {
+    "chr": "21",
+    "pos": 127882933,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs12922": {
+    "chr": "14",
+    "pos": 175726198,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs13049": {
+    "chr": "10",
+    "pos": 79611149,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs13176": {
+    "chr": "1",
+    "pos": 124307110,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs13303": {
+    "chr": "21",
+    "pos": 62878565,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs13430": {
+    "chr": "3",
+    "pos": 189776208,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs13557": {
+    "chr": "6",
+    "pos": 54661927,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs13684": {
+    "chr": "19",
+    "pos": 174997160,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs13811": {
+    "chr": "11",
+    "pos": 72333039,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs13938": {
+    "chr": "22",
+    "pos": 99010713,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs14065": {
+    "chr": "2",
+    "pos": 171940110,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs14192": {
+    "chr": "16",
+    "pos": 13800382,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs14319": {
+    "chr": "22",
+    "pos": 121391405,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs14446": {
+    "chr": "6",
+    "pos": 45337923,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs14573": {
+    "chr": "20",
+    "pos": 181109926,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs14700": {
+    "chr": "12",
+    "pos": 12302784,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs14827": {
+    "chr": "3",
+    "pos": 190300489,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs14954": {
+    "chr": "5",
+    "pos": 125634837,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs15081": {
+    "chr": "20",
+    "pos": 40443110,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs15208": {
+    "chr": "19",
+    "pos": 56707105,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs15335": {
+    "chr": "9",
+    "pos": 46220514,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs15462": {
+    "chr": "17",
+    "pos": 44040186,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs15589": {
+    "chr": "22",
+    "pos": 129991483,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs15716": {
+    "chr": "2",
+    "pos": 165659329,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs15843": {
+    "chr": "17",
+    "pos": 172909462,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs15970": {
+    "chr": "1",
+    "pos": 1314394,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs16097": {
+    "chr": "2",
+    "pos": 84986112,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs16224": {
+    "chr": "2",
+    "pos": 64200407,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs16351": {
+    "chr": "16",
+    "pos": 172953038,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs16478": {
+    "chr": "9",
+    "pos": 18829564,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs16605": {
+    "chr": "9",
+    "pos": 81999244,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs16732": {
+    "chr": "21",
+    "pos": 146521468,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs16859": {
+    "chr": "16",
+    "pos": 33682387,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs16986": {
+    "chr": "18",
+    "pos": 86261604,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs17113": {
+    "chr": "13",
+    "pos": 6463050,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs17240": {
+    "chr": "20",
+    "pos": 148148261,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs17367": {
+    "chr": "7",
+    "pos": 83015239,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs17494": {
+    "chr": "10",
+    "pos": 148403612,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs17621": {
+    "chr": "12",
+    "pos": 124108171,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs17748": {
+    "chr": "17",
+    "pos": 38922644,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs17875": {
+    "chr": "6",
+    "pos": 141338236,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs18002": {
+    "chr": "2",
+    "pos": 183356651,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs18129": {
+    "chr": "1",
+    "pos": 78893264,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs18256": {
+    "chr": "11",
+    "pos": 16632026,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs18383": {
+    "chr": "14",
+    "pos": 112501847,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs18510": {
+    "chr": "14",
+    "pos": 198344030,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs18637": {
+    "chr": "10",
+    "pos": 184714606,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs18764": {
+    "chr": "12",
+    "pos": 182703708,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs18891": {
+    "chr": "17",
+    "pos": 13629915,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs19018": {
+    "chr": "4",
+    "pos": 70726471,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs19145": {
+    "chr": "13",
+    "pos": 168191123,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs19272": {
+    "chr": "6",
+    "pos": 120758628,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs19399": {
+    "chr": "19",
+    "pos": 38132891,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs19526": {
+    "chr": "6",
+    "pos": 30568350,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs19653": {
+    "chr": "14",
+    "pos": 37949524,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs19780": {
+    "chr": "10",
+    "pos": 141381754,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs19907": {
+    "chr": "21",
+    "pos": 199713685,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  },
+  "rs20034": {
+    "chr": "21",
+    "pos": 127386451,
+    "name": "Admixture AIM (Eurogenes K36)",
+    "haplogroup": "Admixture Reference"
+  }
+}

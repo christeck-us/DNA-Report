@@ -1,0 +1,29 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Personal Raw DNA files & Genotyping Exports (Never commit personal genomic data)
+*.raw
+*.vcf.gz
+AncestryDNA.txt
+MyHeritage_raw_dna_data.txt
+23andMe_raw_dna_data.txt
+*raw_dna*.txt
+*dna_data*.txt
+
+# Office & Design Drafts
+*.docx
+*.pptx
+*.xlsx
+
+# Environment & Editor
+.env
+.env.local
+.vscode/
+.idea/

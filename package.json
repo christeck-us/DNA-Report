@@ -1,0 +1,23 @@
+{
+  "name": "dna-report",
+  "version": "1.0.0",
+  "description": "100% Client-side privacy-first raw DNA analysis tool (Y-DNA, mtDNA, Archaic Hominin, Health PRS, ROH, Admixture).",
+  "main": "server.js",
+  "scripts": {
+    "test": "node tests/runner.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "dna",
+    "genomics",
+    "haplogroups",
+    "y-dna",
+    "mtdna",
+    "ancestry",
+    "neanderthal",
+    "client-side",
+    "bioinformatics"
+  ],
+  "author": "DNA-Report Contributors",
+  "license": "MIT"
+}

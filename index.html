@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO / Meta -->
+  <title>DNA-Report | MiADNdice — Análisis Genómico Personal</title>
+  <meta name="description" content="Analiza tu ADN raw de AncestryDNA, MyHeritage o 23andMe de forma 100% privada en tu navegador. Haplogrupos, salud genética, ADN Neandertal y narrativa histórica de 100,000 años." />
+  <meta name="keywords" content="DNA analysis, haplogroup, raw DNA, AncestryDNA, MyHeritage, 23andMe, genómica, ADN, haplogrupo Y-DNA" />
+  <meta name="author" content="DNA-Report" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="DNA-Report — Tu Análisis Genómico Completo" />
+  <meta property="og:description" content="100% privado. Tu ADN nunca sale de tu computadora." />
+  <meta property="og:type" content="website" />
+
+  <!-- Preload Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <style>
+    /* ====================================================
+       INDEX PAGE — Additional Specific Styles
+       ==================================================== */
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: var(--space-3xl) var(--space-lg);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero__inner {
+      max-width: 720px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero__eyebrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+
+    .hero__title {
+      font-size: clamp(3rem, 8vw, 5.5rem);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      margin-bottom: var(--space-lg);
+    }
+
+    .hero__description {
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      color: var(--text-secondary);
+      max-width: 560px;
+      margin: 0 auto var(--space-xl);
+      line-height: 1.7;
+    }
+
+    /* DNA Helix Animation */
+    .dna-helix {
+      position: absolute;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .dna-helix--left  { left: -80px; top: 50%; transform: translateY(-50%); }
+    .dna-helix--right { right: -80px; top: 50%; transform: translateY(-50%); }
+
+    .dna-strand {
+      width: 120px;
+      height: 400px;
+      position: relative;
+    }
+
+    .dna-strand svg {
+      width: 100%;
+      height: 100%;
+      opacity: 0.12;
+    }
+
+    /* Feature Cards Row */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: var(--space-sm);
+      margin-top: var(--space-xl);
+    }
+
+    .feature-mini {
+      padding: var(--space-md);
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      text-align: center;
+      transition: all var(--transition-fast);
+    }
+
+    .feature-mini:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--border-accent);
+    }
+
+    .feature-mini__icon { font-size: 1.5rem; margin-bottom: 6px; }
+
+    .feature-mini__label {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+      line-height: 1.3;
+    }
+
+    /* Upload Section */
+    .upload-section {
+      padding: var(--space-3xl) 0;
+      background: linear-gradient(to bottom, transparent, rgba(0,212,255,0.02), transparent);
+    }
+
+    /* User Info Form */
+    .user-info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+
+    /* Analyze Button Area */
+    .analyze-area {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: var(--space-md);
+      margin-top: var(--space-xl);
+    }
+
+    /* How It Works */
+    .how-section { padding: var(--space-3xl) 0; }
+
+    .how-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-lg);
+      margin-top: var(--space-xl);
+      position: relative;
+    }
+
+    .how-steps::before {
+      content: '';
+      position: absolute;
+      top: 32px;
+      left: calc(16.66% + 16px);
+      right: calc(16.66% + 16px);
+      height: 1px;
+      background: linear-gradient(90deg, var(--accent-cyan), var(--accent-purple));
+      opacity: 0.3;
+    }
+
+    .how-step {
+      text-align: center;
+      padding: var(--space-lg);
+    }
+
+    .how-step__num {
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      background: var(--bg-glass-strong);
+      border: 2px solid var(--border-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin: 0 auto var(--space-md);
+      position: relative;
+      z-index: 1;
+    }
+
+    .how-step__title {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .how-step__desc {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    /* Analysis Progress Modal */
+    .progress-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(5, 10, 20, 0.9);
+      backdrop-filter: blur(10px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--transition-normal);
+    }
+
+    .progress-modal.visible {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .progress-modal__box {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: var(--space-xl);
+      width: min(480px, 90vw);
+      animation: scaleIn 0.3s ease;
+    }
+
+    .progress-modal__title {
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin-bottom: var(--space-xs);
+    }
+
+    .progress-modal__file {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-bottom: var(--space-xl);
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: var(--space-xl) 0;
+      border-top: 1px solid var(--border-subtle);
+      text-align: center;
+    }
+
+    .site-footer__logo {
+      font-size: 1.3rem;
+      font-weight: 900;
+      background: var(--grad-accent);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: var(--space-sm);
+    }
+
+    .site-footer__links {
+      display: flex;
+      justify-content: center;
+      gap: var(--space-lg);
+      list-style: none;
+      margin-bottom: var(--space-lg);
+    }
+
+    .site-footer__link {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color var(--transition-fast);
+    }
+    .site-footer__link:hover { color: var(--text-primary); }
+
+    .site-footer__copy {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* Responsive Index */
+    @media (max-width: 900px) {
+      .features { grid-template-columns: repeat(2, 1fr); }
+      .how-steps { grid-template-columns: 1fr; }
+      .how-steps::before { display: none; }
+      .user-info-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      .hero { padding: var(--space-xl) var(--space-md); }
+      .features { grid-template-columns: repeat(2, 1fr); }
+      .dna-helix { display: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Background Orbs -->
+  <div class="bg-orbs" aria-hidden="true">
+    <div class="bg-orb bg-orb--cyan"></div>
+    <div class="bg-orb bg-orb--purple"></div>
+    <div class="bg-orb bg-orb--pink"></div>
+  </div>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav" role="navigation" aria-label="Navigation principale">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo" aria-label="DNA-Report">
+        <div class="nav__logo-icon" aria-hidden="true">🧬</div>
+        <span class="nav__logo-text">
+          <span data-lang-es>MiADNdice</span>
+          <span data-lang-en style="display:none">DNA-ReportSays</span>
+        </span>
+      </a>
+
+      <ul class="nav__links" role="list">
+        <li><a href="#upload" class="nav__link" data-i18n="nav.upload">📂 Subir Archivo</a></li>
+        <li><a href="#how" class="nav__link" data-i18n="nav.how">⚙️ Cómo Funciona</a></li>
+        <li><a href="LICENSES.md" target="_blank" class="nav__link">📜 Licencias</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="btn btn--secondary btn--sm" onclick="clearAllStoredData()" title="Borrar datos almacenados en este navegador" style="font-size: 0.78rem; padding: 6px 10px;">
+          🗑️ <span data-lang-es>Borrar Datos</span><span data-lang-en style="display:none">Clear Data</span>
+        </button>
+        <div class="lang-toggle" role="group" aria-label="Language selector">
+          <button class="lang-btn active" id="btn-lang-es" onclick="setLang('es')" aria-label="Español">ES</button>
+          <button class="lang-btn" id="btn-lang-en" onclick="setLang('en')" aria-label="English">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- DNA Helix decorations -->
+      <div class="dna-helix dna-helix--left" aria-hidden="true">
+        <div class="dna-strand">
+          <svg viewBox="0 0 120 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="helixGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%"   stop-color="#00d4ff" />
+                <stop offset="50%"  stop-color="#7b2fff" />
+                <stop offset="100%" stop-color="#ff6b6b" />
+              </linearGradient>
+            </defs>
+            <path d="M20,0 Q100,50 20,100 Q-60,150 20,200 Q100,250 20,300 Q-60,350 20,400"
+                  fill="none" stroke="url(#helixGrad1)" stroke-width="2.5"/>
+            <path d="M100,0 Q20,50 100,100 Q180,150 100,200 Q20,250 100,300 Q180,350 100,400"
+                  fill="none" stroke="url(#helixGrad1)" stroke-width="2.5"/>
+            <!-- Rungs -->
+            <line x1="32" y1="20" x2="88" y2="28" stroke="#00d4ff" stroke-width="1.5" opacity="0.6"/>
+            <line x1="18" y1="60" x2="82" y2="52" stroke="#7b2fff" stroke-width="1.5" opacity="0.6"/>
+            <line x1="32" y1="100" x2="88" y2="108" stroke="#00d4ff" stroke-width="1.5" opacity="0.6"/>
+            <line x1="18" y1="140" x2="82" y2="132" stroke="#7b2fff" stroke-width="1.5" opacity="0.6"/>
+            <line x1="32" y1="200" x2="88" y2="208" stroke="#ff6b6b" stroke-width="1.5" opacity="0.6"/>
+            <line x1="18" y1="240" x2="82" y2="232" stroke="#7b2fff" stroke-width="1.5" opacity="0.6"/>
+            <line x1="32" y1="300" x2="88" y2="308" stroke="#00d4ff" stroke-width="1.5" opacity="0.6"/>
+            <line x1="18" y1="340" x2="82" y2="332" stroke="#7b2fff" stroke-width="1.5" opacity="0.6"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="dna-helix dna-helix--right" aria-hidden="true">
+        <div class="dna-strand">
+          <svg viewBox="0 0 120 400" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20,0 Q100,50 20,100 Q-60,150 20,200 Q100,250 20,300 Q-60,350 20,400"
+                  fill="none" stroke="url(#helixGrad1)" stroke-width="2.5"/>
+            <path d="M100,0 Q20,50 100,100 Q180,150 100,200 Q20,250 100,300 Q180,350 100,400"
+                  fill="none" stroke="url(#helixGrad1)" stroke-width="2.5"/>
+            <line x1="32" y1="20" x2="88" y2="28" stroke="#00d4ff" stroke-width="1.5" opacity="0.6"/>
+            <line x1="18" y1="60" x2="82" y2="52" stroke="#7b2fff" stroke-width="1.5" opacity="0.6"/>
+            <line x1="32" y1="100" x2="88" y2="108" stroke="#00d4ff" stroke-width="1.5" opacity="0.6"/>
+            <line x1="18" y1="140" x2="82" y2="132" stroke="#7b2fff" stroke-width="1.5" opacity="0.6"/>
+            <line x1="32" y1="200" x2="88" y2="208" stroke="#ff6b6b" stroke-width="1.5" opacity="0.6"/>
+            <line x1="18" y1="240" x2="82" y2="232" stroke="#7b2fff" stroke-width="1.5" opacity="0.6"/>
+            <line x1="32" y1="300" x2="88" y2="308" stroke="#00d4ff" stroke-width="1.5" opacity="0.6"/>
+            <line x1="18" y1="340" x2="82" y2="332" stroke="#7b2fff" stroke-width="1.5" opacity="0.6"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero__inner animate-fadeIn">
+        <div class="hero__eyebrow">
+          <span class="privacy-banner" data-i18n="hero.privacy">
+            Tus datos NUNCA salen de tu computadora
+          </span>
+        </div>
+
+        <h1 class="hero__title" id="hero-title">
+          <span data-lang-es>
+            Tu <span class="gradient-text">Genoma</span><br/>
+            Tu Historia
+          </span>
+          <span data-lang-en style="display:none">
+            Your <span class="gradient-text">Genome</span><br/>
+            Your Story
+          </span>
+        </h1>
+
+        <p class="hero__description" data-i18n="hero.desc">
+          Sube tu archivo raw de ADN y obtén un reporte interactivo completo: haplogrupo paterno, análisis de salud genética, variantes neandertales y una narrativa histórica de 100,000 años. Todo en tu navegador, sin servidores.
+        </p>
+
+        <div class="flex-center gap-md">
+          <a href="#upload" class="btn btn--primary btn--lg animate-slideUp delay-200" id="btn-start">
+            <span>🧬</span>
+            <span data-lang-es>Analizar mi ADN</span>
+            <span data-lang-en style="display:none">Analyze my DNA</span>
+          </a>
+          <a href="#how" class="btn btn--secondary animate-slideUp delay-300">
+            <span data-lang-es>¿Cómo funciona?</span>
+            <span data-lang-en style="display:none">How does it work?</span>
+          </a>
+        </div>
+
+        <!-- Feature mini-cards -->
+        <div class="features animate-slideUp delay-500">
+          <div class="feature-mini">
+            <div class="feature-mini__icon">🧬</div>
+            <div class="feature-mini__label">
+              <span data-lang-es>Haplogrupo<br/>Y-DNA &amp; mtDNA</span>
+              <span data-lang-en style="display:none">Y-DNA &amp; mtDNA<br/>Haplogroup</span>
+            </div>
+          </div>
+          <div class="feature-mini">
+            <div class="feature-mini__icon">🏥</div>
+            <div class="feature-mini__label">
+              <span data-lang-es>Salud<br/>Genética</span>
+              <span data-lang-en style="display:none">Genetic<br/>Health</span>
+            </div>
+          </div>
+          <div class="feature-mini">
+            <div class="feature-mini__icon">🦴</div>
+            <div class="feature-mini__label">
+              <span data-lang-es>ADN<br/>Neandertal</span>
+              <span data-lang-en style="display:none">Neanderthal<br/>DNA</span>
+            </div>
+          </div>
+          <div class="feature-mini">
+            <div class="feature-mini__icon">📜</div>
+            <div class="feature-mini__label">
+              <span data-lang-es>Historia<br/>100,000 años</span>
+              <span data-lang-en style="display:none">100,000 Year<br/>History</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         HOW IT WORKS
+         ============================================================ -->
+    <section class="how-section" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-label" data-i18n="how.label">Proceso</span>
+          <h2 id="how-title">
+            <span data-lang-es>Simple, Rápido,<br/><span class="gradient-text">100% Privado</span></span>
+            <span data-lang-en style="display:none">Simple, Fast,<br/><span class="gradient-text">100% Private</span></span>
+          </h2>
+        </div>
+
+        <div class="how-steps">
+          <div class="how-step card animate-slideUp delay-100">
+            <div class="how-step__num">📂</div>
+            <h3 class="how-step__title" data-i18n="how.step1.title">Sube tu archivo</h3>
+            <p class="how-step__desc" data-i18n="how.step1.desc">
+              Arrastra y suelta tu archivo raw (.txt) de AncestryDNA, MyHeritage, 23andMe o FTDNA. Puedes subir hasta 2 archivos para validación cruzada.
+            </p>
+          </div>
+
+          <div class="how-step card animate-slideUp delay-300">
+            <div class="how-step__num">⚙️</div>
+            <h3 class="how-step__title" data-i18n="how.step2.title">Análisis en tu navegador</h3>
+            <p class="how-step__desc" data-i18n="how.step2.desc">
+              Nuestros motores JavaScript analizan tus SNPs localmente: clasificación Y-DNA por grafo filogenético, panel de salud curado, variantes neandertales.
+            </p>
+          </div>
+
+          <div class="how-step card animate-slideUp delay-500">
+            <div class="how-step__num">📊</div>
+            <h3 class="how-step__title" data-i18n="how.step3.title">Reporte interactivo</h3>
+            <p class="how-step__desc" data-i18n="how.step3.desc">
+              Obtén un reporte visual premium con tu historia ancestral de 100,000 años, análisis de salud y exportación a PDF en un clic.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- ============================================================
+         UPLOAD SECTION
+         ============================================================ -->
+    <section class="upload-section" id="upload" aria-labelledby="upload-title">
+      <div class="container container--narrow">
+        <div class="text-center" style="margin-bottom: var(--space-xl)">
+          <span class="section-label">
+            <span data-lang-es>Análisis</span>
+            <span data-lang-en style="display:none">Analysis</span>
+          </span>
+          <h2 id="upload-title">
+            <span data-lang-es>Sube tu <span class="gradient-text">Archivo RAW</span></span>
+            <span data-lang-en style="display:none">Upload your <span class="gradient-text">RAW File</span></span>
+          </h2>
+          <p style="margin-top: var(--space-sm)" data-i18n="upload.subtitle">
+        </div>
+
+        <!-- Medical & RUO Notice Banner -->
+        <div style="margin-bottom: var(--space-lg); padding: var(--space-md) var(--space-lg); background: rgba(255, 170, 0, 0.08); border: 1px solid rgba(255, 170, 0, 0.3); border-radius: var(--radius-md); font-size: 0.85rem; line-height: 1.5; color: var(--text-secondary);">
+          <div style="display: flex; align-items: flex-start; gap: var(--space-sm);">
+            <span style="font-size: 1.2rem;">⚠️</span>
+            <div>
+              <strong style="color: var(--accent-amber);">
+                <span data-lang-es>Aviso Importante — Uso Exclusivo Educativo y de Investigación (RUO)</span>
+                <span data-lang-en style="display:none">Important Notice — For Educational & Research Use Only (RUO)</span>
+              </strong>
+              <p style="margin-top: 4px; margin-bottom: 0;">
+                <span data-lang-es>Esta aplicación web procesa datos genéticos 100% de forma local en tu navegador. No es un dispositivo médico y no proporciona diagnósticos clínicos. Consulta siempre con un profesional de la salud o genetista antes de tomar decisiones médicas.</span>
+                <span data-lang-en style="display:none">This web application processes genetic data 100% locally in your browser. It is not a certified medical device and does not provide clinical diagnoses. Always consult a licensed healthcare professional or certified genetic counselor before making medical decisions.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Optional User Info -->
+        <div class="card" style="margin-bottom: var(--space-lg)">
+          <h4 style="margin-bottom: var(--space-md); color: var(--text-secondary); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em;">
+            <span data-lang-es>Información Opcional (personaliza tu reporte)</span>
+            <span data-lang-en style="display:none">Optional Info (personalizes your report)</span>
+          </h4>
+          <div class="user-info-grid">
+            <div>
+              <label class="input-label" for="input-name" data-i18n="form.name">
+                Nombre
+              </label>
+              <input type="text" id="input-name" class="input" placeholder="Ej: Juan" maxlength="40" />
+            </div>
+            <div>
+              <label class="input-label" for="input-surname" data-i18n="form.surname">
+                Apellido
+              </label>
+              <input type="text" id="input-surname" class="input" placeholder="Ej: Pérez" maxlength="40" />
+            </div>
+            <div>
+              <label class="input-label" for="input-country" data-i18n="form.country">
+                País
+              </label>
+              <input type="text" id="input-country" class="input" placeholder="México" maxlength="40" />
+            </div>
+          </div>
+        </div>
+
+        <!-- File 1 Drop Zone -->
+        <div id="drop-zone-1"
+             class="drop-zone"
+             role="button"
+             tabindex="0"
+             aria-label="Drop zone for primary DNA file"
+             ondragover="handleDragOver(event, 1)"
+             ondragleave="handleDragLeave(event, 1)"
+             ondrop="handleDrop(event, 1)"
+             onclick="document.getElementById('file-input-1').click()">
+
+          <div class="drop-zone__icon animate-float" aria-hidden="true">🧬</div>
+          <div class="drop-zone__title" data-i18n="upload.primary.title">
+            Archivo Principal
+          </div>
+          <div class="drop-zone__subtitle" data-i18n="upload.primary.subtitle">
+            Arrastra tu archivo raw aquí o haz clic para seleccionar
+          </div>
+
+          <div class="drop-zone__or">
+            <span data-lang-es>o</span>
+            <span data-lang-en style="display:none">or</span>
+          </div>
+
+          <button type="button" class="btn btn--secondary btn--sm" onclick="event.stopPropagation(); document.getElementById('file-input-1').click()">
+            <span data-lang-es>Seleccionar archivo</span>
+            <span data-lang-en style="display:none">Browse file</span>
+          </button>
+
+          <div class="format-pills" id="format-pills-1">
+            <span class="format-pill" id="pill-ancestry">AncestryDNA</span>
+            <span class="format-pill" id="pill-myheritage">MyHeritage</span>
+            <span class="format-pill" id="pill-23andme">23andMe</span>
+            <span class="format-pill" id="pill-ftdna">FTDNA</span>
+            <span class="format-pill" id="pill-vcf">VCF</span>
+          </div>
+
+          <input type="file" id="file-input-1" accept=".txt,.csv,.vcf,.zip" style="display:none"
+                 onchange="handleFileInput(event, 1)" />
+        </div>
+
+        <!-- File 1 Preview (hidden until file selected) -->
+        <div id="file-preview-1" style="display:none; margin-top: var(--space-md)">
+          <div class="file-card">
+            <span class="file-card__icon" id="file-icon-1">🧬</span>
+            <div class="file-card__info">
+              <div class="file-card__name" id="file-name-1">archivo.txt</div>
+              <div class="file-card__meta" id="file-meta-1">—</div>
+            </div>
+            <button class="file-card__remove" onclick="removeFile(1)" aria-label="Remove file" title="Remove">✕</button>
+          </div>
+        </div>
+
+        <!-- File 2 — Optional Cross-validation -->
+        <details style="margin-top: var(--space-lg)">
+          <summary style="cursor:pointer; color: var(--text-secondary); font-size: 0.9rem; padding: var(--space-sm); border-radius: var(--radius-sm);"
+                   class="btn btn--secondary btn--sm">
+            <span data-lang-es>➕ Agregar segundo archivo (validación cruzada)</span>
+            <span data-lang-en style="display:none">➕ Add second file (cross-validation)</span>
+          </summary>
+          <div style="margin-top: var(--space-md)">
+            <div id="drop-zone-2"
+                 class="drop-zone"
+                 role="button"
+                 tabindex="0"
+                 aria-label="Drop zone for secondary DNA file"
+                 style="padding: var(--space-xl) var(--space-lg);"
+                 ondragover="handleDragOver(event, 2)"
+                 ondragleave="handleDragLeave(event, 2)"
+                 ondrop="handleDrop(event, 2)"
+                 onclick="document.getElementById('file-input-2').click()">
+              <div class="drop-zone__icon" style="font-size: 2rem;" aria-hidden="true">🔬</div>
+              <div class="drop-zone__title" style="font-size: 1rem;" data-i18n="upload.secondary.title">
+                Segundo archivo (ej: MyHeritage)
+              </div>
+              <div class="drop-zone__subtitle" data-i18n="upload.secondary.subtitle">
+                Para validación cruzada entre plataformas
+              </div>
+              <input type="file" id="file-input-2" accept=".txt,.csv,.vcf" style="display:none"
+                     onchange="handleFileInput(event, 2)" />
+            </div>
+            <div id="file-preview-2" style="display:none; margin-top: var(--space-md)">
+              <div class="file-card">
+                <span class="file-card__icon" id="file-icon-2">🔬</span>
+                <div class="file-card__info">
+                  <div class="file-card__name" id="file-name-2">archivo2.txt</div>
+                  <div class="file-card__meta" id="file-meta-2">—</div>
+                </div>
+                <button class="file-card__remove" onclick="removeFile(2)" aria-label="Remove file" title="Remove">✕</button>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <!-- Analyze Button -->
+        <div class="analyze-area">
+          <button id="btn-analyze" class="btn btn--primary btn--lg btn--full" disabled onclick="startAnalysis()">
+            <span id="btn-analyze-icon">🧬</span>
+            <span id="btn-analyze-text" data-i18n="upload.btn">Analizar mi ADN</span>
+          </button>
+          <p style="font-size: 0.8rem; color: var(--text-muted);" data-i18n="upload.note">
+            🔒 Procesamiento 100% local · Sin conexión a internet requerida para el análisis
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       ANALYSIS PROGRESS MODAL
+       ============================================================ -->
+  <div class="progress-modal" id="progress-modal" role="dialog" aria-modal="true" aria-labelledby="progress-title">
+    <div class="progress-modal__box">
+      <div class="text-center" style="margin-bottom: var(--space-lg);">
+        <div style="font-size: 2.5rem; margin-bottom: var(--space-sm); animation: pulseGlow 2s infinite;">🧬</div>
+        <h3 class="progress-modal__title" id="progress-title" data-i18n="progress.title">
+          Analizando tu ADN…
+        </h3>
+        <p class="progress-modal__file" id="progress-filename">archivo.txt</p>
+      </div>
+
+      <div style="margin-bottom: var(--space-lg);">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+          <span style="font-size: 0.85rem; color: var(--text-secondary);" id="progress-step-label">
+            <span data-lang-es>Iniciando…</span>
+            <span data-lang-en style="display:none">Starting…</span>
+          </span>
+          <span style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-cyan);" id="progress-pct">0%</span>
+        </div>
+        <div class="progress-bar progress-bar--thick">
+          <div class="progress-bar__fill" id="progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div class="step-list" id="step-list">
+        <div class="step-item pending" id="step-parse">
+          <div class="step-item__indicator">1</div>
+          <div>
+            <div class="step-item__label" data-i18n="step.parse">Detectando formato &amp; parseo</div>
+            <div class="step-item__sublabel">Parser universal</div>
+          </div>
+        </div>
+        <div class="step-item pending" id="step-ydna">
+          <div class="step-item__indicator">2</div>
+          <div>
+            <div class="step-item__label" data-i18n="step.ydna">Clasificación Y-DNA</div>
+            <div class="step-item__sublabel">Grafo filogenético ISOGG</div>
+          </div>
+        </div>
+        <div class="step-item pending" id="step-mtdna">
+          <div class="step-item__indicator">3</div>
+          <div>
+            <div class="step-item__label" data-i18n="step.mtdna">Clasificación mtDNA</div>
+            <div class="step-item__sublabel">Haplogrupo materno</div>
+          </div>
+        </div>
+        <div class="step-item pending" id="step-health">
+          <div class="step-item__indicator">4</div>
+          <div>
+            <div class="step-item__label" data-i18n="step.health">Análisis de salud</div>
+            <div class="step-item__sublabel">~200 marcadores clínicos</div>
+          </div>
+        </div>
+        <div class="step-item pending" id="step-nean">
+          <div class="step-item__indicator">5</div>
+          <div>
+            <div class="step-item__label" data-i18n="step.nean">ADN Neandertal</div>
+            <div class="step-item__sublabel">Variantes arcaicas</div>
+          </div>
+        </div>
+        <div class="step-item pending" id="step-narrative">
+          <div class="step-item__indicator">6</div>
+          <div>
+            <div class="step-item__label" data-i18n="step.narrative">Narrativa histórica</div>
+            <div class="step-item__sublabel">Timeline de 100,000 años</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       TOAST CONTAINER
+       ============================================================ -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- ============================================================
+       SITE FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="site-footer__logo">
+        <span data-lang-es>MiADNdice</span>
+        <span data-lang-en style="display:none">DNA-ReportSays</span>
+      </div>
+      <ul class="site-footer__links">
+        <li><a href="https://isogg.org" target="_blank" rel="noopener" class="site-footer__link">ISOGG</a></li>
+        <li><a href="https://yfull.com" target="_blank" rel="noopener" class="site-footer__link">YFull</a></li>
+        <li><a href="https://phylogeographer.com" target="_blank" rel="noopener" class="site-footer__link">PhyloGeographer</a></li>
+        <li><a href="https://clinicalgenome.org" target="_blank" rel="noopener" class="site-footer__link">ClinVar</a></li>
+        <li><a href="LICENSES.md" target="_blank" class="site-footer__link"><span data-lang-es>Licencias y Fuentes</span><span data-lang-en style="display:none">Licenses & Sources</span></a></li>
+      </ul>
+      <p class="site-footer__copy">
+        <span data-lang-es>© 2025-2026 DNA-Report. Código abierto bajo Licencia MIT. Uso exclusivo informativo y de investigación (RUO). No es asesoramiento médico.</span>
+        <span data-lang-en style="display:none">© 2025-2026 DNA-Report. Open source under MIT License. For educational & research use only (RUO). Not medical advice.</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Engines & Utilities -->
+  <script src="js/parser.js"></script>
+  <script src="js/app.js"></script>
+
+  <script>
+    'use strict';
+
+    // =========================================================
+    // CLEAR LOCAL DATA
+    // =========================================================
+    async function clearAllStoredData() {
+      const isEs = currentLang === 'es';
+      const confirmMsg = isEs
+        ? '¿Estás seguro de que deseas borrar todos los datos genéticos y archivos almacenados en este navegador?'
+        : 'Are you sure you want to delete all genetic data and files stored in this browser?';
+      if (!confirm(confirmMsg)) return;
+
+      sessionStorage.clear();
+      localStorage.removeItem('dna-user');
+      localStorage.removeItem('dna-file-info');
+      localStorage.removeItem('dna-file-content');
+
+      try {
+        const req = indexedDB.deleteDatabase('DNAReportDB');
+        req.onsuccess = () => {
+          alert(isEs ? '✅ Todos los datos locales han sido eliminados de forma segura.' : '✅ All local data has been securely deleted.');
+          window.location.reload();
+        };
+        req.onerror = () => {
+          window.location.reload();
+        };
+      } catch (e) {
+        window.location.reload();
+      }
+    }
+
+    // =========================================================
+    // INTERNATIONALISATION (i18n)
+    // =========================================================
+    const I18N = {
+      es: {
+        'hero.privacy':             'Tus datos NUNCA salen de tu computadora',
+        'hero.desc':                'Sube tu archivo raw de ADN y obtén un reporte interactivo completo: haplogrupo paterno, análisis de salud genética, variantes neandertales y una narrativa histórica de 100,000 años. Todo en tu navegador, sin servidores.',
+        'nav.upload':               '📂 Subir Archivo',
+        'nav.how':                  '⚙️ Cómo Funciona',
+        'how.label':                'Proceso',
+        'how.step1.title':          'Sube tu archivo',
+        'how.step1.desc':           'Arrastra y suelta tu archivo raw (.txt) de AncestryDNA, MyHeritage, 23andMe o FTDNA. Puedes subir hasta 2 archivos para validación cruzada.',
+        'how.step2.title':          'Análisis en tu navegador',
+        'how.step2.desc':           'Nuestros motores JavaScript analizan tus SNPs localmente: clasificación Y-DNA por grafo filogenético, panel de salud curado, variantes neandertales.',
+        'how.step3.title':          'Reporte interactivo',
+        'how.step3.desc':           'Obtén un reporte visual premium con tu historia ancestral de 100,000 años, análisis de salud y exportación a PDF en un clic.',
+        'upload.subtitle':          'Tu archivo permanece en tu dispositivo. Sin nube, sin servidores, sin riesgos.',
+        'upload.primary.title':     'Archivo Principal',
+        'upload.primary.subtitle':  'Arrastra tu archivo raw aquí o haz clic para seleccionar',
+        'upload.compare.title':     'Segundo Archivo (Opcional)',
+        'upload.compare.subtitle':  'Para comparar dos chips o validar discrepancias',
+        'upload.btn':               'Iniciar Análisis Genómico',
+        'upload.note':              '🔒 Procesamiento 100% local · Sin conexión a internet requerida para el análisis',
+        'form.name':                'Nombre',
+        'form.surname':             'Apellido',
+        'form.country':             'País de origen',
+        'progress.title':           'Analizando tu ADN…',
+        'step.parse':               'Parseando archivos…',
+        'step.ydna':                'Clasificando haplogrupo Y-DNA…',
+        'step.mtdna':               'Clasificando haplogrupo mtDNA…',
+        'step.health':              'Analizando marcadores de salud…',
+        'step.nean':                'Calculando ADN neandertal…',
+        'step.narrative':           'Generando narrativa histórica…',
+      },
+      en: {
+        'hero.privacy':             'Your data NEVER leaves your computer',
+        'hero.desc':                'Upload your raw DNA file and get a complete interactive report: paternal haplogroup, genetic health analysis, Neanderthal variants, and a 100,000-year historical narrative. 100% in your browser, zero servers.',
+        'nav.upload':               '📂 Upload File',
+        'nav.how':                  '⚙️ How It Works',
+        'how.label':                'Process',
+        'how.step1.title':          'Upload your file',
+        'how.step1.desc':           'Drag & drop your raw DNA file (.txt) from AncestryDNA, MyHeritage, 23andMe, or FTDNA. You can upload up to 2 files for cross-validation.',
+        'how.step2.title':          'Browser analysis',
+        'how.step2.desc':           'Our JavaScript engines analyze your SNPs locally: Y-DNA phylogenetic tree classification, curated health panel, Neanderthal introgression.',
+        'how.step3.title':          'Interactive report',
+        'how.step3.desc':           'Get a premium visual report with your 100,000-year ancestral journey, health insights, and one-click PDF export.',
+        'upload.subtitle':          'Your file stays on your device. No cloud, no servers, zero risk.',
+        'upload.primary.title':     'Primary File',
+        'upload.primary.subtitle':  'Drag your raw file here or click to browse',
+        'upload.compare.title':     'Second File (Optional)',
+        'upload.compare.subtitle':  'To compare two chips or validate discrepancies',
+        'upload.btn':               'Start Genomic Analysis',
+        'upload.note':              '🔒 100% local processing · No internet connection required for analysis',
+        'form.name':                'First Name',
+        'form.surname':             'Last Name',
+        'form.country':             'Country of origin',
+        'progress.title':           'Analyzing your DNA…',
+        'step.parse':               'Parsing files…',
+        'step.ydna':                'Classifying Y-DNA haplogroup…',
+        'step.mtdna':               'Classifying mtDNA haplogroup…',
+        'step.health':              'Analyzing health markers…',
+        'step.nean':                'Calculating Neanderthal DNA…',
+        'step.narrative':           'Generating historical narrative…',
+      }
+    };
+
+    let currentLang = 'es';
+
+    function setLang(lang) {
+      currentLang = lang;
+      document.documentElement.setAttribute('lang', lang);
+      document.documentElement.setAttribute('data-lang', lang);
+
+      // Toggle active button
+      document.querySelectorAll('.lang-btn').forEach(btn => btn.classList.remove('active'));
+      const activeBtn = document.getElementById(`btn-lang-${lang}`);
+      if (activeBtn) activeBtn.classList.add('active');
+
+      // Update data-lang visibility
+      document.querySelectorAll('[data-lang-es]').forEach(el => {
+        el.style.display = lang === 'es' ? '' : 'none';
+      });
+      document.querySelectorAll('[data-lang-en]').forEach(el => {
+        el.style.display = lang === 'en' ? '' : 'none';
+      });
+
+      // Translate i18n keys
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (I18N[lang] && I18N[lang][key]) {
+          el.textContent = I18N[lang][key];
+        }
+      });
+    }
+
+    // Init on load
+    document.addEventListener('DOMContentLoaded', () => setLang(currentLang));
+
+
+    // =========================================================
+    // FILE STATE
+    // =========================================================
+    const fileState = { 1: null, 2: null };
+
+    const FORMAT_ICONS = {
+      ANCESTRY_V1:  '🌳',
+      ANCESTRY_V2:  '🌳',
+      MYHERITAGE:   '💎',
+      '23ANDME':    '🔵',
+      FTDNA:        '🧬',
+      VCF:          '📋',
+      UNKNOWN:      '📄',
+    };
+
+    function detectFormatBasic(text, fileName) {
+      if (text.includes('AncestryDNA')) return 'ANCESTRY_V1';
+      if (text.includes('MyHeritage') || fileName.toLowerCase().includes('myheritage')) return 'MYHERITAGE';
+      if (text.includes('23andMe') || text.includes('# rsid')) return '23ANDME';
+      if (text.includes('FTDNA') || fileName.toLowerCase().includes('ftdna')) return 'FTDNA';
+      if (text.startsWith('##fileformat=VCF')) return 'VCF';
+      return 'UNKNOWN';
+    }
+
+    function formatBytes(bytes) {
+      if (bytes < 1024) return bytes + ' B';
+      if (bytes < 1048576) return (bytes / 1024).toFixed(1) + ' KB';
+      return (bytes / 1048576).toFixed(1) + ' MB';
+    }
+
+    function detectFileEncoding(buffer, fileName = '') {
+      const bytes = new Uint8Array(buffer);
+      if (bytes.length >= 2 && bytes[0] === 0xFF && bytes[1] === 0xFE) return 'UTF-16LE';
+      if (bytes.length >= 2 && bytes[0] === 0xFE && bytes[1] === 0xFF) return 'UTF-16BE';
+      if (fileName.toLowerCase().includes('myheritage')) return 'UTF-16LE';
+      if (bytes.length >= 4 && bytes[1] === 0x00 && bytes[3] === 0x00) return 'UTF-16LE';
+      return 'UTF-8';
+    }
+
+    function readFileHead(file, n = 4096) {
+      return new Promise((resolve) => {
+        const headerReader = new FileReader();
+        headerReader.onload = (he) => {
+          const encoding = detectFileEncoding(he.target.result, file.name);
+          const reader = new FileReader();
+          reader.onload = e => resolve(e.target.result || '');
+          reader.readAsText(file.slice(0, n), encoding);
+        };
+        headerReader.onerror = () => resolve('');
+        headerReader.readAsArrayBuffer(file.slice(0, 1024));
+      });
+    }
+
+    async function processFile(file, slot) {
+      const head = await readFileHead(file);
+      const fmt  = detectFormatBasic(head, file.name);
+      fileState[slot] = { file, format: fmt };
+
+      // Update UI
+      document.getElementById(`file-icon-${slot}`).textContent = FORMAT_ICONS[fmt] || '📄';
+      document.getElementById(`file-name-${slot}`).textContent = file.name;
+      document.getElementById(`file-meta-${slot}`).textContent =
+        `${fmt} · ${formatBytes(file.size)}`;
+
+      document.getElementById(`file-preview-${slot}`).style.display = 'block';
+      document.getElementById(`drop-zone-${slot}`).style.display    = 'none';
+
+      // Highlight detected format pill
+      if (slot === 1) {
+        document.querySelectorAll('.format-pill').forEach(p => p.classList.remove('detected'));
+        const pillMap = { ANCESTRY_V1: 'pill-ancestry', ANCESTRY_V2: 'pill-ancestry',
+                          MYHERITAGE: 'pill-myheritage', '23ANDME': 'pill-23andme',
+                          FTDNA: 'pill-ftdna', VCF: 'pill-vcf' };
+        if (pillMap[fmt]) document.getElementById(pillMap[fmt])?.classList.add('detected');
+      }
+
+      updateAnalyzeButton();
+      showToast(
+        fmt !== 'UNKNOWN'
+          ? `✅ ${fmt} ${currentLang === 'es' ? 'detectado' : 'detected'}`
+          : `⚠️ ${currentLang === 'es' ? 'Formato no reconocido' : 'Format not recognized'}`,
+        fmt !== 'UNKNOWN' ? 'success' : 'error'
+      );
+    }
+
+    function removeFile(slot) {
+      fileState[slot] = null;
+      document.getElementById(`file-preview-${slot}`).style.display = 'none';
+      document.getElementById(`drop-zone-${slot}`).style.display    = '';
+      document.getElementById(`file-input-${slot}`).value           = '';
+      updateAnalyzeButton();
+    }
+
+    function updateAnalyzeButton() {
+      const btn = document.getElementById('btn-analyze');
+      btn.disabled = !fileState[1];
+    }
+
+    // =========================================================
+    // DRAG & DROP
+    // =========================================================
+    function handleDragOver(e, slot) {
+      e.preventDefault();
+      document.getElementById(`drop-zone-${slot}`).classList.add('dragging');
+    }
+
+    function handleDragLeave(e, slot) {
+      document.getElementById(`drop-zone-${slot}`).classList.remove('dragging');
+    }
+
+    function handleDrop(e, slot) {
+      e.preventDefault();
+      document.getElementById(`drop-zone-${slot}`).classList.remove('dragging');
+      const file = e.dataTransfer.files[0];
+      if (file) processFile(file, slot);
+    }
+
+    function handleFileInput(e, slot) {
+      const file = e.target.files[0];
+      if (file) processFile(file, slot);
+    }
+
+    // =========================================================
+    // TOAST
+    // =========================================================
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = `toast toast--${type}`;
+      toast.textContent = message;
+      container.appendChild(toast);
+      setTimeout(() => toast.remove(), 4000);
+    }
+
+    // =========================================================
+    // ANALYSIS FLOW
+    // =========================================================
+    const STEPS = ['parse', 'ydna', 'mtdna', 'health', 'nean', 'narrative'];
+    const STEP_PCT = { parse: 15, ydna: 35, mtdna: 50, health: 70, nean: 85, narrative: 100 };
+
+    function setStep(stepId, status) {
+      const el = document.getElementById(`step-${stepId}`);
+      if (!el) return;
+      el.className = `step-item ${status}`;
+    }
+
+    function setProgress(pct, label) {
+      document.getElementById('progress-fill').style.width = pct + '%';
+      document.getElementById('progress-pct').textContent  = pct + '%';
+      if (label) document.getElementById('progress-step-label').textContent = label;
+    }
+
+    async function startAnalysis() {
+      if (!fileState[1]) return;
+
+      // Show modal
+      const modal = document.getElementById('progress-modal');
+      modal.classList.add('visible');
+      document.getElementById('progress-filename').textContent = fileState[1].file.name;
+
+      // Store user info for report page
+      sessionStorage.setItem('dna-user', JSON.stringify({
+        name:    document.getElementById('input-name').value.trim(),
+        surname: document.getElementById('input-surname').value.trim(),
+        country: document.getElementById('input-country').value.trim(),
+        lang:    currentLang,
+      }));
+
+      // Store file info
+      sessionStorage.setItem('dna-file-info', JSON.stringify({
+        file1: { name: fileState[1].file.name, size: fileState[1].file.size, format: fileState[1].format },
+        file2: fileState[2] ? { name: fileState[2].file.name, size: fileState[2].file.size, format: fileState[2].format } : null
+      }));
+
+      // Store actual file contents in IndexedDB for report.html to recover
+      await App.storeFiles(fileState[1], fileState[2]);
+
+      // Animated step progress
+      for (const step of STEPS) {
+        setStep(step, 'active');
+        setProgress(STEP_PCT[step], I18N[currentLang][`step.${step}`] || step);
+        await new Promise(r => setTimeout(r, 400 + Math.random() * 300));
+        setStep(step, 'done');
+      }
+
+      // Navigate to report
+      await new Promise(r => setTimeout(r, 600));
+      window.location.href = 'report.html';
+    }
+
+    // =========================================================
+    // KEYBOARD: Drop Zone
+    // =========================================================
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && document.activeElement.classList.contains('drop-zone')) {
+        document.activeElement.click();
+      }
+    });
+  </script>
+</body>
+</html>

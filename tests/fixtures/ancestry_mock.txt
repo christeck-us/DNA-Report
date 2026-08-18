@@ -1,0 +1,13 @@
+#AncestryDNA raw data download (Synthetic Non-Personal Mock Test File)
+#This file is a synthetic test fixture generated for automated unit testing.
+#rsid	chromosome	position	allele1	allele2
+rs4477212	1	82154	T	T
+rs3131972	1	752721	G	G
+rs12562034	1	768448	G	G
+rs1801133	1	11856378	G	G
+rs429358	19	45411941	T	T
+rs7412	19	45412079	C	C
+rs9786184	Y	2859000	C	C
+rs2032652	Y	14500000	A	A
+rs2853516	MT	16129	A	A
+rs2853517	MT	16187	C	C
